@@ -1,0 +1,1381 @@
+[
+  {
+    "id": "striker_head",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Striker, a lanky young trumpet player: pie-cut eyes, newsboy cap, pinstripe vest over cream shirt, teal bow tie, big white gloves, spats shoes, brass trumpet, confident cocky grin. head with neck stub (no face features except ears/hair/skin; face is a separate overlay). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "striker_torso",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Striker, a lanky young trumpet player: pie-cut eyes, newsboy cap, pinstripe vest over cream shirt, teal bow tie, big white gloves, spats shoes, brass trumpet, confident cocky grin. torso from neck to hips. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "striker_arm_upper_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Striker, a lanky young trumpet player: pie-cut eyes, newsboy cap, pinstripe vest over cream shirt, teal bow tie, big white gloves, spats shoes, brass trumpet, confident cocky grin. upper arm (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "striker_arm_lower_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Striker, a lanky young trumpet player: pie-cut eyes, newsboy cap, pinstripe vest over cream shirt, teal bow tie, big white gloves, spats shoes, brass trumpet, confident cocky grin. lower arm (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "striker_hand_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Striker, a lanky young trumpet player: pie-cut eyes, newsboy cap, pinstripe vest over cream shirt, teal bow tie, big white gloves, spats shoes, brass trumpet, confident cocky grin. gloved hand (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "striker_arm_upper_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Striker, a lanky young trumpet player: pie-cut eyes, newsboy cap, pinstripe vest over cream shirt, teal bow tie, big white gloves, spats shoes, brass trumpet, confident cocky grin. upper arm (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "striker_arm_lower_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Striker, a lanky young trumpet player: pie-cut eyes, newsboy cap, pinstripe vest over cream shirt, teal bow tie, big white gloves, spats shoes, brass trumpet, confident cocky grin. lower arm (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "striker_hand_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Striker, a lanky young trumpet player: pie-cut eyes, newsboy cap, pinstripe vest over cream shirt, teal bow tie, big white gloves, spats shoes, brass trumpet, confident cocky grin. gloved hand (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "striker_leg_upper_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Striker, a lanky young trumpet player: pie-cut eyes, newsboy cap, pinstripe vest over cream shirt, teal bow tie, big white gloves, spats shoes, brass trumpet, confident cocky grin. upper leg (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "striker_leg_lower_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Striker, a lanky young trumpet player: pie-cut eyes, newsboy cap, pinstripe vest over cream shirt, teal bow tie, big white gloves, spats shoes, brass trumpet, confident cocky grin. lower leg (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "striker_foot_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Striker, a lanky young trumpet player: pie-cut eyes, newsboy cap, pinstripe vest over cream shirt, teal bow tie, big white gloves, spats shoes, brass trumpet, confident cocky grin. shoe (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "striker_leg_upper_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Striker, a lanky young trumpet player: pie-cut eyes, newsboy cap, pinstripe vest over cream shirt, teal bow tie, big white gloves, spats shoes, brass trumpet, confident cocky grin. upper leg (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "striker_leg_lower_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Striker, a lanky young trumpet player: pie-cut eyes, newsboy cap, pinstripe vest over cream shirt, teal bow tie, big white gloves, spats shoes, brass trumpet, confident cocky grin. lower leg (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "striker_foot_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Striker, a lanky young trumpet player: pie-cut eyes, newsboy cap, pinstripe vest over cream shirt, teal bow tie, big white gloves, spats shoes, brass trumpet, confident cocky grin. shoe (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "striker_instrument",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Striker, a lanky young trumpet player: pie-cut eyes, newsboy cap, pinstripe vest over cream shirt, teal bow tie, big white gloves, spats shoes, brass trumpet, confident cocky grin. the instrument alone. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "striker_hat",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Striker, a lanky young trumpet player: pie-cut eyes, newsboy cap, pinstripe vest over cream shirt, teal bow tie, big white gloves, spats shoes, brass trumpet, confident cocky grin. the hat alone. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "striker_face_neutral",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Striker, a lanky young trumpet player: pie-cut eyes, newsboy cap, pinstripe vest over cream shirt, teal bow tie, big white gloves, spats shoes, brass trumpet, confident cocky grin. face overlay: eyes and mouth, neutral expression. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "striker_face_hurt",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Striker, a lanky young trumpet player: pie-cut eyes, newsboy cap, pinstripe vest over cream shirt, teal bow tie, big white gloves, spats shoes, brass trumpet, confident cocky grin. face overlay: eyes and mouth, hurt/wincing expression. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "striker_face_shout",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Striker, a lanky young trumpet player: pie-cut eyes, newsboy cap, pinstripe vest over cream shirt, teal bow tie, big white gloves, spats shoes, brass trumpet, confident cocky grin. face overlay: eyes and mouth, shouting/playing expression. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "por_striker_neutral",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Striker, a lanky young trumpet player: pie-cut eyes, newsboy cap, pinstripe vest over cream shirt, teal bow tie, big white gloves, spats shoes, brass trumpet, confident cocky grin, neutral expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "por_striker_angry",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Striker, a lanky young trumpet player: pie-cut eyes, newsboy cap, pinstripe vest over cream shirt, teal bow tie, big white gloves, spats shoes, brass trumpet, confident cocky grin, angry expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "por_striker_smile",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Striker, a lanky young trumpet player: pie-cut eyes, newsboy cap, pinstripe vest over cream shirt, teal bow tie, big white gloves, spats shoes, brass trumpet, confident cocky grin, smiling expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "por_striker_surprised",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Striker, a lanky young trumpet player: pie-cut eyes, newsboy cap, pinstripe vest over cream shirt, teal bow tie, big white gloves, spats shoes, brass trumpet, confident cocky grin, surprised expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "por_striker_hurt",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Striker, a lanky young trumpet player: pie-cut eyes, newsboy cap, pinstripe vest over cream shirt, teal bow tie, big white gloves, spats shoes, brass trumpet, confident cocky grin, hurt expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "axeman_head",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar. head with neck stub (no face features except ears/hair/skin; face is a separate overlay). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "axeman_torso",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar. torso from neck to hips. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "axeman_arm_upper_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar. upper arm (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "axeman_arm_lower_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar. lower arm (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "axeman_hand_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar. gloved hand (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "axeman_arm_upper_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar. upper arm (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "axeman_arm_lower_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar. lower arm (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "axeman_hand_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar. gloved hand (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "axeman_leg_upper_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar. upper leg (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "axeman_leg_lower_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar. lower leg (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "axeman_foot_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar. shoe (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "axeman_leg_upper_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar. upper leg (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "axeman_leg_lower_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar. lower leg (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "axeman_foot_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar. shoe (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "axeman_instrument",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar. the instrument alone. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "axeman_face_neutral",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar. face overlay: eyes and mouth, neutral expression. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "axeman_face_hurt",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar. face overlay: eyes and mouth, hurt/wincing expression. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "axeman_face_shout",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar. face overlay: eyes and mouth, shouting/playing expression. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "por_axeman_neutral",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar, neutral expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "por_axeman_angry",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar, angry expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "por_axeman_smile",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar, smiling expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "por_axeman_surprised",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar, surprised expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "por_axeman_hurt",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar, hurt expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "guitarist_head",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth. head with neck stub (no face features except ears/hair/skin; face is a separate overlay). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "guitarist_torso",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth. torso from neck to hips. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "guitarist_arm_upper_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth. upper arm (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "guitarist_arm_lower_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth. lower arm (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "guitarist_hand_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth. gloved hand (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "guitarist_arm_upper_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth. upper arm (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "guitarist_arm_lower_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth. lower arm (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "guitarist_hand_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth. gloved hand (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "guitarist_leg_upper_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth. upper leg (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "guitarist_leg_lower_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth. lower leg (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "guitarist_foot_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth. shoe (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "guitarist_leg_upper_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth. upper leg (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "guitarist_leg_lower_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth. lower leg (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "guitarist_foot_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth. shoe (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "guitarist_instrument",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth. the instrument alone. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "guitarist_face_neutral",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth. face overlay: eyes and mouth, neutral expression. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "guitarist_face_hurt",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth. face overlay: eyes and mouth, hurt/wincing expression. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "guitarist_face_shout",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth. face overlay: eyes and mouth, shouting/playing expression. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "por_guitarist_neutral",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth, neutral expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "por_guitarist_angry",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth, angry expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "por_guitarist_smile",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth, smiling expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "por_guitarist_surprised",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth, surprised expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "por_guitarist_hurt",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth, hurt expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "drummer_head",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks. head with neck stub (no face features except ears/hair/skin; face is a separate overlay). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "drummer_torso",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks. torso from neck to hips. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "drummer_arm_upper_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks. upper arm (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "drummer_arm_lower_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks. lower arm (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "drummer_hand_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks. gloved hand (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "drummer_arm_upper_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks. upper arm (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "drummer_arm_lower_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks. lower arm (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "drummer_hand_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks. gloved hand (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "drummer_leg_upper_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks. upper leg (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "drummer_leg_lower_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks. lower leg (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "drummer_foot_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks. shoe (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "drummer_leg_upper_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks. upper leg (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "drummer_leg_lower_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks. lower leg (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "drummer_foot_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks. shoe (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "drummer_instrument",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks. the instrument alone. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "drummer_hat",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks. the hat alone. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "drummer_face_neutral",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks. face overlay: eyes and mouth, neutral expression. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "drummer_face_hurt",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks. face overlay: eyes and mouth, hurt/wincing expression. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "drummer_face_shout",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks. face overlay: eyes and mouth, shouting/playing expression. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "por_drummer_neutral",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks, neutral expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "por_drummer_angry",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks, angry expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "por_drummer_smile",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks, smiling expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "por_drummer_surprised",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks, surprised expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "por_drummer_hurt",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks, hurt expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "bassist_head",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke. head with neck stub (no face features except ears/hair/skin; face is a separate overlay). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "bassist_torso",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke. torso from neck to hips. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "bassist_arm_upper_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke. upper arm (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "bassist_arm_lower_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke. lower arm (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "bassist_hand_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke. gloved hand (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "bassist_arm_upper_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke. upper arm (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "bassist_arm_lower_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke. lower arm (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "bassist_hand_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke. gloved hand (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "bassist_leg_upper_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke. upper leg (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "bassist_leg_lower_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke. lower leg (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "bassist_foot_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke. shoe (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "bassist_leg_upper_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke. upper leg (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "bassist_leg_lower_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke. lower leg (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "bassist_foot_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke. shoe (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "bassist_instrument",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke. the instrument alone. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "bassist_hat",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke. the hat alone. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "bassist_face_neutral",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke. face overlay: eyes and mouth, neutral expression. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "bassist_face_hurt",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke. face overlay: eyes and mouth, hurt/wincing expression. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "bassist_face_shout",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke. face overlay: eyes and mouth, shouting/playing expression. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "por_bassist_neutral",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke, neutral expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "por_bassist_angry",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke, angry expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "por_bassist_smile",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke, smiling expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "por_bassist_surprised",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke, surprised expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "por_bassist_hurt",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke, hurt expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "vocalist_head",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone. head with neck stub (no face features except ears/hair/skin; face is a separate overlay). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "vocalist_torso",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone. torso from neck to hips. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "vocalist_arm_upper_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone. upper arm (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "vocalist_arm_lower_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone. lower arm (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "vocalist_hand_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone. gloved hand (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "vocalist_arm_upper_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone. upper arm (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "vocalist_arm_lower_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone. lower arm (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "vocalist_hand_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone. gloved hand (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "vocalist_leg_upper_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone. upper leg (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "vocalist_leg_lower_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone. lower leg (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "vocalist_foot_back",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone. shoe (far side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "vocalist_leg_upper_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone. upper leg (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "vocalist_leg_lower_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone. lower leg (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "vocalist_foot_front",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone. shoe (near side). Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "vocalist_instrument",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone. the instrument alone. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "vocalist_face_neutral",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone. face overlay: eyes and mouth, neutral expression. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "vocalist_face_hurt",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone. face overlay: eyes and mouth, hurt/wincing expression. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "vocalist_face_shout",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone. face overlay: eyes and mouth, shouting/playing expression. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "sprites",
+    "status": "todo"
+  },
+  {
+    "id": "por_vocalist_neutral",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone, neutral expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "por_vocalist_angry",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone, angry expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "por_vocalist_smile",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone, smiling expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "por_vocalist_surprised",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone, surprised expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "por_vocalist_hurt",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Bust portrait of Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone, hurt expression, facing right, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1024x1024",
+    "category": "portraits",
+    "status": "todo"
+  },
+  {
+    "id": "bg_axeman_0",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 0 (sky / far wall (fixed, full frame)) of: back-alley loading dock behind a jazz club at night, rain, neon \"AXE\" sign. 16:9 full-bleed background, no characters, no text, no magenta.",
+    "size": "1920x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "bg_axeman_1",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 1 (far skyline / far set strip (transparent above)) of: back-alley loading dock behind a jazz club at night, rain, neon \"AXE\" sign. wide strip, flat solid magenta background #FF00FF where transparent, no text.",
+    "size": "2400x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "bg_axeman_2",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 2 (mid set dressing strip (transparent above)) of: back-alley loading dock behind a jazz club at night, rain, neon \"AXE\" sign. wide strip, flat solid magenta background #FF00FF where transparent, no text.",
+    "size": "2400x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "bg_axeman_3",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 3 (near set dressing strip (transparent above)) of: back-alley loading dock behind a jazz club at night, rain, neon \"AXE\" sign. wide strip, flat solid magenta background #FF00FF where transparent, no text.",
+    "size": "2400x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "bg_axeman_4",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 4 (stage floor strip) of: back-alley loading dock behind a jazz club at night, rain, neon \"AXE\" sign. wide strip, flat solid magenta background #FF00FF where transparent, no text.",
+    "size": "2400x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "cut_axeman_intro",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Story panel: Striker arrives at back-alley loading dock behind a jazz club at night, rain, neon \"AXE\" sign, confronted by Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar. 16:9 full-bleed background, no characters, no text, no magenta.",
+    "size": "1280x620",
+    "category": "cutscenes",
+    "status": "todo"
+  },
+  {
+    "id": "cut_axeman_outro",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Story panel: Axeman, a hulking baritone-sax player: sax shaped like a fireman's axe, tank-top, suspenders, stubble, cigar defeated and humbled, Striker standing over the stage. 16:9 full-bleed background, no characters, no text, no magenta.",
+    "size": "1280x620",
+    "category": "cutscenes",
+    "status": "todo"
+  },
+  {
+    "id": "ui_marker_axeman",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Map marker icon: tiny club facade for back-alley loading dock behind a jazz club at night, rain, neon \"AXE\" sign. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "256x256",
+    "category": "ui",
+    "status": "todo"
+  },
+  {
+    "id": "bg_guitarist_0",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 0 (sky / far wall (fixed, full frame)) of: rooftop stage with a radio tower, lightning storm. 16:9 full-bleed background, no characters, no text, no magenta.",
+    "size": "1920x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "bg_guitarist_1",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 1 (far skyline / far set strip (transparent above)) of: rooftop stage with a radio tower, lightning storm. wide strip, flat solid magenta background #FF00FF where transparent, no text.",
+    "size": "2400x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "bg_guitarist_2",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 2 (mid set dressing strip (transparent above)) of: rooftop stage with a radio tower, lightning storm. wide strip, flat solid magenta background #FF00FF where transparent, no text.",
+    "size": "2400x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "bg_guitarist_3",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 3 (near set dressing strip (transparent above)) of: rooftop stage with a radio tower, lightning storm. wide strip, flat solid magenta background #FF00FF where transparent, no text.",
+    "size": "2400x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "bg_guitarist_4",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 4 (stage floor strip) of: rooftop stage with a radio tower, lightning storm. wide strip, flat solid magenta background #FF00FF where transparent, no text.",
+    "size": "2400x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "cut_guitarist_intro",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Story panel: Striker arrives at rooftop stage with a radio tower, lightning storm, confronted by Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth. 16:9 full-bleed background, no characters, no text, no magenta.",
+    "size": "1280x620",
+    "category": "cutscenes",
+    "status": "todo"
+  },
+  {
+    "id": "cut_guitarist_outro",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Story panel: Guitarist, slick and thin: slicked hair, pencil mustache, hollow-body electric guitar, sparkling teeth defeated and humbled, Striker standing over the stage. 16:9 full-bleed background, no characters, no text, no magenta.",
+    "size": "1280x620",
+    "category": "cutscenes",
+    "status": "todo"
+  },
+  {
+    "id": "ui_marker_guitarist",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Map marker icon: tiny club facade for rooftop stage with a radio tower, lightning storm. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "256x256",
+    "category": "ui",
+    "status": "todo"
+  },
+  {
+    "id": "bg_drummer_0",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 0 (sky / far wall (fixed, full frame)) of: underground drum pit with a spinning stage and a giant kick drum. 16:9 full-bleed background, no characters, no text, no magenta.",
+    "size": "1920x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "bg_drummer_1",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 1 (far skyline / far set strip (transparent above)) of: underground drum pit with a spinning stage and a giant kick drum. wide strip, flat solid magenta background #FF00FF where transparent, no text.",
+    "size": "2400x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "bg_drummer_2",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 2 (mid set dressing strip (transparent above)) of: underground drum pit with a spinning stage and a giant kick drum. wide strip, flat solid magenta background #FF00FF where transparent, no text.",
+    "size": "2400x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "bg_drummer_3",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 3 (near set dressing strip (transparent above)) of: underground drum pit with a spinning stage and a giant kick drum. wide strip, flat solid magenta background #FF00FF where transparent, no text.",
+    "size": "2400x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "bg_drummer_4",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 4 (stage floor strip) of: underground drum pit with a spinning stage and a giant kick drum. wide strip, flat solid magenta background #FF00FF where transparent, no text.",
+    "size": "2400x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "cut_drummer_intro",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Story panel: Striker arrives at underground drum pit with a spinning stage and a giant kick drum, confronted by Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks. 16:9 full-bleed background, no characters, no text, no magenta.",
+    "size": "1280x620",
+    "category": "cutscenes",
+    "status": "todo"
+  },
+  {
+    "id": "cut_drummer_outro",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Story panel: Drummer, short round and hyperactive: four rubber-hose arms, cymbal-hat, drumsticks defeated and humbled, Striker standing over the stage. 16:9 full-bleed background, no characters, no text, no magenta.",
+    "size": "1280x620",
+    "category": "cutscenes",
+    "status": "todo"
+  },
+  {
+    "id": "ui_marker_drummer",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Map marker icon: tiny club facade for underground drum pit with a spinning stage and a giant kick drum. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "256x256",
+    "category": "ui",
+    "status": "todo"
+  },
+  {
+    "id": "bg_bassist_0",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 0 (sky / far wall (fixed, full frame)) of: foggy pier and harbor club at night. 16:9 full-bleed background, no characters, no text, no magenta.",
+    "size": "1920x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "bg_bassist_1",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 1 (far skyline / far set strip (transparent above)) of: foggy pier and harbor club at night. wide strip, flat solid magenta background #FF00FF where transparent, no text.",
+    "size": "2400x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "bg_bassist_2",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 2 (mid set dressing strip (transparent above)) of: foggy pier and harbor club at night. wide strip, flat solid magenta background #FF00FF where transparent, no text.",
+    "size": "2400x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "bg_bassist_3",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 3 (near set dressing strip (transparent above)) of: foggy pier and harbor club at night. wide strip, flat solid magenta background #FF00FF where transparent, no text.",
+    "size": "2400x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "bg_bassist_4",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 4 (stage floor strip) of: foggy pier and harbor club at night. wide strip, flat solid magenta background #FF00FF where transparent, no text.",
+    "size": "2400x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "cut_bassist_intro",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Story panel: Striker arrives at foggy pier and harbor club at night, confronted by Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke. 16:9 full-bleed background, no characters, no text, no magenta.",
+    "size": "1280x620",
+    "category": "cutscenes",
+    "status": "todo"
+  },
+  {
+    "id": "cut_bassist_outro",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Story panel: Bassist, very tall and cool: sunglasses at night, long coat, P-Bass, wisps of smoke defeated and humbled, Striker standing over the stage. 16:9 full-bleed background, no characters, no text, no magenta.",
+    "size": "1280x620",
+    "category": "cutscenes",
+    "status": "todo"
+  },
+  {
+    "id": "ui_marker_bassist",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Map marker icon: tiny club facade for foggy pier and harbor club at night. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "256x256",
+    "category": "ui",
+    "status": "todo"
+  },
+  {
+    "id": "bg_vocalist_0",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 0 (sky / far wall (fixed, full frame)) of: grand theatre stage with red curtains and spotlights. 16:9 full-bleed background, no characters, no text, no magenta.",
+    "size": "1920x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "bg_vocalist_1",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 1 (far skyline / far set strip (transparent above)) of: grand theatre stage with red curtains and spotlights. wide strip, flat solid magenta background #FF00FF where transparent, no text.",
+    "size": "2400x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "bg_vocalist_2",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 2 (mid set dressing strip (transparent above)) of: grand theatre stage with red curtains and spotlights. wide strip, flat solid magenta background #FF00FF where transparent, no text.",
+    "size": "2400x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "bg_vocalist_3",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 3 (near set dressing strip (transparent above)) of: grand theatre stage with red curtains and spotlights. wide strip, flat solid magenta background #FF00FF where transparent, no text.",
+    "size": "2400x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "bg_vocalist_4",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Parallax layer 4 (stage floor strip) of: grand theatre stage with red curtains and spotlights. wide strip, flat solid magenta background #FF00FF where transparent, no text.",
+    "size": "2400x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "cut_vocalist_intro",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Story panel: Striker arrives at grand theatre stage with red curtains and spotlights, confronted by Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone. 16:9 full-bleed background, no characters, no text, no magenta.",
+    "size": "1280x620",
+    "category": "cutscenes",
+    "status": "todo"
+  },
+  {
+    "id": "cut_vocalist_outro",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Story panel: Vocalist, a glamorous diva: long gown, huge expressive mouth, chrome microphone defeated and humbled, Striker standing over the stage. 16:9 full-bleed background, no characters, no text, no magenta.",
+    "size": "1280x620",
+    "category": "cutscenes",
+    "status": "todo"
+  },
+  {
+    "id": "ui_marker_vocalist",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Map marker icon: tiny club facade for grand theatre stage with red curtains and spotlights. Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "256x256",
+    "category": "ui",
+    "status": "todo"
+  },
+  {
+    "id": "bg_title",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Jazz club exterior at night with neon marquee, wet street, 16:9 full-bleed background, no characters, no text, no magenta.",
+    "size": "1920x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "bg_map",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Stylised night city map seen from above, art-deco street grid, river, five club districts, 16:9 full-bleed background, no characters, no text, no magenta.",
+    "size": "1920x1080",
+    "category": "backgrounds",
+    "status": "todo"
+  },
+  {
+    "id": "cut_intro_1",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Story panel: the sleeping city at night, humming neon, panel 1 of the intro. 16:9 full-bleed background, no characters, no text, no magenta.",
+    "size": "1280x620",
+    "category": "cutscenes",
+    "status": "todo"
+  },
+  {
+    "id": "cut_intro_2",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Story panel: five shuttered jazz clubs, the Midnight Quintet silhouetted, panel 2 of the intro. 16:9 full-bleed background, no characters, no text, no magenta.",
+    "size": "1280x620",
+    "category": "cutscenes",
+    "status": "todo"
+  },
+  {
+    "id": "cut_intro_3",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Story panel: Striker with trumpet and cap stepping into the rain, panel 3 of the intro. 16:9 full-bleed background, no characters, no text, no magenta.",
+    "size": "1280x620",
+    "category": "cutscenes",
+    "status": "todo"
+  },
+  {
+    "id": "cut_ending_1",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Story panel: the curtain falls, the curse fades, the Quintet playing together. 16:9 full-bleed background, no characters, no text, no magenta.",
+    "size": "1280x620",
+    "category": "cutscenes",
+    "status": "todo"
+  },
+  {
+    "id": "cut_ending_2",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Story panel: six musicians on stage, Striker counting in, THE END. 16:9 full-bleed background, no characters, no text, no magenta.",
+    "size": "1280x620",
+    "category": "cutscenes",
+    "status": "todo"
+  },
+  {
+    "id": "ui_logo_en",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Title logo reading exactly \"JAZZ STRIKER\" in art-deco brass lettering with a trumpet, text allowed, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1600x600",
+    "category": "ui",
+    "status": "todo"
+  },
+  {
+    "id": "ui_logo_tr",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Title logo reading exactly \"JAZZ STRIKER\" in art-deco brass lettering with a trumpet, text allowed, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1600x600",
+    "category": "ui",
+    "status": "todo"
+  },
+  {
+    "id": "ui_logo_hi",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Title logo reading exactly \"JAZZ STRIKER\" in art-deco brass lettering with a trumpet, text allowed, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "1600x600",
+    "category": "ui",
+    "status": "todo"
+  },
+  {
+    "id": "ui_note_full",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. HUD icon: a gold music note, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "256x256",
+    "category": "ui",
+    "status": "todo"
+  },
+  {
+    "id": "ui_note_empty",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. HUD icon: an empty outlined music note, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "256x256",
+    "category": "ui",
+    "status": "todo"
+  },
+  {
+    "id": "ui_marker_striker",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Tiny head icon of Striker for a progress bar, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "256x256",
+    "category": "ui",
+    "status": "todo"
+  },
+  {
+    "id": "fx_note_shot",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. A single cream music-note projectile, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "256x256",
+    "category": "fx",
+    "status": "todo"
+  },
+  {
+    "id": "fx_note_shot_beat",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. A single hot-pink music-note projectile with a glow, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "256x256",
+    "category": "fx",
+    "status": "todo"
+  },
+  {
+    "id": "vocalist_mouth_sheet",
+    "prompt": "1930s rubber-hose cartoon in the style of classic Fleischer Studios animation, hand-inked bold black outlines, cel-shaded flat colors, limited vintage palette (cream #F3E9D2, ink black #16130F, brass gold #C9A227, deep burgundy #6B1F2A, smoky teal #2F6F73, dusty rose #C97B84), subtle film grain, film noir jazz club mood, dramatic spotlight lighting. Sprite sheet 4x2 of the Vocalist's giant disembodied mouth opening progressively from closed to a yawning glowing throat, red lips, cream teeth, Single isolated body part for a cut-out puppet, facing right, flat solid magenta background #FF00FF, no text, no watermark, no drop shadow.",
+    "size": "2048x1024",
+    "category": "fx",
+    "status": "todo"
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "intro": {
+    "panels": [
+      { "image": "cut_intro_1", "lines": [
+        { "who": "narrator", "key": "story.intro.1.0" },
+        { "who": "narrator", "key": "story.intro.1.1" }
+      ]},
+      { "image": "cut_intro_2", "lines": [
+        { "who": "narrator", "key": "story.intro.2.0" },
+        { "who": "narrator", "key": "story.intro.2.1" }
+      ]},
+      { "image": "cut_intro_3", "lines": [
+        { "who": "striker", "expr": "smile", "key": "story.intro.3.0" },
+        { "who": "striker", "expr": "neutral", "key": "story.intro.3.1" }
+      ]}
+    ]
+  },
+  "bosses": {
+    "axeman": {
+      "intro": { "panels": [ { "image": "cut_axeman_intro", "lines": [
+        { "who": "axeman", "expr": "angry", "key": "story.axeman.intro.0" },
+        { "who": "striker", "expr": "smile", "key": "story.axeman.intro.1" },
+        { "who": "axeman", "expr": "smile", "key": "story.axeman.intro.2" }
+      ]} ]},
+      "outro": { "panels": [ { "image": "cut_axeman_outro", "lines": [
+        { "who": "axeman", "expr": "hurt", "key": "story.axeman.outro.0" },
+        { "who": "striker", "expr": "neutral", "key": "story.axeman.outro.1" },
+        { "who": "axeman", "expr": "neutral", "key": "story.axeman.outro.2" }
+      ]} ]}
+    },
+    "guitarist": {
+      "intro": { "panels": [ { "image": "cut_guitarist_intro", "lines": [
+        { "who": "guitarist", "expr": "smile", "key": "story.guitarist.intro.0" },
+        { "who": "striker", "expr": "smile", "key": "story.guitarist.intro.1" },
+        { "who": "guitarist", "expr": "angry", "key": "story.guitarist.intro.2" }
+      ]} ]},
+      "outro": { "panels": [ { "image": "cut_guitarist_outro", "lines": [
+        { "who": "guitarist", "expr": "hurt", "key": "story.guitarist.outro.0" },
+        { "who": "striker", "expr": "neutral", "key": "story.guitarist.outro.1" },
+        { "who": "guitarist", "expr": "neutral", "key": "story.guitarist.outro.2" }
+      ]} ]}
+    },
+    "drummer": {
+      "intro": { "panels": [ { "image": "cut_drummer_intro", "lines": [
+        { "who": "drummer", "expr": "surprised", "key": "story.drummer.intro.0" },
+        { "who": "striker", "expr": "surprised", "key": "story.drummer.intro.1" },
+        { "who": "drummer", "expr": "smile", "key": "story.drummer.intro.2" }
+      ]} ]},
+      "outro": { "panels": [ { "image": "cut_drummer_outro", "lines": [
+        { "who": "drummer", "expr": "hurt", "key": "story.drummer.outro.0" },
+        { "who": "striker", "expr": "smile", "key": "story.drummer.outro.1" },
+        { "who": "drummer", "expr": "neutral", "key": "story.drummer.outro.2" }
+      ]} ]}
+    },
+    "bassist": {
+      "intro": { "panels": [ { "image": "cut_bassist_intro", "lines": [
+        { "who": "bassist", "expr": "neutral", "key": "story.bassist.intro.0" },
+        { "who": "striker", "expr": "neutral", "key": "story.bassist.intro.1" },
+        { "who": "bassist", "expr": "smile", "key": "story.bassist.intro.2" }
+      ]} ]},
+      "outro": { "panels": [ { "image": "cut_bassist_outro", "lines": [
+        { "who": "bassist", "expr": "hurt", "key": "story.bassist.outro.0" },
+        { "who": "striker", "expr": "neutral", "key": "story.bassist.outro.1" },
+        { "who": "bassist", "expr": "neutral", "key": "story.bassist.outro.2" }
+      ]} ]}
+    },
+    "vocalist": {
+      "intro": { "panels": [ { "image": "cut_vocalist_intro", "lines": [
+        { "who": "vocalist", "expr": "smile", "key": "story.vocalist.intro.0" },
+        { "who": "striker", "expr": "angry", "key": "story.vocalist.intro.1" },
+        { "who": "vocalist", "expr": "angry", "key": "story.vocalist.intro.2" },
+        { "who": "striker", "expr": "neutral", "key": "story.vocalist.intro.3" }
+      ]} ]},
+      "outro": { "panels": [ { "image": "cut_vocalist_outro", "lines": [
+        { "who": "vocalist", "expr": "hurt", "key": "story.vocalist.outro.0" },
+        { "who": "striker", "expr": "neutral", "key": "story.vocalist.outro.1" },
+        { "who": "vocalist", "expr": "surprised", "key": "story.vocalist.outro.2" }
+      ]} ]}
+    }
+  },
+  "ending": {
+    "panels": [
+      { "image": "cut_ending_1", "lines": [
+        { "who": "narrator", "key": "story.ending.1.0" },
+        { "who": "narrator", "key": "story.ending.1.1" }
+      ]},
+      { "image": "cut_ending_2", "lines": [
+        { "who": "striker", "expr": "smile", "key": "story.ending.2.0" },
+        { "who": "narrator", "key": "story.ending.2.1" }
+      ]}
+    ]
+  }
+}

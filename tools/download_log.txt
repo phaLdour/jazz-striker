@@ -1,0 +1,25 @@
+# order | asset | note
+1 | striker_master | full body facing right, magenta
+2 | striker_parts | puppet kit, sticker borders (strip light halo)
+3 | por_striker_row | 5 portraits neutral,angry,smile,surprised,hurt on charcoal
+4 | axeman_master | two poses (with sax, without) magenta
+5 | axeman_parts | puppet kit magenta
+6 | por_axeman_row | 5 portraits charcoal (JS click download)
+7 | guitarist_master
+8 | guitarist_parts | assembled figure in middle + separate heads/arms/legs/shoes/guitar
+9 | por_guitarist_row
+10 | drummer_master
+11 | drummer_parts
+12 | por_drummer_row
+13 | bassist_master
+14 | bassist_parts
+15 | por_bassist_row
+16 | vocalist_master
+17 | vocalist_parts
+18 | por_vocalist_row | extra torso at bottom-left, crop
+19 | vocalist_mouth_sheet | 2x4 grid with grid lines
+20 | bg_axeman_full | 16:9 alley
+21 | fg_axeman | foreground props magenta
+22 | bg_guitarist_full | rooftop storm
+23 | fg_guitarist | foreground props magenta
+# Gemini quota hit after #23 (gemini.google.com). Continue elsewhere.

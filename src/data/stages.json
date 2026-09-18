@@ -1,0 +1,181 @@
+{
+  "order": [
+    "axeman",
+    "guitarist",
+    "drummer",
+    "bassist",
+    "vocalist"
+  ],
+  "stages": {
+    "axeman": {
+      "bpm": 100,
+      "music": "music_axeman",
+      "ground": 850,
+      "flash": "#C9A227",
+      "skyColor": "#1B1F2A",
+      "mapPos": [
+        330,
+        640
+      ],
+      "portrait": "por_axeman_neutral",
+      "bgBottom": 1152,
+      "layers": [
+        {
+          "id": "bg_axeman_0",
+          "depth": 0.15
+        },
+        {
+          "id": "bg_axeman_1",
+          "depth": 0.5,
+          "pulse": 0.3
+        },
+        {
+          "id": "bg_axeman_2",
+          "depth": 0.9,
+          "h": 344,
+          "pulse": 0.5
+        },
+        {
+          "id": "bg_axeman_3",
+          "depth": 1.25
+        }
+      ]
+    },
+    "guitarist": {
+      "bpm": 128,
+      "music": "music_guitarist",
+      "ground": 850,
+      "flash": "#9FD8FF",
+      "skyColor": "#141826",
+      "mapPos": [
+        640,
+        380
+      ],
+      "portrait": "por_guitarist_neutral",
+      "bgBottom": 1111,
+      "layers": [
+        {
+          "id": "bg_guitarist_0",
+          "depth": 0.15
+        },
+        {
+          "id": "bg_guitarist_1",
+          "depth": 0.5,
+          "pulse": 0.3
+        },
+        {
+          "id": "bg_guitarist_2",
+          "depth": 0.9,
+          "h": 344,
+          "pulse": 0.5
+        },
+        {
+          "id": "bg_guitarist_3",
+          "depth": 1.25
+        }
+      ]
+    },
+    "drummer": {
+      "bpm": 140,
+      "music": "music_drummer",
+      "ground": 850,
+      "flash": "#F3E9D2",
+      "skyColor": "#2A1712",
+      "mapPos": [
+        960,
+        700
+      ],
+      "portrait": "por_drummer_neutral",
+      "bgBottom": 1152,
+      "layers": [
+        {
+          "id": "bg_drummer_0",
+          "depth": 0.15
+        },
+        {
+          "id": "bg_drummer_1",
+          "depth": 0.5,
+          "pulse": 0.3
+        },
+        {
+          "id": "bg_drummer_2",
+          "depth": 0.9,
+          "h": 344,
+          "pulse": 0.5
+        },
+        {
+          "id": "bg_drummer_3",
+          "depth": 1.25
+        }
+      ]
+    },
+    "bassist": {
+      "bpm": 92,
+      "music": "music_bassist",
+      "ground": 850,
+      "flash": "#2F6F73",
+      "skyColor": "#0F1A1E",
+      "mapPos": [
+        1300,
+        440
+      ],
+      "portrait": "por_bassist_neutral",
+      "bgBottom": 1152,
+      "layers": [
+        {
+          "id": "bg_bassist_0",
+          "depth": 0.15
+        },
+        {
+          "id": "bg_bassist_1",
+          "depth": 0.5,
+          "pulse": 0.3
+        },
+        {
+          "id": "bg_bassist_2",
+          "depth": 0.9,
+          "h": 344,
+          "pulse": 0.5
+        },
+        {
+          "id": "bg_bassist_3",
+          "depth": 1.25
+        }
+      ]
+    },
+    "vocalist": {
+      "bpm": 116,
+      "music": "music_vocalist",
+      "ground": 850,
+      "flash": "#C97B84",
+      "skyColor": "#2B0F14",
+      "mapPos": [
+        1600,
+        660
+      ],
+      "portrait": "por_vocalist_neutral",
+      "bgBottom": 1152,
+      "layers": [
+        {
+          "id": "bg_vocalist_0",
+          "depth": 0.15
+        },
+        {
+          "id": "bg_vocalist_1",
+          "depth": 0.5,
+          "pulse": 0.3
+        },
+        {
+          "id": "bg_vocalist_2",
+          "depth": 0.9,
+          "h": 344,
+          "pulse": 0.5
+        },
+        {
+          "id": "bg_vocalist_3",
+          "depth": 1.25
+        }
+      ]
+    }
+  }
+}

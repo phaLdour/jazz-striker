@@ -1,0 +1,1603 @@
+{
+ "images": {
+  "axeman_arm_lower_back": {
+   "src": "sprites/axeman_arm_lower_back.webp",
+   "w": 129,
+   "h": 267,
+   "pivot": [
+    0.2791,
+    0.1236
+   ]
+  },
+  "axeman_arm_lower_front": {
+   "src": "sprites/axeman_arm_lower_front.webp",
+   "w": 129,
+   "h": 267,
+   "pivot": [
+    0.7209,
+    0.1236
+   ]
+  },
+  "axeman_arm_upper_back": {
+   "src": "sprites/axeman_arm_upper_back.webp",
+   "w": 117,
+   "h": 159,
+   "pivot": [
+    0.6325,
+    0.1069
+   ]
+  },
+  "axeman_arm_upper_front": {
+   "src": "sprites/axeman_arm_upper_front.webp",
+   "w": 117,
+   "h": 159,
+   "pivot": [
+    0.3162,
+    0.1069
+   ]
+  },
+  "axeman_head_hurt": {
+   "src": "sprites/axeman_head_hurt.webp",
+   "w": 181,
+   "h": 194,
+   "pivot": [
+    0.5083,
+    0.9639
+   ]
+  },
+  "axeman_head_neutral": {
+   "src": "sprites/axeman_head_neutral.webp",
+   "w": 193,
+   "h": 194,
+   "pivot": [
+    0.5078,
+    0.9639
+   ]
+  },
+  "axeman_head_shout": {
+   "src": "sprites/axeman_head_shout.webp",
+   "w": 181,
+   "h": 194,
+   "pivot": [
+    0.5138,
+    0.9639
+   ]
+  },
+  "axeman_instrument": {
+   "src": "sprites/axeman_instrument.webp",
+   "w": 290,
+   "h": 504,
+   "pivot": [
+    0.4621,
+    0.1905
+   ]
+  },
+  "axeman_leg_lower_back": {
+   "src": "sprites/axeman_leg_lower_back.webp",
+   "w": 175,
+   "h": 203,
+   "pivot": [
+    0.6286,
+    0.0443
+   ]
+  },
+  "axeman_leg_lower_front": {
+   "src": "sprites/axeman_leg_lower_front.webp",
+   "w": 188,
+   "h": 190,
+   "pivot": [
+    0.4734,
+    0.0526
+   ]
+  },
+  "axeman_leg_upper_back": {
+   "src": "sprites/axeman_leg_upper_back.webp",
+   "w": 123,
+   "h": 229,
+   "pivot": [
+    0.5203,
+    0.0437
+   ]
+  },
+  "axeman_leg_upper_front": {
+   "src": "sprites/axeman_leg_upper_front.webp",
+   "w": 167,
+   "h": 241,
+   "pivot": [
+    0.497,
+    0.0332
+   ]
+  },
+  "axeman_master": {
+   "src": "ref/axeman_master.webp",
+   "w": 673,
+   "h": 702,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "axeman_torso": {
+   "src": "sprites/axeman_torso.webp",
+   "w": 353,
+   "h": 363,
+   "pivot": [
+    0.4986,
+    0.9835
+   ]
+  },
+  "bassist_arm_lower_back": {
+   "src": "sprites/bassist_arm_lower_back.webp",
+   "w": 90,
+   "h": 219,
+   "pivot": [
+    0.4,
+    0.1416
+   ]
+  },
+  "bassist_arm_lower_front": {
+   "src": "sprites/bassist_arm_lower_front.webp",
+   "w": 189,
+   "h": 79,
+   "pivot": [
+    0.1534,
+    0.4684
+   ]
+  },
+  "bassist_arm_spare": {
+   "src": "sprites/bassist_arm_spare.webp",
+   "w": 110,
+   "h": 352,
+   "pivot": [
+    0.2,
+    0.0284
+   ]
+  },
+  "bassist_arm_upper_back": {
+   "src": "sprites/bassist_arm_upper_back.webp",
+   "w": 110,
+   "h": 199,
+   "pivot": [
+    0.7636,
+    0.0452
+   ]
+  },
+  "bassist_arm_upper_front": {
+   "src": "sprites/bassist_arm_upper_front.webp",
+   "w": 142,
+   "h": 155,
+   "pivot": [
+    0.1338,
+    0.071
+   ]
+  },
+  "bassist_foot_back": {
+   "src": "sprites/bassist_foot_back.webp",
+   "w": 138,
+   "h": 60,
+   "pivot": [
+    0.3333,
+    0.2167
+   ]
+  },
+  "bassist_foot_front": {
+   "src": "sprites/bassist_foot_front.webp",
+   "w": 130,
+   "h": 64,
+   "pivot": [
+    0.2923,
+    0.2031
+   ]
+  },
+  "bassist_head_hurt": {
+   "src": "sprites/bassist_head_hurt.webp",
+   "w": 245,
+   "h": 179,
+   "pivot": [
+    0.551,
+    0.9553
+   ]
+  },
+  "bassist_head_neutral": {
+   "src": "sprites/bassist_head_neutral.webp",
+   "w": 245,
+   "h": 183,
+   "pivot": [
+    0.6,
+    0.9508
+   ]
+  },
+  "bassist_head_shout": {
+   "src": "sprites/bassist_head_shout.webp",
+   "w": 245,
+   "h": 194,
+   "pivot": [
+    0.5714,
+    0.9485
+   ]
+  },
+  "bassist_instrument": {
+   "src": "sprites/bassist_instrument.webp",
+   "w": 176,
+   "h": 539,
+   "pivot": [
+    0.4716,
+    0.7365
+   ]
+  },
+  "bassist_leg_lower_back": {
+   "src": "sprites/bassist_leg_lower_back.webp",
+   "w": 70,
+   "h": 184,
+   "pivot": [
+    0.5714,
+    0.1902
+   ]
+  },
+  "bassist_leg_lower_front": {
+   "src": "sprites/bassist_leg_lower_front.webp",
+   "w": 64,
+   "h": 182,
+   "pivot": [
+    0.3125,
+    0.1923
+   ]
+  },
+  "bassist_leg_upper_back": {
+   "src": "sprites/bassist_leg_upper_back.webp",
+   "w": 76,
+   "h": 188,
+   "pivot": [
+    0.4605,
+    0.0372
+   ]
+  },
+  "bassist_leg_upper_front": {
+   "src": "sprites/bassist_leg_upper_front.webp",
+   "w": 84,
+   "h": 191,
+   "pivot": [
+    0.5,
+    0.0524
+   ]
+  },
+  "bassist_master": {
+   "src": "ref/bassist_master.webp",
+   "w": 510,
+   "h": 735,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "bassist_torso": {
+   "src": "sprites/bassist_torso.webp",
+   "w": 228,
+   "h": 421,
+   "pivot": [
+    0.5175,
+    0.6342
+   ]
+  },
+  "bg_axeman_0": {
+   "src": "backgrounds/bg_axeman_0.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "bg_axeman_1": {
+   "src": "backgrounds/bg_axeman_1.webp",
+   "w": 2048,
+   "h": 1152,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "bg_axeman_2": {
+   "src": "backgrounds/bg_axeman_2.webp",
+   "w": 2048,
+   "h": 344,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "bg_axeman_3": {
+   "src": "backgrounds/bg_axeman_3.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "bg_bassist_0": {
+   "src": "backgrounds/bg_bassist_0.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "bg_bassist_1": {
+   "src": "backgrounds/bg_bassist_1.webp",
+   "w": 2048,
+   "h": 1152,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "bg_bassist_2": {
+   "src": "backgrounds/bg_bassist_2.webp",
+   "w": 2048,
+   "h": 344,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "bg_bassist_3": {
+   "src": "backgrounds/bg_bassist_3.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "bg_drummer_0": {
+   "src": "backgrounds/bg_drummer_0.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "bg_drummer_1": {
+   "src": "backgrounds/bg_drummer_1.webp",
+   "w": 2048,
+   "h": 1152,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "bg_drummer_2": {
+   "src": "backgrounds/bg_drummer_2.webp",
+   "w": 2048,
+   "h": 344,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "bg_drummer_3": {
+   "src": "backgrounds/bg_drummer_3.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "bg_guitarist_0": {
+   "src": "backgrounds/bg_guitarist_0.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "bg_guitarist_1": {
+   "src": "backgrounds/bg_guitarist_1.webp",
+   "w": 2048,
+   "h": 1152,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "bg_guitarist_2": {
+   "src": "backgrounds/bg_guitarist_2.webp",
+   "w": 2048,
+   "h": 344,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "bg_guitarist_3": {
+   "src": "backgrounds/bg_guitarist_3.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "bg_map": {
+   "src": "backgrounds/bg_map.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "bg_title": {
+   "src": "backgrounds/bg_title.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "bg_vocalist_0": {
+   "src": "backgrounds/bg_vocalist_0.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "bg_vocalist_1": {
+   "src": "backgrounds/bg_vocalist_1.webp",
+   "w": 2048,
+   "h": 1152,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "bg_vocalist_2": {
+   "src": "backgrounds/bg_vocalist_2.webp",
+   "w": 2048,
+   "h": 344,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "bg_vocalist_3": {
+   "src": "backgrounds/bg_vocalist_3.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "cut_axeman_intro": {
+   "src": "cutscenes/cut_axeman_intro.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "cut_axeman_outro": {
+   "src": "cutscenes/cut_axeman_outro.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "cut_bassist_intro": {
+   "src": "cutscenes/cut_bassist_intro.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "cut_bassist_outro": {
+   "src": "cutscenes/cut_bassist_outro.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "cut_drummer_intro": {
+   "src": "cutscenes/cut_drummer_intro.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "cut_drummer_outro": {
+   "src": "cutscenes/cut_drummer_outro.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "cut_ending_1": {
+   "src": "cutscenes/cut_ending_1.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "cut_ending_2": {
+   "src": "cutscenes/cut_ending_2.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "cut_guitarist_intro": {
+   "src": "cutscenes/cut_guitarist_intro.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "cut_guitarist_outro": {
+   "src": "cutscenes/cut_guitarist_outro.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "cut_intro_1": {
+   "src": "cutscenes/cut_intro_1.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "cut_intro_2": {
+   "src": "cutscenes/cut_intro_2.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "cut_intro_3": {
+   "src": "cutscenes/cut_intro_3.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "cut_vocalist_intro": {
+   "src": "cutscenes/cut_vocalist_intro.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "cut_vocalist_outro": {
+   "src": "cutscenes/cut_vocalist_outro.webp",
+   "w": 1920,
+   "h": 1080,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "drummer_arm_lower_back": {
+   "src": "sprites/drummer_arm_lower_back.webp",
+   "w": 172,
+   "h": 149,
+   "pivot": [
+    0.2558,
+    0.1074
+   ]
+  },
+  "drummer_arm_lower_back2": {
+   "src": "sprites/drummer_arm_lower_back2.webp",
+   "w": 209,
+   "h": 144,
+   "pivot": [
+    0.2057,
+    0.1042
+   ]
+  },
+  "drummer_arm_lower_front": {
+   "src": "sprites/drummer_arm_lower_front.webp",
+   "w": 171,
+   "h": 146,
+   "pivot": [
+    0.7251,
+    0.1233
+   ]
+  },
+  "drummer_arm_lower_front2": {
+   "src": "sprites/drummer_arm_lower_front2.webp",
+   "w": 205,
+   "h": 171,
+   "pivot": [
+    0.6049,
+    0.2632
+   ]
+  },
+  "drummer_arm_upper_back": {
+   "src": "sprites/drummer_arm_upper_back.webp",
+   "w": 131,
+   "h": 75,
+   "pivot": [
+    0.916,
+    0.24
+   ]
+  },
+  "drummer_arm_upper_back2": {
+   "src": "sprites/drummer_arm_upper_back2.webp",
+   "w": 137,
+   "h": 61,
+   "pivot": [
+    0.8905,
+    0.2787
+   ]
+  },
+  "drummer_arm_upper_front": {
+   "src": "sprites/drummer_arm_upper_front.webp",
+   "w": 146,
+   "h": 81,
+   "pivot": [
+    0.1027,
+    0.2346
+   ]
+  },
+  "drummer_arm_upper_front2": {
+   "src": "sprites/drummer_arm_upper_front2.webp",
+   "w": 138,
+   "h": 77,
+   "pivot": [
+    -0.1232,
+    0.2208
+   ]
+  },
+  "drummer_head_hurt": {
+   "src": "sprites/drummer_head_hurt.webp",
+   "w": 205,
+   "h": 209,
+   "pivot": [
+    0.5317,
+    0.9665
+   ]
+  },
+  "drummer_head_neutral": {
+   "src": "sprites/drummer_head_neutral.webp",
+   "w": 205,
+   "h": 209,
+   "pivot": [
+    0.5171,
+    0.9665
+   ]
+  },
+  "drummer_head_shout": {
+   "src": "sprites/drummer_head_shout.webp",
+   "w": 206,
+   "h": 212,
+   "pivot": [
+    0.534,
+    0.967
+   ]
+  },
+  "drummer_instrument": {
+   "src": "sprites/drummer_instrument.webp",
+   "w": 288,
+   "h": 315,
+   "pivot": [
+    0.5,
+    0.9746
+   ]
+  },
+  "drummer_leg_lower_back": {
+   "src": "sprites/drummer_leg_lower_back.webp",
+   "w": 152,
+   "h": 224,
+   "pivot": [
+    0.5526,
+    0.4955
+   ]
+  },
+  "drummer_leg_lower_front": {
+   "src": "sprites/drummer_leg_lower_front.webp",
+   "w": 165,
+   "h": 223,
+   "pivot": [
+    0.4606,
+    0.5067
+   ]
+  },
+  "drummer_leg_upper_back": {
+   "src": "sprites/drummer_leg_upper_back.webp",
+   "w": 82,
+   "h": 145,
+   "pivot": [
+    0.4146,
+    0.0483
+   ]
+  },
+  "drummer_leg_upper_front": {
+   "src": "sprites/drummer_leg_upper_front.webp",
+   "w": 81,
+   "h": 145,
+   "pivot": [
+    0.5556,
+    0.0483
+   ]
+  },
+  "drummer_master": {
+   "src": "ref/drummer_master.webp",
+   "w": 658,
+   "h": 689,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "drummer_torso": {
+   "src": "sprites/drummer_torso.webp",
+   "w": 254,
+   "h": 257,
+   "pivot": [
+    0.5,
+    0.9728
+   ]
+  },
+  "fx_note_shot": {
+   "src": "sprites/fx_note_shot.webp",
+   "w": 160,
+   "h": 92,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  "fx_note_shot_beat": {
+   "src": "sprites/fx_note_shot_beat.webp",
+   "w": 130,
+   "h": 70,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  "guitarist_arm_lower_back": {
+   "src": "sprites/guitarist_arm_lower_back.webp",
+   "w": 141,
+   "h": 189,
+   "pivot": [
+    0.234,
+    0.1534
+   ]
+  },
+  "guitarist_arm_lower_front": {
+   "src": "sprites/guitarist_arm_lower_front.webp",
+   "w": 140,
+   "h": 140,
+   "pivot": [
+    0.7786,
+    0.2071
+   ]
+  },
+  "guitarist_arm_upper_back": {
+   "src": "sprites/guitarist_arm_upper_back.webp",
+   "w": 118,
+   "h": 152,
+   "pivot": [
+    0.7966,
+    0.0658
+   ]
+  },
+  "guitarist_arm_upper_front": {
+   "src": "sprites/guitarist_arm_upper_front.webp",
+   "w": 115,
+   "h": 142,
+   "pivot": [
+    0.1478,
+    0.0845
+   ]
+  },
+  "guitarist_foot_back": {
+   "src": "sprites/guitarist_foot_back.webp",
+   "w": 160,
+   "h": 81,
+   "pivot": [
+    0.2938,
+    0.1605
+   ]
+  },
+  "guitarist_foot_front": {
+   "src": "sprites/guitarist_foot_front.webp",
+   "w": 163,
+   "h": 78,
+   "pivot": [
+    0.2883,
+    0.1538
+   ]
+  },
+  "guitarist_head_hurt": {
+   "src": "sprites/guitarist_head_hurt.webp",
+   "w": 154,
+   "h": 181,
+   "pivot": [
+    0.5,
+    0.9779
+   ]
+  },
+  "guitarist_head_neutral": {
+   "src": "sprites/guitarist_head_neutral.webp",
+   "w": 163,
+   "h": 207,
+   "pivot": [
+    0.5215,
+    0.9372
+   ]
+  },
+  "guitarist_head_shout": {
+   "src": "sprites/guitarist_head_shout.webp",
+   "w": 159,
+   "h": 216,
+   "pivot": [
+    0.478,
+    0.9491
+   ]
+  },
+  "guitarist_instrument": {
+   "src": "sprites/guitarist_instrument.webp",
+   "w": 404,
+   "h": 321,
+   "pivot": [
+    0.2748,
+    0.595
+   ]
+  },
+  "guitarist_leg_lower_back": {
+   "src": "sprites/guitarist_leg_lower_back.webp",
+   "w": 82,
+   "h": 180,
+   "pivot": [
+    0.561,
+    0.2278
+   ]
+  },
+  "guitarist_leg_lower_front": {
+   "src": "sprites/guitarist_leg_lower_front.webp",
+   "w": 80,
+   "h": 179,
+   "pivot": [
+    0.4625,
+    0.2291
+   ]
+  },
+  "guitarist_leg_upper_back": {
+   "src": "sprites/guitarist_leg_upper_back.webp",
+   "w": 98,
+   "h": 189,
+   "pivot": [
+    0.5102,
+    0.0476
+   ]
+  },
+  "guitarist_leg_upper_front": {
+   "src": "sprites/guitarist_leg_upper_front.webp",
+   "w": 98,
+   "h": 186,
+   "pivot": [
+    0.4898,
+    0.0484
+   ]
+  },
+  "guitarist_master": {
+   "src": "ref/guitarist_master.webp",
+   "w": 470,
+   "h": 719,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "guitarist_torso": {
+   "src": "sprites/guitarist_torso.webp",
+   "w": 183,
+   "h": 283,
+   "pivot": [
+    0.5738,
+    0.9753
+   ]
+  },
+  "por_axeman_angry": {
+   "src": "portraits/por_axeman_angry.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_axeman_hurt": {
+   "src": "portraits/por_axeman_hurt.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_axeman_neutral": {
+   "src": "portraits/por_axeman_neutral.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_axeman_smile": {
+   "src": "portraits/por_axeman_smile.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_axeman_surprised": {
+   "src": "portraits/por_axeman_surprised.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_bassist_angry": {
+   "src": "portraits/por_bassist_angry.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_bassist_hurt": {
+   "src": "portraits/por_bassist_hurt.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_bassist_neutral": {
+   "src": "portraits/por_bassist_neutral.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_bassist_smile": {
+   "src": "portraits/por_bassist_smile.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_bassist_surprised": {
+   "src": "portraits/por_bassist_surprised.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_drummer_angry": {
+   "src": "portraits/por_drummer_angry.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_drummer_hurt": {
+   "src": "portraits/por_drummer_hurt.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_drummer_neutral": {
+   "src": "portraits/por_drummer_neutral.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_drummer_smile": {
+   "src": "portraits/por_drummer_smile.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_drummer_surprised": {
+   "src": "portraits/por_drummer_surprised.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_guitarist_angry": {
+   "src": "portraits/por_guitarist_angry.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_guitarist_hurt": {
+   "src": "portraits/por_guitarist_hurt.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_guitarist_neutral": {
+   "src": "portraits/por_guitarist_neutral.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_guitarist_smile": {
+   "src": "portraits/por_guitarist_smile.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_guitarist_surprised": {
+   "src": "portraits/por_guitarist_surprised.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_striker_angry": {
+   "src": "portraits/por_striker_angry.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_striker_hurt": {
+   "src": "portraits/por_striker_hurt.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_striker_neutral": {
+   "src": "portraits/por_striker_neutral.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_striker_smile": {
+   "src": "portraits/por_striker_smile.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_striker_surprised": {
+   "src": "portraits/por_striker_surprised.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_vocalist_angry": {
+   "src": "portraits/por_vocalist_angry.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_vocalist_hurt": {
+   "src": "portraits/por_vocalist_hurt.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_vocalist_neutral": {
+   "src": "portraits/por_vocalist_neutral.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_vocalist_smile": {
+   "src": "portraits/por_vocalist_smile.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "por_vocalist_surprised": {
+   "src": "portraits/por_vocalist_surprised.webp",
+   "w": 512,
+   "h": 512,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "striker_arm_lower_back": {
+   "src": "sprites/striker_arm_lower_back.webp",
+   "w": 116,
+   "h": 237,
+   "pivot": [
+    0.6034,
+    0.1139
+   ]
+  },
+  "striker_arm_lower_front": {
+   "src": "sprites/striker_arm_lower_front.webp",
+   "w": 83,
+   "h": 173,
+   "pivot": [
+    0.7831,
+    0.1445
+   ]
+  },
+  "striker_arm_upper_back": {
+   "src": "sprites/striker_arm_upper_back.webp",
+   "w": 94,
+   "h": 127,
+   "pivot": [
+    0.8404,
+    0.0236
+   ]
+  },
+  "striker_arm_upper_front": {
+   "src": "sprites/striker_arm_upper_front.webp",
+   "w": 103,
+   "h": 161,
+   "pivot": [
+    0.4369,
+    0.0807
+   ]
+  },
+  "striker_foot_back": {
+   "src": "sprites/striker_foot_back.webp",
+   "w": 153,
+   "h": 75,
+   "pivot": [
+    0.719,
+    0.0667
+   ]
+  },
+  "striker_foot_front": {
+   "src": "sprites/striker_foot_front.webp",
+   "w": 161,
+   "h": 62,
+   "pivot": [
+    0.1739,
+    0.0806
+   ]
+  },
+  "striker_head_determined": {
+   "src": "sprites/striker_head_determined.webp",
+   "w": 197,
+   "h": 207,
+   "pivot": [
+    0.5431,
+    0.9758
+   ]
+  },
+  "striker_head_hurt": {
+   "src": "sprites/striker_head_hurt.webp",
+   "w": 197,
+   "h": 209,
+   "pivot": [
+    0.5431,
+    0.9761
+   ]
+  },
+  "striker_head_neutral": {
+   "src": "sprites/striker_head_neutral.webp",
+   "w": 197,
+   "h": 204,
+   "pivot": [
+    0.5381,
+    0.9902
+   ]
+  },
+  "striker_head_shout": {
+   "src": "sprites/striker_head_shout.webp",
+   "w": 197,
+   "h": 211,
+   "pivot": [
+    0.5127,
+    0.9858
+   ]
+  },
+  "striker_instrument": {
+   "src": "sprites/striker_instrument.webp",
+   "w": 346,
+   "h": 139,
+   "pivot": [
+    0.4971,
+    0.5252
+   ]
+  },
+  "striker_instrument_held": {
+   "src": "sprites/striker_instrument_held.webp",
+   "w": 143,
+   "h": 305,
+   "pivot": [
+    0.3497,
+    0.5639
+   ]
+  },
+  "striker_leg_lower_back": {
+   "src": "sprites/striker_leg_lower_back.webp",
+   "w": 94,
+   "h": 135,
+   "pivot": [
+    0.4865,
+    0.044
+   ]
+  },
+  "striker_leg_lower_front": {
+   "src": "sprites/striker_leg_lower_front.webp",
+   "w": 88,
+   "h": 135,
+   "pivot": [
+    0.4951,
+    0.0377
+   ]
+  },
+  "striker_leg_upper_back": {
+   "src": "sprites/striker_leg_upper_back.webp",
+   "w": 84,
+   "h": 123,
+   "pivot": [
+    0.5758,
+    0.0483
+   ]
+  },
+  "striker_leg_upper_front": {
+   "src": "sprites/striker_leg_upper_front.webp",
+   "w": 94,
+   "h": 142,
+   "pivot": [
+    0.5,
+    0.0419
+   ]
+  },
+  "striker_master": {
+   "src": "ref/striker_master.webp",
+   "w": 473,
+   "h": 699,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "striker_torso": {
+   "src": "sprites/striker_torso.webp",
+   "w": 186,
+   "h": 195,
+   "pivot": [
+    0.6667,
+    0.9795
+   ]
+  },
+  "ui_logo_en": {
+   "src": "ui/ui_logo_en.webp",
+   "w": 1200,
+   "h": 300,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  "ui_logo_hi": {
+   "src": "ui/ui_logo_hi.webp",
+   "w": 1200,
+   "h": 300,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  "ui_logo_tr": {
+   "src": "ui/ui_logo_tr.webp",
+   "w": 1200,
+   "h": 300,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  "ui_marker_axeman": {
+   "src": "ui/ui_marker_axeman.webp",
+   "w": 160,
+   "h": 160,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  "ui_marker_bassist": {
+   "src": "ui/ui_marker_bassist.webp",
+   "w": 160,
+   "h": 160,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  "ui_marker_drummer": {
+   "src": "ui/ui_marker_drummer.webp",
+   "w": 160,
+   "h": 160,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  "ui_marker_guitarist": {
+   "src": "ui/ui_marker_guitarist.webp",
+   "w": 160,
+   "h": 160,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  "ui_marker_striker": {
+   "src": "ui/ui_marker_striker.webp",
+   "w": 160,
+   "h": 160,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  "ui_marker_vocalist": {
+   "src": "ui/ui_marker_vocalist.webp",
+   "w": 160,
+   "h": 160,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  "ui_note_empty": {
+   "src": "ui/ui_note_empty.webp",
+   "w": 80,
+   "h": 80,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  "ui_note_full": {
+   "src": "ui/ui_note_full.webp",
+   "w": 80,
+   "h": 80,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  "vocalist_arm_lower_back": {
+   "src": "sprites/vocalist_arm_lower_back.webp",
+   "w": 166,
+   "h": 97,
+   "pivot": [
+    0.1446,
+    0.8144
+   ]
+  },
+  "vocalist_arm_lower_front": {
+   "src": "sprites/vocalist_arm_lower_front.webp",
+   "w": 218,
+   "h": 194,
+   "pivot": [
+    0.0917,
+    0.8247
+   ]
+  },
+  "vocalist_arm_upper_back": {
+   "src": "sprites/vocalist_arm_upper_back.webp",
+   "w": 108,
+   "h": 152,
+   "pivot": [
+    0.3426,
+    0.1118
+   ]
+  },
+  "vocalist_arm_upper_front": {
+   "src": "sprites/vocalist_arm_upper_front.webp",
+   "w": 116,
+   "h": 173,
+   "pivot": [
+    0.6897,
+    0.0578
+   ]
+  },
+  "vocalist_foot_back": {
+   "src": "sprites/vocalist_foot_back.webp",
+   "w": 100,
+   "h": 241,
+   "pivot": [
+    0.46,
+    0.0373
+   ]
+  },
+  "vocalist_foot_front": {
+   "src": "sprites/vocalist_foot_front.webp",
+   "w": 99,
+   "h": 241,
+   "pivot": [
+    0.5354,
+    0.0373
+   ]
+  },
+  "vocalist_head_hurt": {
+   "src": "sprites/vocalist_head_hurt.webp",
+   "w": 250,
+   "h": 336,
+   "pivot": [
+    0.452,
+    0.7202
+   ]
+  },
+  "vocalist_head_neutral": {
+   "src": "sprites/vocalist_head_neutral.webp",
+   "w": 249,
+   "h": 336,
+   "pivot": [
+    0.4538,
+    0.7202
+   ]
+  },
+  "vocalist_head_shout": {
+   "src": "sprites/vocalist_head_shout.webp",
+   "w": 249,
+   "h": 336,
+   "pivot": [
+    0.4538,
+    0.7202
+   ]
+  },
+  "vocalist_instrument": {
+   "src": "sprites/vocalist_instrument.webp",
+   "w": 110,
+   "h": 421,
+   "pivot": [
+    0.5,
+    0.9762
+   ]
+  },
+  "vocalist_master": {
+   "src": "ref/vocalist_master.webp",
+   "w": 421,
+   "h": 727,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  },
+  "vocalist_mouth_sheet": {
+   "src": "sprites/vocalist_mouth_sheet.webp",
+   "w": 2040,
+   "h": 333,
+   "pivot": [
+    0.5,
+    1.0
+   ],
+   "frames": {
+    "cols": 8,
+    "rows": 1,
+    "count": 8
+   }
+  },
+  "vocalist_skirt": {
+   "src": "sprites/vocalist_skirt.webp",
+   "w": 212,
+   "h": 470,
+   "pivot": [
+    0.4575,
+    0.0234
+   ]
+  },
+  "vocalist_torso": {
+   "src": "sprites/vocalist_torso.webp",
+   "w": 167,
+   "h": 196,
+   "pivot": [
+    0.5449,
+    0.9796
+   ]
+  }
+ },
+ "audio": {}
+}

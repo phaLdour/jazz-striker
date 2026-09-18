@@ -1,0 +1,1270 @@
+{
+ "striker": {
+  "height": 707.8,
+  "hipY": 316.8,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "x": 0,
+    "y": -316.8,
+    "image": null,
+    "z": 0
+   },
+   {
+    "name": "torso",
+    "parent": "root",
+    "x": 0,
+    "y": 0,
+    "z": 5,
+    "image": "striker_torso",
+    "pivot": [
+     0.6667,
+     0.9795
+    ],
+    "w": 186,
+    "h": 195
+   },
+   {
+    "name": "head",
+    "parent": "torso",
+    "x": -9.0,
+    "y": -189.0,
+    "z": 6,
+    "image": "striker_head_neutral",
+    "pivot": [
+     0.5381,
+     0.9902
+    ],
+    "w": 197,
+    "h": 204
+   },
+   {
+    "name": "arm_upper_back",
+    "parent": "torso",
+    "x": -94.0,
+    "y": -74.0,
+    "z": 1,
+    "image": "striker_arm_upper_back",
+    "pivot": [
+     0.8404,
+     0.0236
+    ],
+    "w": 94,
+    "h": 127
+   },
+   {
+    "name": "arm_lower_back",
+    "parent": "arm_upper_back",
+    "x": -50.0,
+    "y": 98.0,
+    "z": 1,
+    "image": "striker_arm_lower_back",
+    "pivot": [
+     0.6034,
+     0.1139
+    ],
+    "w": 116,
+    "h": 237
+   },
+   {
+    "name": "hand_back",
+    "parent": "arm_lower_back",
+    "x": -17.0,
+    "y": 140.0,
+    "z": 1.5,
+    "image": null
+   },
+   {
+    "name": "arm_upper_front",
+    "parent": "torso",
+    "x": 60.0,
+    "y": -102.0,
+    "z": 8,
+    "image": "striker_arm_upper_front",
+    "pivot": [
+     0.4369,
+     0.0807
+    ],
+    "w": 103,
+    "h": 161
+   },
+   {
+    "name": "arm_lower_front",
+    "parent": "arm_upper_front",
+    "x": 53.0,
+    "y": 120.0,
+    "z": 8,
+    "image": "striker_arm_lower_front",
+    "pivot": [
+     0.7831,
+     0.1445
+    ],
+    "w": 83,
+    "h": 173
+   },
+   {
+    "name": "hand_front",
+    "parent": "arm_lower_front",
+    "x": -30.0,
+    "y": 105.0,
+    "z": 9,
+    "image": null
+   },
+   {
+    "name": "leg_upper_back",
+    "parent": "root",
+    "x": -27.0,
+    "y": -2.0,
+    "z": 2,
+    "image": "striker_leg_upper_back",
+    "pivot": [
+     0.5758,
+     0.0483
+    ],
+    "w": 84,
+    "h": 123
+   },
+   {
+    "name": "leg_lower_back",
+    "parent": "leg_upper_back",
+    "x": -19.6,
+    "y": 115.6,
+    "z": 2,
+    "image": "striker_leg_lower_back",
+    "pivot": [
+     0.4865,
+     0.044
+    ],
+    "w": 94,
+    "h": 135
+   },
+   {
+    "name": "foot_back",
+    "parent": "leg_lower_back",
+    "x": 6.8,
+    "y": 127.5,
+    "z": 2.5,
+    "image": "striker_foot_back",
+    "pivot": [
+     0.719,
+     0.0667
+    ],
+    "w": 153,
+    "h": 75
+   },
+   {
+    "name": "leg_upper_front",
+    "parent": "root",
+    "x": 28.0,
+    "y": -2.0,
+    "z": 4,
+    "image": "striker_leg_upper_front",
+    "pivot": [
+     0.5,
+     0.0419
+    ],
+    "w": 94,
+    "h": 142
+   },
+   {
+    "name": "leg_lower_front",
+    "parent": "leg_upper_front",
+    "x": 0.0,
+    "y": 133.4,
+    "z": 4,
+    "image": "striker_leg_lower_front",
+    "pivot": [
+     0.4951,
+     0.0377
+    ],
+    "w": 88,
+    "h": 135
+   },
+   {
+    "name": "foot_front",
+    "parent": "leg_lower_front",
+    "x": 0.0,
+    "y": 128.3,
+    "z": 4.5,
+    "image": "striker_foot_front",
+    "pivot": [
+     0.1739,
+     0.0806
+    ],
+    "w": 161,
+    "h": 62
+   },
+   {
+    "name": "instrument",
+    "parent": "hand_front",
+    "x": 0,
+    "y": 0,
+    "z": 9.5,
+    "image": "striker_instrument_held",
+    "pivot": [
+     0.3497,
+     0.5639
+    ],
+    "w": 143,
+    "h": 305
+   }
+  ],
+  "heads": {
+   "neutral": "striker_head_neutral",
+   "determined": "striker_head_determined",
+   "hurt": "striker_head_hurt",
+   "shout": "striker_head_shout"
+  },
+  "width": 297.6
+ },
+ "axeman": {
+  "height": 828.0,
+  "hipY": 370.0,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "x": 0,
+    "y": -370.0,
+    "image": null,
+    "z": 0
+   },
+   {
+    "name": "torso",
+    "parent": "root",
+    "x": 0,
+    "y": 0,
+    "z": 5,
+    "image": "axeman_torso",
+    "pivot": [
+     0.4986,
+     0.9835
+    ],
+    "w": 353,
+    "h": 363
+   },
+   {
+    "name": "head",
+    "parent": "torso",
+    "x": 38.0,
+    "y": -271.0,
+    "z": 6,
+    "image": "axeman_head_neutral",
+    "pivot": [
+     0.5078,
+     0.9639
+    ],
+    "w": 193,
+    "h": 194
+   },
+   {
+    "name": "arm_upper_back",
+    "parent": "torso",
+    "x": -122.0,
+    "y": -108.0,
+    "z": 1,
+    "image": "axeman_arm_upper_back",
+    "pivot": [
+     0.6325,
+     0.1069
+    ],
+    "w": 117,
+    "h": 159
+   },
+   {
+    "name": "arm_lower_back",
+    "parent": "arm_upper_back",
+    "x": -52.0,
+    "y": 108.0,
+    "z": 1,
+    "image": "axeman_arm_lower_back",
+    "pivot": [
+     0.2791,
+     0.1236
+    ],
+    "w": 129,
+    "h": 267
+   },
+   {
+    "name": "hand_back",
+    "parent": "arm_lower_back",
+    "x": 30.0,
+    "y": 160.0,
+    "z": 1.5,
+    "image": null
+   },
+   {
+    "name": "arm_upper_front",
+    "parent": "torso",
+    "x": 138.0,
+    "y": -243.0,
+    "z": 8,
+    "image": "axeman_arm_upper_front",
+    "pivot": [
+     0.3162,
+     0.1069
+    ],
+    "w": 117,
+    "h": 159
+   },
+   {
+    "name": "arm_lower_front",
+    "parent": "arm_upper_front",
+    "x": 60.0,
+    "y": 108.0,
+    "z": 8,
+    "image": "axeman_arm_lower_front",
+    "pivot": [
+     0.7209,
+     0.1236
+    ],
+    "w": 129,
+    "h": 267
+   },
+   {
+    "name": "hand_front",
+    "parent": "arm_lower_front",
+    "x": -30.0,
+    "y": 160.0,
+    "z": 9,
+    "image": null
+   },
+   {
+    "name": "leg_upper_back",
+    "parent": "root",
+    "x": -42.0,
+    "y": -33.0,
+    "z": 2,
+    "image": "axeman_leg_upper_back",
+    "pivot": [
+     0.5203,
+     0.0437
+    ],
+    "w": 123,
+    "h": 229
+   },
+   {
+    "name": "leg_lower_back",
+    "parent": "leg_upper_back",
+    "x": -7.0,
+    "y": 212.0,
+    "z": 2,
+    "image": "axeman_leg_lower_back",
+    "pivot": [
+     0.6286,
+     0.0443
+    ],
+    "w": 175,
+    "h": 203
+   },
+   {
+    "name": "leg_upper_front",
+    "parent": "root",
+    "x": 63.0,
+    "y": -33.0,
+    "z": 4,
+    "image": "axeman_leg_upper_front",
+    "pivot": [
+     0.497,
+     0.0332
+    ],
+    "w": 167,
+    "h": 241
+   },
+   {
+    "name": "leg_lower_front",
+    "parent": "leg_upper_front",
+    "x": 5.0,
+    "y": 223.0,
+    "z": 4,
+    "image": "axeman_leg_lower_front",
+    "pivot": [
+     0.4734,
+     0.0526
+    ],
+    "w": 188,
+    "h": 190
+   },
+   {
+    "name": "instrument",
+    "parent": "torso",
+    "x": 88.0,
+    "y": -143.0,
+    "z": 7,
+    "image": "axeman_instrument",
+    "pivot": [
+     0.4621,
+     0.1905
+    ],
+    "w": 290,
+    "h": 504
+   }
+  ],
+  "heads": {
+   "neutral": "axeman_head_neutral",
+   "hurt": "axeman_head_hurt",
+   "shout": "axeman_head_shout"
+  },
+  "width": 564.8
+ },
+ "guitarist": {
+  "height": 773.0,
+  "hipY": 312.0,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "x": 0,
+    "y": -312.0,
+    "image": null,
+    "z": 0
+   },
+   {
+    "name": "torso",
+    "parent": "root",
+    "x": 0,
+    "y": 0,
+    "z": 5,
+    "image": "guitarist_torso",
+    "pivot": [
+     0.5738,
+     0.9753
+    ],
+    "w": 183,
+    "h": 283
+   },
+   {
+    "name": "head",
+    "parent": "torso",
+    "x": 5.0,
+    "y": -267.0,
+    "z": 6,
+    "image": "guitarist_head_neutral",
+    "pivot": [
+     0.5215,
+     0.9372
+    ],
+    "w": 163,
+    "h": 207
+   },
+   {
+    "name": "arm_upper_back",
+    "parent": "torso",
+    "x": -75.0,
+    "y": -210.0,
+    "z": 1,
+    "image": "guitarist_arm_upper_back",
+    "pivot": [
+     0.7966,
+     0.0658
+    ],
+    "w": 118,
+    "h": 152
+   },
+   {
+    "name": "arm_lower_back",
+    "parent": "arm_upper_back",
+    "x": -60.0,
+    "y": 112.0,
+    "z": 1,
+    "image": "guitarist_arm_lower_back",
+    "pivot": [
+     0.234,
+     0.1534
+    ],
+    "w": 141,
+    "h": 189
+   },
+   {
+    "name": "hand_back",
+    "parent": "arm_lower_back",
+    "x": 55.0,
+    "y": 115.0,
+    "z": 1.5,
+    "image": null
+   },
+   {
+    "name": "arm_upper_front",
+    "parent": "torso",
+    "x": 82.0,
+    "y": -220.0,
+    "z": 6.5,
+    "image": "guitarist_arm_upper_front",
+    "pivot": [
+     0.1478,
+     0.0845
+    ],
+    "w": 115,
+    "h": 142
+   },
+   {
+    "name": "arm_lower_front",
+    "parent": "arm_upper_front",
+    "x": 67.0,
+    "y": 100.0,
+    "z": 6.5,
+    "image": "guitarist_arm_lower_front",
+    "pivot": [
+     0.7786,
+     0.2071
+    ],
+    "w": 140,
+    "h": 140
+   },
+   {
+    "name": "hand_front",
+    "parent": "arm_lower_front",
+    "x": -80.0,
+    "y": 70.0,
+    "z": 9,
+    "image": null
+   },
+   {
+    "name": "leg_upper_back",
+    "parent": "root",
+    "x": -32.0,
+    "y": -17.0,
+    "z": 2,
+    "image": "guitarist_leg_upper_back",
+    "pivot": [
+     0.5102,
+     0.0476
+    ],
+    "w": 98,
+    "h": 189
+   },
+   {
+    "name": "leg_lower_back",
+    "parent": "leg_upper_back",
+    "x": -2.0,
+    "y": 138.0,
+    "z": 2,
+    "image": "guitarist_leg_lower_back",
+    "pivot": [
+     0.561,
+     0.2278
+    ],
+    "w": 82,
+    "h": 180
+   },
+   {
+    "name": "foot_back",
+    "parent": "leg_lower_back",
+    "x": -1.0,
+    "y": 128.0,
+    "z": 2.5,
+    "image": "guitarist_foot_back",
+    "pivot": [
+     0.2938,
+     0.1605
+    ],
+    "w": 160,
+    "h": 81
+   },
+   {
+    "name": "leg_upper_front",
+    "parent": "root",
+    "x": 35.0,
+    "y": -17.0,
+    "z": 4,
+    "image": "guitarist_leg_upper_front",
+    "pivot": [
+     0.4898,
+     0.0484
+    ],
+    "w": 98,
+    "h": 186
+   },
+   {
+    "name": "leg_lower_front",
+    "parent": "leg_upper_front",
+    "x": 2.0,
+    "y": 135.0,
+    "z": 4,
+    "image": "guitarist_leg_lower_front",
+    "pivot": [
+     0.4625,
+     0.2291
+    ],
+    "w": 80,
+    "h": 179
+   },
+   {
+    "name": "foot_front",
+    "parent": "leg_lower_front",
+    "x": 2.0,
+    "y": 128.0,
+    "z": 4.5,
+    "image": "guitarist_foot_front",
+    "pivot": [
+     0.2883,
+     0.1538
+    ],
+    "w": 163,
+    "h": 78
+   },
+   {
+    "name": "instrument",
+    "parent": "torso",
+    "x": 22.0,
+    "y": -67.0,
+    "z": 7,
+    "image": "guitarist_instrument",
+    "pivot": [
+     0.2748,
+     0.595
+    ],
+    "w": 404,
+    "h": 321
+   }
+  ],
+  "heads": {
+   "neutral": "guitarist_head_neutral",
+   "hurt": "guitarist_head_hurt",
+   "shout": "guitarist_head_shout"
+  },
+  "width": 292.8
+ },
+ "drummer": {
+  "height": 622.0,
+  "hipY": 204.0,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "x": 0,
+    "y": -204.0,
+    "image": null,
+    "z": 0
+   },
+   {
+    "name": "torso",
+    "parent": "root",
+    "x": 0,
+    "y": 0,
+    "z": 5,
+    "image": "drummer_torso",
+    "pivot": [
+     0.5,
+     0.9728
+    ],
+    "w": 254,
+    "h": 257
+   },
+   {
+    "name": "head",
+    "parent": "torso",
+    "x": 21.0,
+    "y": -216.0,
+    "z": 6,
+    "image": "drummer_head_neutral",
+    "pivot": [
+     0.5171,
+     0.9665
+    ],
+    "w": 205,
+    "h": 209
+   },
+   {
+    "name": "arm_upper_back",
+    "parent": "torso",
+    "x": -106.0,
+    "y": -173.0,
+    "z": 1,
+    "image": "drummer_arm_upper_back",
+    "pivot": [
+     0.916,
+     0.24
+    ],
+    "w": 131,
+    "h": 75
+   },
+   {
+    "name": "arm_lower_back",
+    "parent": "arm_upper_back",
+    "x": -113.0,
+    "y": 35.0,
+    "z": 1,
+    "image": "drummer_arm_lower_back",
+    "pivot": [
+     0.2558,
+     0.1074
+    ],
+    "w": 172,
+    "h": 149
+   },
+   {
+    "name": "hand_back",
+    "parent": "arm_lower_back",
+    "x": 15.0,
+    "y": 75.0,
+    "z": 1.5,
+    "image": null
+   },
+   {
+    "name": "arm_upper_front",
+    "parent": "torso",
+    "x": 111.0,
+    "y": -173.0,
+    "z": 8,
+    "image": "drummer_arm_upper_front",
+    "pivot": [
+     0.1027,
+     0.2346
+    ],
+    "w": 146,
+    "h": 81
+   },
+   {
+    "name": "arm_lower_front",
+    "parent": "arm_upper_front",
+    "x": 120.0,
+    "y": 40.0,
+    "z": 8,
+    "image": "drummer_arm_lower_front",
+    "pivot": [
+     0.7251,
+     0.1233
+    ],
+    "w": 171,
+    "h": 146
+   },
+   {
+    "name": "hand_front",
+    "parent": "arm_lower_front",
+    "x": -5.0,
+    "y": 75.0,
+    "z": 9,
+    "image": null
+   },
+   {
+    "name": "leg_upper_back",
+    "parent": "root",
+    "x": -46.0,
+    "y": -26.0,
+    "z": 2,
+    "image": "drummer_leg_upper_back",
+    "pivot": [
+     0.4146,
+     0.0483
+    ],
+    "w": 82,
+    "h": 145
+   },
+   {
+    "name": "leg_lower_back",
+    "parent": "leg_upper_back",
+    "x": 8.0,
+    "y": 120.0,
+    "z": 2,
+    "image": "drummer_leg_lower_back",
+    "pivot": [
+     0.5526,
+     0.4955
+    ],
+    "w": 152,
+    "h": 224
+   },
+   {
+    "name": "leg_upper_front",
+    "parent": "root",
+    "x": 44.0,
+    "y": -26.0,
+    "z": 4,
+    "image": "drummer_leg_upper_front",
+    "pivot": [
+     0.5556,
+     0.0483
+    ],
+    "w": 81,
+    "h": 145
+   },
+   {
+    "name": "leg_lower_front",
+    "parent": "leg_upper_front",
+    "x": -6.0,
+    "y": 120.0,
+    "z": 4,
+    "image": "drummer_leg_lower_front",
+    "pivot": [
+     0.4606,
+     0.5067
+    ],
+    "w": 165,
+    "h": 223
+   },
+   {
+    "name": "instrument",
+    "parent": "root",
+    "x": 95,
+    "y": 204.0,
+    "z": 0.5,
+    "image": "drummer_instrument",
+    "pivot": [
+     0.5,
+     0.9746
+    ],
+    "w": 288,
+    "h": 315
+   },
+   {
+    "name": "arm_upper_back2",
+    "parent": "torso",
+    "x": -111.0,
+    "y": -93.0,
+    "z": 0.8,
+    "image": "drummer_arm_upper_back2",
+    "pivot": [
+     0.8905,
+     0.2787
+    ],
+    "w": 137,
+    "h": 61
+   },
+   {
+    "name": "arm_lower_back2",
+    "parent": "arm_upper_back2",
+    "x": -113.0,
+    "y": 22.0,
+    "z": 0.8,
+    "image": "drummer_arm_lower_back2",
+    "pivot": [
+     0.2057,
+     0.1042
+    ],
+    "w": 209,
+    "h": 144
+   },
+   {
+    "name": "arm_upper_front2",
+    "parent": "torso",
+    "x": 117.0,
+    "y": -93.0,
+    "z": 8.2,
+    "image": "drummer_arm_upper_front2",
+    "pivot": [
+     -0.1232,
+     0.2208
+    ],
+    "w": 138,
+    "h": 77
+   },
+   {
+    "name": "arm_lower_front2",
+    "parent": "arm_upper_front2",
+    "x": 110.0,
+    "y": 28.0,
+    "z": 8.2,
+    "image": "drummer_arm_lower_front2",
+    "pivot": [
+     0.6049,
+     0.2632
+    ],
+    "w": 205,
+    "h": 171
+   }
+  ],
+  "heads": {
+   "neutral": "drummer_head_neutral",
+   "hurt": "drummer_head_hurt",
+   "shout": "drummer_head_shout"
+  },
+  "width": 406.4
+ },
+ "bassist": {
+  "height": 756.0,
+  "hipY": 334.0,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "x": 0,
+    "y": -334.0,
+    "image": null,
+    "z": 0
+   },
+   {
+    "name": "torso",
+    "parent": "root",
+    "x": 0,
+    "y": 0,
+    "z": 5,
+    "image": "bassist_torso",
+    "pivot": [
+     0.5175,
+     0.6342
+    ],
+    "w": 228,
+    "h": 421
+   },
+   {
+    "name": "head",
+    "parent": "torso",
+    "x": 12.0,
+    "y": -248.0,
+    "z": 6,
+    "image": "bassist_head_neutral",
+    "pivot": [
+     0.6,
+     0.9508
+    ],
+    "w": 245,
+    "h": 183
+   },
+   {
+    "name": "arm_upper_back",
+    "parent": "torso",
+    "x": -95.0,
+    "y": -208.0,
+    "z": 1,
+    "image": "bassist_arm_upper_back",
+    "pivot": [
+     0.7636,
+     0.0452
+    ],
+    "w": 110,
+    "h": 199
+   },
+   {
+    "name": "arm_lower_back",
+    "parent": "arm_upper_back",
+    "x": -48.0,
+    "y": 158.0,
+    "z": 1,
+    "image": "bassist_arm_lower_back",
+    "pivot": [
+     0.4,
+     0.1416
+    ],
+    "w": 90,
+    "h": 219
+   },
+   {
+    "name": "hand_back",
+    "parent": "arm_lower_back",
+    "x": 17.0,
+    "y": 145.0,
+    "z": 1.5,
+    "image": null
+   },
+   {
+    "name": "arm_upper_front",
+    "parent": "torso",
+    "x": 90.0,
+    "y": -208.0,
+    "z": 8,
+    "image": "bassist_arm_upper_front",
+    "pivot": [
+     0.1338,
+     0.071
+    ],
+    "w": 142,
+    "h": 155
+   },
+   {
+    "name": "arm_lower_front",
+    "parent": "arm_upper_front",
+    "x": 93.0,
+    "y": 114.0,
+    "z": 8,
+    "image": "bassist_arm_lower_front",
+    "pivot": [
+     0.1534,
+     0.4684
+    ],
+    "w": 189,
+    "h": 79
+   },
+   {
+    "name": "hand_front",
+    "parent": "arm_lower_front",
+    "x": 117.0,
+    "y": 8.0,
+    "z": 9,
+    "image": null
+   },
+   {
+    "name": "leg_upper_back",
+    "parent": "root",
+    "x": -25.0,
+    "y": 0.0,
+    "z": 2,
+    "image": "bassist_leg_upper_back",
+    "pivot": [
+     0.4605,
+     0.0372
+    ],
+    "w": 76,
+    "h": 188
+   },
+   {
+    "name": "leg_lower_back",
+    "parent": "leg_upper_back",
+    "x": -5.0,
+    "y": 145.0,
+    "z": 2,
+    "image": "bassist_leg_lower_back",
+    "pivot": [
+     0.5714,
+     0.1902
+    ],
+    "w": 70,
+    "h": 184
+   },
+   {
+    "name": "foot_back",
+    "parent": "leg_lower_back",
+    "x": -7.0,
+    "y": 138.0,
+    "z": 2.5,
+    "image": "bassist_foot_back",
+    "pivot": [
+     0.3333,
+     0.2167
+    ],
+    "w": 138,
+    "h": 60
+   },
+   {
+    "name": "leg_upper_front",
+    "parent": "root",
+    "x": 25.0,
+    "y": 0.0,
+    "z": 4,
+    "image": "bassist_leg_upper_front",
+    "pivot": [
+     0.5,
+     0.0524
+    ],
+    "w": 84,
+    "h": 191
+   },
+   {
+    "name": "leg_lower_front",
+    "parent": "leg_upper_front",
+    "x": -2.0,
+    "y": 145.0,
+    "z": 4,
+    "image": "bassist_leg_lower_front",
+    "pivot": [
+     0.3125,
+     0.1923
+    ],
+    "w": 64,
+    "h": 182
+   },
+   {
+    "name": "foot_front",
+    "parent": "leg_lower_front",
+    "x": -8.0,
+    "y": 138.0,
+    "z": 4.5,
+    "image": "bassist_foot_front",
+    "pivot": [
+     0.2923,
+     0.2031
+    ],
+    "w": 130,
+    "h": 64
+   },
+   {
+    "name": "instrument",
+    "parent": "torso",
+    "x": 20.0,
+    "y": -30.0,
+    "z": 7,
+    "image": "bassist_instrument",
+    "pivot": [
+     0.4716,
+     0.7365
+    ],
+    "w": 176,
+    "h": 539,
+    "rot": 1.0
+   }
+  ],
+  "heads": {
+   "neutral": "bassist_head_neutral",
+   "hurt": "bassist_head_hurt",
+   "shout": "bassist_head_shout"
+  },
+  "width": 364.8
+ },
+ "vocalist": {
+  "height": 822.0,
+  "hipY": 440,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "x": 0,
+    "y": -440,
+    "image": null,
+    "z": 0
+   },
+   {
+    "name": "torso",
+    "parent": "root",
+    "x": 0,
+    "y": 0,
+    "z": 5,
+    "image": "vocalist_torso",
+    "pivot": [
+     0.5449,
+     0.9796
+    ],
+    "w": 167,
+    "h": 196
+   },
+   {
+    "name": "head",
+    "parent": "torso",
+    "x": 5.0,
+    "y": -140.0,
+    "z": 6,
+    "image": "vocalist_head_neutral",
+    "pivot": [
+     0.4538,
+     0.7202
+    ],
+    "w": 249,
+    "h": 336
+   },
+   {
+    "name": "arm_upper_back",
+    "parent": "torso",
+    "x": -58.0,
+    "y": -127.0,
+    "z": 1,
+    "image": "vocalist_arm_upper_back",
+    "pivot": [
+     0.3426,
+     0.1118
+    ],
+    "w": 108,
+    "h": 152
+   },
+   {
+    "name": "arm_lower_back",
+    "parent": "arm_upper_back",
+    "x": 45.0,
+    "y": 117.0,
+    "z": 1,
+    "image": "vocalist_arm_lower_back",
+    "pivot": [
+     0.1446,
+     0.8144
+    ],
+    "w": 166,
+    "h": 97
+   },
+   {
+    "name": "hand_back",
+    "parent": "arm_lower_back",
+    "x": 105.0,
+    "y": -45.0,
+    "z": 1.5,
+    "image": null
+   },
+   {
+    "name": "arm_upper_front",
+    "parent": "torso",
+    "x": 67.0,
+    "y": -127.0,
+    "z": 8,
+    "image": "vocalist_arm_upper_front",
+    "pivot": [
+     0.6897,
+     0.0578
+    ],
+    "w": 116,
+    "h": 173
+   },
+   {
+    "name": "arm_lower_front",
+    "parent": "arm_upper_front",
+    "x": -60.0,
+    "y": 135.0,
+    "z": 8,
+    "image": "vocalist_arm_lower_front",
+    "pivot": [
+     0.0917,
+     0.8247
+    ],
+    "w": 218,
+    "h": 194
+   },
+   {
+    "name": "hand_front",
+    "parent": "arm_lower_front",
+    "x": 165.0,
+    "y": -55.0,
+    "z": 9,
+    "image": null
+   },
+   {
+    "name": "skirt",
+    "parent": "root",
+    "x": 0.0,
+    "y": -25.0,
+    "z": 3,
+    "image": "vocalist_skirt",
+    "pivot": [
+     0.4575,
+     0.0234
+    ],
+    "w": 212,
+    "h": 470
+   },
+   {
+    "name": "foot_back",
+    "parent": "root",
+    "x": -18.0,
+    "y": 210.0,
+    "z": 2,
+    "image": "vocalist_foot_back",
+    "pivot": [
+     0.46,
+     0.0373
+    ],
+    "w": 100,
+    "h": 241
+   },
+   {
+    "name": "foot_front",
+    "parent": "root",
+    "x": 22.0,
+    "y": 210.0,
+    "z": 2.5,
+    "image": "vocalist_foot_front",
+    "pivot": [
+     0.5354,
+     0.0373
+    ],
+    "w": 99,
+    "h": 241
+   },
+   {
+    "name": "instrument",
+    "parent": "root",
+    "x": 95,
+    "y": 440,
+    "z": 4.7,
+    "image": "vocalist_instrument",
+    "pivot": [
+     0.5,
+     0.9762
+    ],
+    "w": 110,
+    "h": 421
+   }
+  ],
+  "heads": {
+   "neutral": "vocalist_head_neutral",
+   "hurt": "vocalist_head_hurt",
+   "shout": "vocalist_head_shout"
+  },
+  "width": 267.2
+ }
+}

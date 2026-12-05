@@ -49,8 +49,56 @@ export function kapiCevapla(durum, dogruMu) {
   };
 }
 
-/** Sokakta yürüme: sınırlar içinde kalır. */
-export const yuru = (x, yon) => Math.min(SOKAK_GENISLIK - 10, Math.max(10, x + yon * 10));
+/** Sokak sınırları (oyuncu kenardan bu kadar içeride kalır) ve kısa dokunuşun adım mesafesi. */
+export const SOKAK_SOL = 10;
+export const SOKAK_SAG = SOKAK_GENISLIK - 10;
+export const ADIM = 10;
+/** Basılı tutarken sürekli yürüme hızı (sokak birimi / saniye; sokak 360 birim → ~3 sn'de baştan sona). */
+export const YURUME_HIZI = 120;
+/** Bundan kısa basış "tek dokunuş" sayılır: en az bir adım gidilir. */
+export const KISA_BASIS_MS = 200;
+
+export const sinirla = (x) => Math.min(SOKAK_SAG, Math.max(SOKAK_SOL, x));
+
+/** Sokakta yürüme (tek adım): sınırlar içinde kalır. */
+export const yuru = (x, yon) => sinirla(x + yon * ADIM);
+
+/** Sürekli hareket: dt saniyede yon yönünde hız kadar ilerler, sınırda durur. */
+export const hareketEt = (x, yon, dt, hiz = YURUME_HIZI) => sinirla(x + Math.sign(yon) * hiz * Math.max(0, dt));
+
+/** Yürüyüş durumu: basılıyken sürekli; bırakılınca kısa basışsa adımı tamamlayacak hedefe yürür. */
+export const yuruyusBaslat = (x) => ({ x: sinirla(x), yon: 1, basili: false, hedef: null, basX: x, basT: 0 });
+
+export function yuruyusBas(d, yon, simdi) {
+  const y = yon < 0 ? -1 : 1;
+  return { ...d, yon: y, basili: true, hedef: null, basX: d.x, basT: simdi };
+}
+
+/** Bırakma: kısa basışta başlangıçtan bir adım öteye kadar yürünür (zaten geçildiyse olduğu yerde durur). */
+export function yuruyusBirak(d, simdi) {
+  if (!d.basili) return d;
+  const kisa = simdi - d.basT < KISA_BASIS_MS;
+  if (!kisa) return { ...d, basili: false, hedef: null };
+  const adimSonu = yuru(d.basX, d.yon);
+  const gecti = d.yon > 0 ? d.x >= adimSonu : d.x <= adimSonu;
+  return { ...d, basili: false, hedef: gecti ? null : adimSonu };
+}
+
+/** Bir kare ilerletir (dt saniye). */
+export function yuruyusIlerle(d, dt, hiz = YURUME_HIZI) {
+  if (d.basili) return { ...d, x: hareketEt(d.x, d.yon, dt, hiz) };
+  if (d.hedef === null) return d;
+  const kalan = d.hedef - d.x;
+  const yol = hiz * Math.max(0, dt);
+  if (Math.abs(kalan) <= yol) return { ...d, x: sinirla(d.hedef), hedef: null };
+  return { ...d, x: sinirla(d.x + Math.sign(kalan) * yol) };
+}
+
+/** Oyuncu şu an yürüyor mu (yürüme animasyonu bunu izler; sınıra dayanınca durmuş sayılır). */
+export function yuruyorMu(d) {
+  if (d.basili) return d.yon > 0 ? d.x < SOKAK_SAG : d.x > SOKAK_SOL;
+  return d.hedef !== null;
+}
 
 /** Oyuncunun yanındaki bar (1–4) ya da null. */
 export function yakinBar(x) {

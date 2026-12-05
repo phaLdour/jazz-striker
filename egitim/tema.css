@@ -346,3 +346,35 @@ body[data-hareket="az"] #oyuncu { transition: none; }
 #cikis { position: absolute; left: 1%; bottom: 1.5%; }
 #cikis { display: none; z-index: 5; }
 body[data-bolum="hazir"] #cikis, body[data-bolum="sonuc"] #cikis { display: inline-flex; }
+
+/* ==== Kod ve onay ekranı ==== */
+/* Kod kutusu: ekran_kod.jpg'deki tek dikdörtgenin iç alanı (piksel ölçümü: x 617-939, y 267-343 / 1376x768). */
+#kod { left: 44.84%; width: 23.4%; top: 34.77%; height: 9.9%; padding: 0; box-sizing: border-box;
+  font-family: "Limelight", var(--font-baslik); font-size: calc(4.2cqw * var(--yazi)); line-height: 1;
+  letter-spacing: 1.2cqw; text-indent: 1.2cqw; /* harf aralığının sondaki payını baştan dengeler: 3 karakter tam ortada */
+  color: var(--murekkep); caret-color: var(--bordo); text-shadow: 0 .12cqw 0 rgba(255, 240, 200, .55); }
+/* Onay parşömeni: çizgiler y = 206, 250, 294, 338, 381, 425 px (aralık 43.8px; sahnede 16:9 gerilince 3.208cqw), x 580-940. */
+#onayMetni { left: 42.15%; width: 26.2%; top: 22.65%; height: calc(3.208cqw * 6); overflow: hidden;
+  font-size: calc(1.72cqw * var(--yazi)); line-height: 3.208cqw; }
+
+/* ==== Ses düğmeleri ==== */
+/* "Doğru cevabı çal" (Theory + bar; ön/son testte yok). Yazı kutuda ortalı; seçeneklerin üstünde/yanında. */
+.dugme.ses-cevap { display: inline-flex; align-items: center; justify-content: center; text-align: center; white-space: nowrap; flex: 0 0 auto; }
+.dugme.ses-cevap[hidden] { display: none; }
+.dugme.ses-cevap::before { content: "\266A"; margin-right: .5cqw; font-family: system-ui, sans-serif; }
+.bar-panel .dugme.ses-cevap { align-self: center; min-height: 3.2cqw; font-size: calc(1.2cqw * var(--yazi)); padding: 0 1.1cqw; }
+
+/* ==== Yürüme ==== */
+/* Şeritler yeniden üretildi (tools/varlik_isle.py --yalniz-anim): eşit hücre, karakter kafa hizasından ortalı + alt hizalı,
+   her hücre kenarında ≥6 px saydam pay. --w/--h varliklar.json ile birebir; --kare şeritteki kare sayısı. */
+.anim-bekleme { --kare: 6; --w: 132; --h: 260; }
+.anim-yurume { --kare: 8; --w: 126; --h: 260; --sure: .66s; }
+.anim-trompet { --kare: 6; --w: 170; --h: 260; }
+.anim-basari { --kare: 6; --w: 156; --h: 260; }
+.anim-yanlis { --kare: 4; --w: 168; --h: 260; }
+/* Konum her karede JS'ten (requestAnimationFrame) gelir: CSS geçişi gecikme/sekme yapmasın. */
+#oyuncu { transition: none; will-change: left; }
+.sokak-dugmeler button { touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+/* Hareket azaltma: kare animasyonu durur (ilk kare), yürüme işlevi çalışır. */
+@media (prefers-reduced-motion: reduce) { #oyuncu { animation: none; } }
+body[data-hareket="az"] #oyuncu { animation: none; }

@@ -154,8 +154,9 @@ export function sesAyarla(acik) { sesAcikMi = Boolean(acik); }
 /**
  * gurluk: 0–1 ses gücü (cal adımlarındaki `v`; nüans konusu buna dayanır). Verilmezse 1 (eski davranış).
  * gecikmeSn: ses saatinde ileri tarihli başlangıç (gösterim dizileri titremesiz çalsın).
+ * kanal: verilirse osilatör bu kümeye eklenir; sahibi hepsini durdurabilir (yeni çalma öncekini keser).
  */
-export function sesCal(hz, sureSn = 0.8, gurluk = 1, gecikmeSn = 0) {
+export function sesCal(hz, sureSn = 0.8, gurluk = 1, gecikmeSn = 0, kanal = null) {
   if (!sesAcikMi) return false;
   const Baglam = globalThis.AudioContext ?? globalThis.webkitAudioContext;
   if (!Baglam) return false;
@@ -171,5 +172,7 @@ export function sesCal(hz, sureSn = 0.8, gurluk = 1, gecikmeSn = 0) {
   osilator.connect(kazanc).connect(sesBaglami.destination);
   osilator.start(simdi);
   osilator.stop(simdi + sureSn);
+  // kanal (Set): kesilebilir çalma (sesler.js) — biten osilatör kümeden çıkar.
+  if (kanal) { kanal.add(osilator); osilator.onended = () => kanal.delete(osilator); }
   return true;
 }

@@ -8,31 +8,31 @@
  "bekleme": {
   "dosya": "anim_bekleme.png",
   "kare": 6,
-  "w": 115,
+  "w": 132,
   "h": 260
  },
  "yurume": {
   "dosya": "anim_yurume.png",
   "kare": 8,
-  "w": 90,
+  "w": 126,
   "h": 260
  },
  "trompet": {
   "dosya": "anim_trompet.png",
   "kare": 6,
-  "w": 120,
+  "w": 170,
   "h": 260
  },
  "basari": {
   "dosya": "anim_basari.png",
   "kare": 6,
-  "w": 130,
+  "w": 156,
   "h": 260
  },
  "yanlis": {
   "dosya": "anim_yanlis.png",
   "kare": 4,
-  "w": 151,
+  "w": 168,
   "h": 260
  },
  "clefi": {

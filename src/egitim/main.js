@@ -16,13 +16,17 @@ import { kodGecerliMi, onTestCozulduMu, sonTestAcikMi, grupMesaji, ilerlemeMetni
 import {
   notaEtiketi, cevir, ayarOku, ayarYaz, VARSAYILAN_AYAR, dilSecimi, acilisBolumu, karsilastirmaSatirlari, emojiHtml,
 } from './dil.js';
-import { kapiSorulari, kapiBaslat, kapiCevapla, yuru, yakinBar, barOynanabilirMi, acilanBarlariOku, barAc } from './macera.js';
+import {
+  kapiSorulari, kapiBaslat, kapiCevapla, yakinBar, barOynanabilirMi, acilanBarlariOku, barAc,
+  yuruyusBaslat, yuruyusBas, yuruyusBirak, yuruyusIlerle, yuruyorMu,
+} from './macera.js';
 import marka from '../../config/marka.json';
-import { sokakSahnesi, barSahnesi, barSahnesiSifirla, tepki, SAYFA_BASINA_KART } from './sahne.js';
+import { sokakSahnesi, oyuncuGuncelle, barSahnesi, barSahnesiSifirla, tepki, SAYFA_BASINA_KART } from './sahne.js';
 import { KONULAR } from './teori/index.js';
 import { dersBaslat, ileri as dersIleri, cevapla as dersCevapla, simdikiKart, simdikiSoru, harfi } from './teori/ders.js';
 import { ilerlemeOku, konuBitir, acikMi, tekrarHavuzu } from './teori/ilerleme.js';
 import { sekilCiz } from './teori/sekil.js';
+import { soruSesi, secenekSesi, sesleriCal, sesleriDurdur, sesVarMi, sesKanali } from './sesler.js';
 
 const $ = (kimlik) => document.getElementById(kimlik);
 // Dil ve nota adı sistemi kayıtlı ayardan; yoksa Türkçe solfej. Tüm metinler buradan çevrilir.
@@ -275,6 +279,7 @@ $('dersSonraki').addEventListener('click', () => {
 // ---- A grubu macerası (madde 2, parça 1): merkez sokak, 1. bar kapısı. Görseller geçici düz şekiller ----
 let oyuncuX = 180;
 let oyuncuYonu = 1;
+let yuruyus = yuruyusBaslat(oyuncuX);
 
 function sokagiGoster(mesaj = '') {
   goster('sokak');
@@ -282,14 +287,68 @@ function sokagiGoster(mesaj = '') {
   $('sokakGir').textContent = cevir(ayar.dil, 'gir');
   $('sokakCikis').textContent = cevir(ayar.dil, 'kapat');
   $('sokakDurum').textContent = mesaj || cevir(ayar.dil, 'yurume');
-  sokakSahnesi({ oyuncuX, yon: oyuncuYonu, yakin: yakinBar(oyuncuX), acilanlar: acilanBarlariOku(localStorage, kod), ad: (no) => cevir(ayar.dil, 'barAdi', { no }) });
+  sokakSahnesi({ oyuncuX, yon: oyuncuYonu, yakin: yakinBar(oyuncuX), acilanlar: acilanBarlariOku(localStorage, kod), ad: (no) => cevir(ayar.dil, 'barAdi', { no }), yuruyor: yuruyorMu(yuruyus) });
 }
 
+// Yürüyüş: ◀ ▶ / ok tuşu basılıyken requestAnimationFrame ile sürekli (piksel/sn hızında), kısa dokunuşta bir adım.
+// Mantık macera.js'te (yuruyus*); burada yalnız girdi + kare döngüsü + çizim var.
+let yuruyusKaresi = 0;
+let sonKareZamani = 0;
+let sonYakin = yakinBar(oyuncuX);
+
+function yuruyusKaresiCiz(zaman) {
+  yuruyusKaresi = 0;
+  if ($('sokak').hidden) { yuruyus = { ...yuruyus, basili: false, hedef: null }; return void oyuncuGuncelle($('oyuncu'), oyuncuX, oyuncuYonu, false); }
+  const dt = Math.min(0.1, Math.max(0, (zaman - sonKareZamani) / 1000)); // sekme arkaya düşünce sıçramasın
+  sonKareZamani = zaman;
+  yuruyus = yuruyusIlerle(yuruyus, dt);
+  oyuncuX = yuruyus.x;
+  oyuncuYonu = yuruyus.yon;
+  const yuruyor = yuruyorMu(yuruyus);
+  oyuncuGuncelle($('oyuncu'), oyuncuX, oyuncuYonu, yuruyor);
+  const yakin = yakinBar(oyuncuX);
+  if (yakin !== sonYakin) { sonYakin = yakin; sokagiGoster(); }
+  if (yuruyus.basili || yuruyus.hedef !== null) yuruyusKaresi = requestAnimationFrame(yuruyusKaresiCiz);
+}
+
+function yuruyusDongusu() {
+  if (yuruyusKaresi) return;
+  sonKareZamani = performance.now();
+  yuruyusKaresi = requestAnimationFrame(yuruyusKaresiCiz);
+}
+
+function yurumeyeBasla(yon) {
+  if ($('sokak').hidden) return;
+  yuruyus = yuruyusBas({ ...yuruyus, x: oyuncuX }, yon, performance.now());
+  oyuncuYonu = yuruyus.yon;
+  oyuncuGuncelle($('oyuncu'), oyuncuX, oyuncuYonu, yuruyorMu(yuruyus)); // beklemeden: yön + yürüme hemen
+  yuruyusDongusu();
+}
+
+function yurumeyiBirak(yon) {
+  if (!yuruyus.basili || (yon !== undefined && yuruyus.yon !== yon)) return;
+  yuruyus = yuruyusBirak(yuruyus, performance.now());
+  yuruyusDongusu();
+}
+
+/** Klavyeyle (Enter/Boşluk) düğmeye basılınca gelen click: tek adım. */
 function sokakta(yon) {
-  oyuncuX = yuru(oyuncuX, yon);
-  oyuncuYonu = yon;
-  sokagiGoster();
-  tepki($('oyuncu'), 'yurume', 350);
+  yurumeyeBasla(yon);
+  yurumeyiBirak(yon);
+}
+
+function yonDugmesi(dugme, yon) {
+  dugme.style.touchAction = 'none';
+  dugme.addEventListener('pointerdown', (olay) => {
+    if (olay.button !== 0 && olay.pointerType === 'mouse') return;
+    olay.preventDefault();
+    try { dugme.setPointerCapture(olay.pointerId); } catch { /* yakalanamadı */ }
+    yurumeyeBasla(yon);
+  });
+  for (const tur of ['pointerup', 'pointercancel', 'pointerleave', 'lostpointercapture']) dugme.addEventListener(tur, () => yurumeyiBirak(yon));
+  dugme.addEventListener('contextmenu', (olay) => olay.preventDefault());
+  // İşaretçi tıklaması pointer olaylarıyla işlendi; yalnız klavye etkinleştirmesi (detail 0) adım atar.
+  dugme.addEventListener('click', (olay) => { if (olay.detail === 0) sokakta(yon); });
 }
 
 function bariAc() {
@@ -314,7 +373,7 @@ function kapiyiGoster(no, bar) {
     // Her kilitte giriş alanları sıfırlanır; soru türü hangisini isterse o açılır.
     $('barSecenekler').replaceChildren();
     $('barPiyanoDugmeleri').replaceChildren();
-    for (const kimlik of ['barPiyano', 'barKontrol', 'barTemizle']) $(kimlik).hidden = true;
+    for (const kimlik of ['barPiyano', 'barKontrol', 'barTemizle', 'barCevapCal']) $(kimlik).hidden = true;
     $('barSira').textContent = '';
     if (durum.acik) {
       barAc(localStorage, kod, no);
@@ -326,6 +385,7 @@ function kapiyiGoster(no, bar) {
     const soru = durum.kuyruk[0];
     $('barIlerleme').textContent = cevir(ayar.dil, 'kilit', { n: durum.cozulen + 1, toplam: durum.toplam });
     $('barSoru').textContent = soruMetni(soru, ayar);
+    cevapCalKur($('barCevapCal'), soru, 'bar');
     $('barPortre').hidden = soru.portre.length === 0;
     portreCiz($('barPortre'), soru.portre, { yanYana: siraliGirisMi(soru) });
     const cevapla = (cevap) => {
@@ -338,7 +398,7 @@ function kapiyiGoster(no, bar) {
       $('barSecenekler').replaceChildren(...secenekler(soru, ayar).map(({ deger, etiket }) => {
         const dugme = document.createElement('button');
         dugme.textContent = etiket;
-        dugme.addEventListener('click', () => cevapla(deger));
+        dugme.addEventListener('click', () => { secimSesi(soru, deger, 'bar'); cevapla(deger); });
         return dugme;
       }));
     } else {
@@ -350,8 +410,8 @@ function kapiyiGoster(no, bar) {
 }
 
 $('maceraGec').addEventListener('click', () => sokagiGoster());
-$('sokakSol').addEventListener('click', () => sokakta(-1));
-$('sokakSag').addEventListener('click', () => sokakta(1));
+yonDugmesi($('sokakSol'), -1);
+yonDugmesi($('sokakSag'), 1);
 $('sokakGir').addEventListener('click', bariAc);
 $('sokakCikis').addEventListener('click', hazirGoster);
 $('kartlarCikis').addEventListener('click', hazirGoster);
@@ -368,10 +428,25 @@ $('barSokak').addEventListener('click', () => sokagiGoster());
 $('onayGeri').addEventListener('click', () => goster('giris'));
 document.addEventListener('keydown', (olay) => {
   if ($('sokak').hidden) return;
-  if (olay.code === 'ArrowLeft') sokakta(-1);
-  else if (olay.code === 'ArrowRight') sokakta(1);
+  if (olay.code === 'ArrowLeft' || olay.code === 'ArrowRight') {
+    olay.preventDefault();
+    const yon = olay.code === 'ArrowLeft' ? -1 : 1;
+    // Tuş tekrarı yok sayılır: basılı kaldıkça kare döngüsü yürütür, keyup'ta durur.
+    basiliOklar.add(yon);
+    if (!olay.repeat || !yuruyus.basili || yuruyus.yon !== yon) yurumeyeBasla(yon);
+  }
   else if (olay.code === 'Enter') bariAc();
 });
+const basiliOklar = new Set();
+document.addEventListener('keyup', (olay) => {
+  if (olay.code !== 'ArrowLeft' && olay.code !== 'ArrowRight') return;
+  const yon = olay.code === 'ArrowLeft' ? -1 : 1;
+  basiliOklar.delete(yon);
+  yurumeyiBirak(yon);
+  // Öbür ok hâlâ basılıysa o yöne devam.
+  if (basiliOklar.size && !yuruyus.basili) yurumeyeBasla([...basiliOklar][0]);
+});
+window.addEventListener('blur', () => { basiliOklar.clear(); yurumeyiBirak(); });
 
 // ---- B grubu: klasik nota kartları (oyun yok, günde 15 dakika sayaç; içerik plan.js'ten A ile aynı) ----
 const bugun = () => new Date().toISOString().slice(0, 10);
@@ -661,6 +736,31 @@ function kartiAc(kart) {
   soruyuGoster();
 }
 
+// ---- Sesle öğretim (sesler.js): "Doğru cevabı çal" düğmesi + seçilen cevabın sesi.
+// YALNIZ Theory dersi ('teori') ve bar kapıları ('bar'). ÖN/SON TEST (testiBaslat) bunları BİLEREK hiç çağırmaz:
+// ses cevabı ele verir ve deneyi bozar (tests/sesler.test.js bunu denetler). Ayarlarda ses kapalıysa sesCal çalmaz.
+function cevapCalDugmesi(kimlik, yerlestir) {
+  const dugme = document.createElement('button');
+  dugme.id = kimlik;
+  dugme.type = 'button';
+  dugme.className = 'dugme kucuk ses-cevap';
+  dugme.hidden = true;
+  yerlestir(dugme);
+  return dugme;
+}
+cevapCalDugmesi('teoriCevapCal', (d) => $('teoriDinle').before(d));
+cevapCalDugmesi('barCevapCal', (d) => $('barSecenekler').before(d));
+
+/** Düğmeyi sorunun doğru cevap sesine bağlar; sesi çıkarılamayan soruda düğme gizli kalır. */
+function cevapCalKur(dugme, soru, baglam) {
+  const ses = soruSesi(soru, baglam);
+  dugme.textContent = cevir(ayar.dil, 'cevabiCal');
+  dugme.hidden = !sesVarMi(ses);
+  dugme.onclick = () => sesleriCal(ses);
+}
+/** Seçilen cevabın sesi (sesi olmayan seçenekte yalnız önceki çalma kesilir). */
+const secimSesi = (soru, deger, baglam) => sesleriCal(secenekSesi(soru, deger, baglam));
+
 // ---- Theory dersi (#teoriDers): kartlar → kontroller → bitti. Akış ders.js'te (saf), burası yalnız ekranı çizer. ----
 function teoriZamanlayicilariTemizle() {
   for (const z of teoriZamanlayicilari) clearTimeout(z);
@@ -672,8 +772,9 @@ const teoriSonra = (ms, is) => { teoriZamanlayicilari.push(setTimeout(is, ms)); 
 function calOyna(cal) {
   if (!Array.isArray(cal) || !cal.length) return 0;
   let son = 0;
+  sesleriDurdur(); // "Dinle" ile "Doğru cevabı çal" üst üste binmesin: aynı kanal, yeni çalma öncekini keser
   for (const adim of cal) {
-    try { sesCal(frekans(adim.n), adim.d ?? 0.5, adim.v ?? 1, adim.at ?? 0); } catch { /* bilinmeyen nota: sessiz geç */ }
+    try { sesCal(frekans(adim.n), adim.d ?? 0.5, adim.v ?? 1, adim.at ?? 0, sesKanali); } catch { /* bilinmeyen nota: sessiz geç */ }
     son = Math.max(son, (adim.at ?? 0) + (adim.d ?? 0.5));
   }
   return son;
@@ -714,7 +815,7 @@ function teoriGirisleriniSifirla() {
   $('teoriSira').textContent = '';
   $('teoriGeriBildirim').textContent = '';
   $('teoriGeriBildirim').dataset.tur = '';
-  for (const k of ['teoriDinle', 'teoriTemizle', 'teoriKontrol', 'teoriTekrar', 'teoriIleri']) { $(k).hidden = true; $(k).disabled = false; }
+  for (const k of ['teoriDinle', 'teoriCevapCal', 'teoriTemizle', 'teoriKontrol', 'teoriTekrar', 'teoriIleri']) { $(k).hidden = true; $(k).disabled = false; }
 }
 
 function sekliGoster(sekil) {
@@ -790,6 +891,7 @@ function teoriEkrani({ sesli = false } = {}) {
     $('teoriGeriBildirim').textContent = `${cevir(ayar.dil, 'teoriUi.yanlis')} ${cevir(ayar.dil, kontrol.neden)}`;
     $('teoriGeriBildirim').dataset.tur = 'yanlis';
     if (geri?.cal?.length) { $('teoriDinle').hidden = false; $('teoriDinle').onclick = () => calOyna(geri.cal); }
+    cevapCalKur($('teoriCevapCal'), kontrol, 'teori');
     $('teoriTekrar').hidden = false;
     $('teoriTekrar').onclick = () => { teori.gorunum = 'soru'; teoriEkrani({ sesli: true }); };
     return;
@@ -797,6 +899,7 @@ function teoriEkrani({ sesli = false } = {}) {
 
   sekliGoster(soruSekli(kontrol));
   metinYaz([kontrol.soru], { soru: true });
+  cevapCalKur($('teoriCevapCal'), kontrol, 'teori');
   if (kontrol.cal?.length) {
     $('teoriDinle').hidden = false;
     $('teoriDinle').onclick = () => calOyna(kontrol.cal);
@@ -828,7 +931,7 @@ function teoriEkrani({ sesli = false } = {}) {
     $('teoriSecenekler').replaceChildren(...kontrol.secenekler.map((anahtar, i) => {
       const dugme = document.createElement('button');
       dugme.textContent = cevir(ayar.dil, anahtar);
-      dugme.addEventListener('click', () => cevapla(i));
+      dugme.addEventListener('click', () => { secimSesi(kontrol, i, 'teori'); cevapla(i); });
       return dugme;
     }));
   } else {

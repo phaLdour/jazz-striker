@@ -28,11 +28,26 @@ export function tepki(el, ad, ms = 900) {
   zamanlayicilar.set(el, setTimeout(() => animYap(el, 'bekleme'), ms));
 }
 
+/**
+ * Sokakta oyuncunun konumu, yönü (scaleX ile aynalama) ve yürüme/bekleme animasyonu. Her karede çağrılır:
+ * yalnız değişen değerleri yazar (gereksiz stil yazımı/animasyon baştan başlaması olmaz).
+ */
+export function oyuncuGuncelle(oyuncu, oyuncuX, yon, yuruyor) {
+  if (!oyuncu) return;
+  const sol = `${((100 * oyuncuX) / SOKAK_GENISLIK).toFixed(3)}%`;
+  if (oyuncu.style.left !== sol) oyuncu.style.left = sol;
+  const y = yon < 0 ? '-1' : '1';
+  if (oyuncu.style.getPropertyValue('--yon') !== y) oyuncu.style.setProperty('--yon', y);
+  const ad = yuruyor ? 'yurume' : 'bekleme';
+  if (!oyuncu.classList.contains(`anim-${ad}`)) {
+    clearTimeout(zamanlayicilar.get(oyuncu));
+    animYap(oyuncu, ad);
+  }
+}
+
 /** Sokak: oyuncunun konumu/yönü ve dört bar kapısının durumu (açılan kapı açık çizilir, altın yuva yanar). */
-export function sokakSahnesi({ oyuncuX, yon, yakin, acilanlar, ad }) {
-  const oyuncu = document.getElementById('oyuncu');
-  oyuncu.style.left = `${(100 * oyuncuX) / SOKAK_GENISLIK}%`;
-  oyuncu.style.setProperty('--yon', yon < 0 ? -1 : 1);
+export function sokakSahnesi({ oyuncuX, yon, yakin, acilanlar, ad, yuruyor = false }) {
+  oyuncuGuncelle(document.getElementById('oyuncu'), oyuncuX, yon, yuruyor);
   for (const kapi of document.querySelectorAll('#sokakKapilar .sokak-kapi')) {
     const no = Number(kapi.dataset.no);
     const acik = acilanlar.includes(no);

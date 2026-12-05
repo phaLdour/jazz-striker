@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title></title>
+  <link rel="stylesheet" href="./tema.css" />
+</head>
+<body>
+  <!-- 16:9 sahne: her bölüm Gemini ekran tasarımının üstüne yerleşir; yazılar ve portre/piyano kodla çizilir. -->
+  <div id="sahne">
+    <h1 id="uygulamaAdi"></h1>
+    <p id="altBaslik"></p>
+    <button id="ayarlarDugme" class="dugme kucuk" data-metin="ayarlar"></button>
+
+    <section id="dil" hidden>
+      <h2 class="ekran-baslik" data-metin="dilSec"></h2>
+      <button id="dilTr" class="dil-kart"></button>
+      <button id="dilEn" class="dil-kart"></button>
+      <p class="hakkinda" data-metin="hakkinda"></p>
+    </section>
+
+    <section id="sistem" hidden>
+      <p class="ekran-baslik kucuk-baslik" data-metin="sistemSoru"></p>
+      <div id="karsilastirma"></div>
+      <button id="sistemHarf" class="tabela" data-metin="sistemHarf"></button>
+      <button id="sistemSolfej" class="tabela" data-metin="sistemSolfej"></button>
+    </section>
+
+    <section id="giris" hidden>
+      <p id="kodAciklama" data-metin="kodAciklama"></p>
+      <input id="kod" maxlength="3" autocomplete="off" aria-label="Katılımcı kodu" />
+      <p id="hata" role="alert"></p>
+      <button id="devam" class="tabela" data-metin="devam"></button>
+    </section>
+
+    <section id="onay" hidden>
+      <p id="onayMetni" data-metin="onayMetni"></p>
+      <label id="onayEtiket"><input type="checkbox" id="kabul" /> <span data-metin="onayKabul"></span></label>
+      <button id="basla" class="tabela" disabled data-metin="basla"></button>
+      <button id="onayGeri" class="tabela" data-metin="geri"></button>
+    </section>
+
+    <section id="test" hidden>
+      <div class="ilerleme-cubugu"><div id="ilerlemeDolgu"></div></div>
+      <p id="ilerleme"></p>
+      <div class="karakter anim-bekleme test-karakter" aria-hidden="true"></div>
+      <div class="parsomen test-panel">
+        <canvas id="portre" width="360" height="260" aria-label="Sol anahtarı portresi"></canvas>
+        <p id="soruMetni"></p>
+      </div>
+      <div id="secenekler" class="secenek-satiri"></div>
+    </section>
+
+    <section id="hazir" hidden>
+      <div class="karakter anim-bekleme hazir-karakter" aria-hidden="true"></div>
+      <div id="hazirDugmeler">
+        <button id="kartlaraGec" class="dugme ana-secenek ana-theory" data-metin="anaTheory"></button>
+        <button id="maceraGec" class="dugme ana-secenek ana-game" data-metin="anaGame"></button>
+        <button id="derseGec" class="dugme" hidden></button>
+        <button id="sonTestBasla" class="dugme" hidden></button>
+      </div>
+      <p id="grupMetni"></p>
+    </section>
+
+    <section id="ders" hidden>
+      <div class="ders-yazi">
+        <h2 id="dersBaslik"></h2>
+        <p id="dersAciklama"></p>
+        <canvas id="dersPortre" width="360" height="260" aria-label="Sol anahtarı portresi"></canvas>
+        <p id="piyanoDurum" aria-live="polite"></p>
+      </div>
+      <canvas id="piyano" width="350" height="160" aria-label="7 tuşlu piyano"></canvas>
+      <div id="secenekler-ders"><button id="dersDinle" class="dugme kucuk"></button> <button id="dersSonraki" class="dugme kucuk"></button></div>
+    </section>
+
+    <section id="sokak" hidden>
+      <h2 id="sokakBaslik" class="ekran-baslik"></h2>
+      <canvas id="sokakTuval" width="360" height="260" hidden></canvas>
+      <div id="sokakKapilar">
+        <div class="sokak-kapi" data-no="1"><span class="kapi-adi"></span><div class="kapi kapi-0"></div><div class="yuva yuva-0"></div></div>
+        <div class="sokak-kapi" data-no="2"><span class="kapi-adi"></span><div class="kapi kapi-0"></div><div class="yuva yuva-0"></div></div>
+        <div class="sokak-kapi" data-no="3"><span class="kapi-adi"></span><div class="kapi kapi-0"></div><div class="yuva yuva-0"></div></div>
+        <div class="sokak-kapi" data-no="4"><span class="kapi-adi"></span><div class="kapi kapi-0"></div><div class="yuva yuva-0"></div></div>
+      </div>
+      <div id="oyuncu" class="karakter anim-bekleme" aria-hidden="true"></div>
+      <p id="sokakDurum" role="status"></p>
+      <div class="sokak-dugmeler"><button id="sokakSol" class="dugme kucuk" aria-label="◀">◀</button> <button id="sokakGir" class="dugme kucuk"></button> <button id="sokakSag" class="dugme kucuk" aria-label="▶">▶</button></div>
+      <button id="sokakCikis" class="dugme kucuk"></button>
+    </section>
+
+    <section id="bar" hidden>
+      <h2 id="barBaslik" class="ekran-baslik"></h2>
+      <canvas id="barTuval" width="360" height="260" hidden></canvas>
+      <div id="barYuvalar"></div>
+      <div id="barKapi" class="kapi kapi-0" aria-hidden="true"></div>
+      <div id="barKarakter" class="karakter anim-bekleme" aria-hidden="true"></div>
+      <div class="parsomen bar-panel">
+        <p id="barIlerleme"></p>
+        <canvas id="barPortre" width="360" height="260" aria-label="Sol anahtarı portresi"></canvas>
+        <p id="barSoru"></p>
+        <div id="barSecenekler" class="secenek-satiri"></div>
+        <canvas id="barPiyano" width="350" height="160" aria-label="7 tuşlu piyano" hidden></canvas>
+        <div id="barPiyanoDugmeleri" class="nota-dugmeleri"></div>
+        <p id="barSira" role="status"></p>
+        <div class="kontrol-satiri"><button id="barTemizle" class="dugme kucuk" hidden></button> <button id="barKontrol" class="dugme kucuk" hidden></button></div>
+      </div>
+      <p id="barGeriBildirim" role="status"></p>
+      <button id="barSokak" class="dugme kucuk"></button>
+    </section>
+
+    <section id="kartlar" hidden>
+      <p id="kartlarSayac"></p>
+      <div id="kartListesi"></div>
+      <h2 class="on-kart" data-metin="anaTheory"></h2>
+      <button id="kartOnceki" class="dugme kucuk" aria-label="◀">◀</button>
+      <button id="kartSonraki" class="dugme kucuk" aria-label="▶">▶</button>
+      <button id="kartlarCikis" class="dugme kucuk" data-metin="anaSayfa"></button>
+    </section>
+
+    <section id="kart" hidden>
+      <p class="kart-ust"><span id="kartBaslik"></span> · <span id="kartSayac"></span></p>
+      <div class="parsomen kart-panel">
+        <p id="kartIlerleme"></p>
+        <canvas id="kartPortre" width="360" height="260" aria-label="Sol anahtarı portresi"></canvas>
+        <p id="kartSoru"></p>
+        <div id="kartSecenekler" class="secenek-satiri"></div>
+        <canvas id="kartPiyano" width="350" height="160" aria-label="7 tuşlu piyano" hidden></canvas>
+        <div id="kartPiyanoDugmeleri" class="nota-dugmeleri"></div>
+        <p id="kartSira" role="status"></p>
+        <p id="kartGeriBildirim" role="status"></p>
+        <div class="kontrol-satiri"><button id="kartTemizle" class="dugme kucuk" hidden></button> <button id="kartKontrol" class="dugme kucuk" hidden></button> <button id="kartIleri" class="dugme kucuk" hidden></button></div>
+      </div>
+      <div id="clefi">
+        <div class="clefi-poz clefi-0" aria-hidden="true"></div>
+        <p id="clefiYanit" role="status"></p>
+        <input id="clefiSoru" autocomplete="off" aria-label="Clefi" />
+        <button id="clefiGonder" class="dugme kucuk"></button>
+      </div>
+    </section>
+
+    <!-- Theory dersi: önce kartlar (şekil + 1–2 satır + ses), sonra kontrol soruları; yanlışta ilgili kart geri gelir. -->
+    <section id="teoriDers" hidden>
+      <div id="teoriKarakter" class="karakter anim-bekleme" aria-hidden="true"></div>
+      <div class="parsomen teori-panel">
+        <p class="teori-ust"><b id="teoriBaslik"></b> · <span id="teoriIlerleme"></span></p>
+        <canvas id="teoriSekil" width="1100" height="420" aria-label="Şekil"></canvas>
+        <div id="teoriMetin" aria-live="polite"></div>
+        <div id="teoriSecenekler" class="secenek-satiri"></div>
+        <canvas id="teoriPiyano" width="350" height="160" aria-label="7 tuşlu piyano" hidden></canvas>
+        <div id="teoriPiyanoDugmeleri" class="nota-dugmeleri"></div>
+        <p id="teoriSira" role="status"></p>
+        <p id="teoriGeriBildirim" role="status"></p>
+      </div>
+      <div class="teori-dugmeler">
+        <button id="teoriDinle" class="dugme kucuk" hidden></button>
+        <button id="teoriTemizle" class="dugme kucuk" hidden></button>
+        <button id="teoriKontrol" class="dugme kucuk" hidden></button>
+        <button id="teoriTekrar" class="dugme kucuk" hidden></button>
+        <button id="teoriIleri" class="dugme kucuk" hidden></button>
+      </div>
+      <p id="teoriSayac"></p>
+      <button id="teoriListe" class="dugme kucuk" data-metin="teoriUi.konuListesi"></button>
+    </section>
+
+    <section id="ayarlar" hidden>
+      <h2 class="ekran-baslik" data-metin="ayarlar"></h2>
+      <div class="ayar-satiri" data-satir="1"><span data-metin="ayar.dil"></span><button id="ayarDil" class="dugme kucuk"></button></div>
+      <div class="ayar-satiri" data-satir="2"><span data-metin="ayar.sistem"></span><button id="ayarSistem" class="dugme kucuk"></button></div>
+      <div class="ayar-satiri" data-satir="3"><span data-metin="ayar.ses"></span><button id="ayarSes" class="dugme kucuk"></button></div>
+      <div class="ayar-satiri" data-satir="4"><span data-metin="ayar.hareket"></span><button id="ayarHareket" class="dugme kucuk"></button></div>
+      <div class="ayar-satiri" data-satir="5"><span data-metin="ayar.yazi"></span><button id="ayarYazi" class="dugme kucuk"></button></div>
+      <button id="ayarGeri" class="tabela" data-metin="geri"></button>
+    </section>
+
+    <section id="sonuc" hidden>
+      <div class="karakter anim-basari sonuc-karakter" aria-hidden="true"></div>
+      <div class="sonuc-plaka"><p id="sonucMetni"></p><p id="sonucPuan"></p></div>
+      <button id="sonucDon" class="tabela" hidden></button>
+    </section>
+
+    <footer>Örnek çalışma</footer>
+  </div>
+  <script type="module" src="../src/egitim/main.js"></script>
+</body>
+</html>

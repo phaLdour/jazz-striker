@@ -174,6 +174,11 @@ $('devam').addEventListener('click', () => {
   }
   kod = giris.kod;
   $('hata').textContent = '';
+  // Ön testi çözmüş katılımcı (geri dönen) onayı zaten vermiştir: doğrudan ana sayfaya.
+  if (onTestCozulduMu(localStorage, kod)) return hazirGoster();
+  // Paylaşılan bilgisayarda önceki kişinin işareti kalmasın: her yeni kişi onayı kendisi verir.
+  $('kabul').checked = false;
+  $('basla').disabled = true;
   goster('onay');
 });
 
@@ -370,6 +375,16 @@ $('sokakSag').addEventListener('click', () => sokakta(1));
 $('sokakGir').addEventListener('click', bariAc);
 $('sokakCikis').addEventListener('click', hazirGoster);
 $('kartlarCikis').addEventListener('click', hazirGoster);
+// Paylaşılan bilgisayar: katılımcı işini bitirince çıkar, sıradaki kişi kendi koduyla girer.
+// Her kişinin ilerlemesi kendi koduyla ayrı tutulduğundan çıkışta hiçbir kayıt silinmez.
+$('cikis').addEventListener('click', () => {
+  kullanimiKapat();
+  kod = null;
+  $('kod').value = '';
+  $('hata').textContent = '';
+  goster('giris');
+  $('kod').focus();
+});
 $('barSokak').addEventListener('click', () => sokagiGoster());
 $('onayGeri').addEventListener('click', () => goster('giris'));
 document.addEventListener('keydown', (olay) => {

@@ -343,3 +343,6 @@ body[data-hareket="az"] #oyuncu { transition: none; }
 #kartListesi button b { font-size: calc(1.22cqw * var(--yazi)); }
 .ayar-satiri span { font-size: calc(1.75cqw * var(--yazi)); }
 .ayar-satiri .dugme { font-size: calc(1.6cqw * var(--yazi)); min-height: 0; height: 100%; padding-top: 0; padding-bottom: 0; }
+#cikis { position: absolute; left: 1%; bottom: 1.5%; }
+#cikis { display: none; z-index: 5; }
+body[data-bolum="hazir"] #cikis, body[data-bolum="sonuc"] #cikis { display: inline-flex; }

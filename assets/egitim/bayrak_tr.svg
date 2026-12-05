@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="11.33 0 100 100" role="img" aria-label="Türkiye bayrağı">
+<defs><clipPath id="d"><circle cx="61.33" cy="50" r="50"/></clipPath><mask id="h"><rect x="0" y="0" width="150" height="100" fill="#fff"/><circle cx="56.25" cy="50" r="20" fill="#000"/></mask></defs>
+<g clip-path="url(#d)"><rect x="-10" y="0" width="170" height="100" fill="#E30A17"/>
+<circle cx="50" cy="50" r="25" fill="#fff" mask="url(#h)"/>
+<polygon fill="#fff" points="72.665,50.000 81.302,47.194 81.302,38.112 86.640,45.459 95.278,42.653 89.940,50.000 95.278,57.347 86.640,54.541 81.302,61.888 81.302,52.806"/></g></svg>

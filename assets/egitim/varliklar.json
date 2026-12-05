@@ -1,0 +1,161 @@
+{
+ "karakter_referans": {
+  "dosya": "karakter_referans.png",
+  "kare": 3,
+  "w": 131,
+  "h": 260
+ },
+ "bekleme": {
+  "dosya": "anim_bekleme.png",
+  "kare": 6,
+  "w": 115,
+  "h": 260
+ },
+ "yurume": {
+  "dosya": "anim_yurume.png",
+  "kare": 8,
+  "w": 90,
+  "h": 260
+ },
+ "trompet": {
+  "dosya": "anim_trompet.png",
+  "kare": 6,
+  "w": 120,
+  "h": 260
+ },
+ "basari": {
+  "dosya": "anim_basari.png",
+  "kare": 6,
+  "w": 130,
+  "h": 260
+ },
+ "yanlis": {
+  "dosya": "anim_yanlis.png",
+  "kare": 4,
+  "w": 151,
+  "h": 260
+ },
+ "clefi": {
+  "dosya": "clefi_pozlar.png",
+  "kare": 4,
+  "w": 134,
+  "h": 260
+ },
+ "kapi": {
+  "dosya": "kapi.png",
+  "kare": 3,
+  "w": 167,
+  "h": 260
+ },
+ "kilit": {
+  "dosya": "kilit_yuvasi.png",
+  "kare": 3,
+  "w": 112,
+  "h": 117
+ },
+ "bg_giris": {
+  "dosya": "bg_giris.jpg",
+  "w": 1295,
+  "h": 687
+ },
+ "bg_bar1": {
+  "dosya": "bg_bar1.jpg",
+  "w": 1363,
+  "h": 755
+ },
+ "bg_bar2": {
+  "dosya": "bg_bar2.jpg",
+  "w": 1363,
+  "h": 755
+ },
+ "bg_bar3": {
+  "dosya": "bg_bar3.jpg",
+  "w": 1363,
+  "h": 755
+ },
+ "bg_bar4": {
+  "dosya": "bg_bar4.jpg",
+  "w": 1363,
+  "h": 755
+ },
+ "ekran_giris": {
+  "dosya": "ekran_giris.jpg",
+  "w": 1376,
+  "h": 768
+ },
+ "ekran_dil": {
+  "dosya": "ekran_dil.jpg",
+  "w": 1376,
+  "h": 768
+ },
+ "ekran_sistem": {
+  "dosya": "ekran_sistem.jpg",
+  "w": 1376,
+  "h": 768
+ },
+ "ekran_kod": {
+  "dosya": "ekran_kod.jpg",
+  "w": 1376,
+  "h": 768
+ },
+ "ekran_onay": {
+  "dosya": "ekran_onay.jpg",
+  "w": 1376,
+  "h": 768
+ },
+ "ekran_test": {
+  "dosya": "ekran_test.jpg",
+  "w": 1376,
+  "h": 768
+ },
+ "ekran_piyano": {
+  "dosya": "ekran_piyano.jpg",
+  "w": 1376,
+  "h": 768
+ },
+ "ekran_kartlar": {
+  "dosya": "ekran_kartlar.jpg",
+  "w": 1376,
+  "h": 768
+ },
+ "ekran_clefi": {
+  "dosya": "ekran_clefi.jpg",
+  "w": 1376,
+  "h": 768
+ },
+ "ekran_yeter": {
+  "dosya": "ekran_yeter.jpg",
+  "w": 1376,
+  "h": 768
+ },
+ "ekran_ayarlar": {
+  "dosya": "ekran_ayarlar.jpg",
+  "w": 1376,
+  "h": 768
+ },
+ "ui_parsomen": {
+  "dosya": "ui_parsomen.png",
+  "w": 496,
+  "h": 430
+ },
+ "ui_dugme": {
+  "dosya": "ui_dugme.png",
+  "w": 316,
+  "h": 139
+ },
+ "ui_ahsap_panel": {
+  "dosya": "ui_ahsap_panel.png",
+  "w": 771,
+  "h": 511
+ },
+ "ui_sohbet_kutusu": {
+  "dosya": "ui_sohbet_kutusu.png",
+  "w": 928,
+  "h": 196
+ },
+ "ui_ilerleme": {
+  "dosya": "ui_ilerleme.png",
+  "w": 833,
+  "h": 43
+ }
+}

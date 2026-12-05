@@ -32,7 +32,7 @@ h1, h2, .ekran-baslik, .dugme, .tabela { font-family: var(--font-baslik); font-w
 button { font: inherit; color: inherit; cursor: pointer; }
 button:disabled { cursor: default; opacity: .55; }
 /* Ahşap pirinç köşeli düğme: Gemini düğme plakası 9 dilimli kenarlık olarak. */
-.dugme { border: 1.1cqw solid transparent; border-image: url("../assets/egitim/ui_dugme.png") 34% 16% fill / 1.1cqw stretch;
+.dugme { border: 1.1cqw solid transparent; border-image: url("../assets/egitim/ui_dugme.png") 24 26 fill / 1.1cqw stretch;
   background: none; color: var(--krem); font-size: calc(1.6cqw * var(--yazi)); padding: .3cqw 1.4cqw; min-height: 4.4cqw; line-height: 1.1;
   text-shadow: 0 .15cqw 0 var(--murekkep), 0 0 .4cqw #000; filter: drop-shadow(0 .3cqw .3cqw rgba(0,0,0,.5)); }
 .dugme:hover:not(:disabled), .dugme:focus-visible { filter: drop-shadow(0 0 .6cqw var(--lamba)); outline: none; }
@@ -48,7 +48,7 @@ button:disabled { cursor: default; opacity: .55; }
 .parsomen p { margin: 0; }
 .parsomen canvas { width: auto; max-width: 100%; }
 .secenek-satiri, .nota-dugmeleri, .kontrol-satiri { display: flex; flex-wrap: wrap; gap: .5cqw; justify-content: center; }
-.secenek-satiri button:not(.dugme) { border: .8cqw solid transparent; border-image: url("../assets/egitim/ui_dugme.png") 34% 16% fill / .8cqw stretch;
+.secenek-satiri button:not(.dugme) { border: .8cqw solid transparent; border-image: url("../assets/egitim/ui_dugme.png") 24 26 fill / .8cqw stretch;
   background: none; color: var(--krem); font-family: var(--font-baslik); font-size: calc(1.25cqw * var(--yazi)); padding: .1cqw .6cqw; min-height: 3.4cqw;
   text-shadow: 0 .12cqw 0 var(--murekkep); }
 .secenek-satiri button:hover { filter: drop-shadow(0 0 .5cqw var(--lamba)); }
@@ -151,8 +151,8 @@ body[data-bolum="hazir"] #uygulamaAdi { left: 0; right: 0; width: auto; top: 6%;
 body[data-bolum="hazir"] #altBaslik { left: 0; right: 0; width: auto; top: 22.5%; font-size: calc(1.6cqw * var(--yazi)); text-shadow: 0 0 .5cqw #000, 0 0 .5cqw #000; }
 #hazirDugmeler { position: absolute; left: 50%; top: 33%; transform: translateX(-50%); width: 34%; display: flex; flex-direction: column; align-items: center; gap: 1.4cqw; }
 .ana-secenek { width: 100%; }
-.ana-theory { min-height: 9.5cqw; font-size: calc(3.4cqw * var(--yazi)); }
-.ana-game { width: 78%; min-height: 7cqw; font-size: calc(2.5cqw * var(--yazi)); }
+#hazirDugmeler .ana-theory { min-height: 9.5cqw; font-size: calc(3.4cqw * var(--yazi)); }
+#hazirDugmeler .ana-game { width: 78%; min-height: 7cqw; font-size: calc(2.5cqw * var(--yazi)); }
 #hazirDugmeler .dugme:not(.ana-secenek) { width: 78%; min-height: 5.5cqw; font-size: calc(1.8cqw * var(--yazi)); }
 #grupMetni { position: absolute; left: 30%; width: 40%; bottom: 4%; margin: 0; padding: .6cqw 1cqw; font-size: calc(1.25cqw * var(--yazi));
   background: rgba(22,19,15,.8); border: .2cqw solid var(--altin); border-radius: .5cqw; }
@@ -256,7 +256,7 @@ body[data-hareket="az"] #oyuncu { transition: none; }
 #sonuc[data-tur="bitti"] .sonuc-plaka { left: 30%; width: 40%; top: 10%; height: 30%; border: 3.2cqw solid transparent;
   border-image: url("../assets/egitim/ui_parsomen.png") 16% fill / 3.2cqw stretch; }
 #sonuc[data-tur="bitti"] #sonucDon { left: 38%; width: 24%; top: 44%; height: 10%; border: 1.1cqw solid transparent;
-  border-image: url("../assets/egitim/ui_dugme.png") 34% 16% fill / 1.1cqw stretch; }
+  border-image: url("../assets/egitim/ui_dugme.png") 24 26 fill / 1.1cqw stretch; }
 /* Bugünlük yeter: neden cümlesi alttaki boş tabelaya yazılır. */
 #sonuc[data-tur="kota"] #sonucPuan { position: absolute; left: 15%; width: 81%; top: 427%; height: 87%; display: grid; place-items: center;
   color: var(--krem); font-size: calc(1.25cqw * var(--yazi)); text-shadow: 0 .15cqw 0 var(--murekkep); padding: 0 1cqw; }
@@ -307,3 +307,39 @@ body[data-hareket="az"] #oyuncu { transition: none; }
   background: rgba(22,19,15,.8); border: .2cqw solid var(--altin); border-radius: .4cqw; }
 #teoriListe { position: absolute; left: 1%; bottom: 1.5%; }
 #teoriDers[data-asama="bitti"] #teoriListe { display: none; }
+
+/* ==== Yazı düzeni (dil ekranı ölçütü): kutudaki her yazı kutunun tam ortasında ve okunur boyda ==== */
+.dugme, .tabela, .secenek-satiri button, .nota-dugmeleri button {
+  display: inline-flex; align-items: center; justify-content: center; text-align: center; line-height: 1.05; }
+.tabela { display: flex; padding: 0; }
+.dugme { font-size: calc(1.9cqw * var(--yazi)); min-height: 4.8cqw; padding: .2cqw 1.8cqw; }
+.dugme.kucuk { font-size: calc(1.55cqw * var(--yazi)); min-height: 4.2cqw; padding: .1cqw 1.5cqw; min-width: 9cqw; }
+#ayarlarDugme { min-width: 0; font-size: calc(1.35cqw * var(--yazi)); min-height: 3.6cqw; }
+/* Ekrana çizili plakalar: düğme, plakanın iç (koyu ahşap) alanına ölçülerek oturur. */
+#devam { left: 45.9%; width: 20.2%; top: 59.6%; height: 10.2%; font-size: calc(2.3cqw * var(--yazi)); }
+#basla { left: 42.7%; width: 11.2%; top: 73.3%; height: 6.1%; font-size: calc(1.9cqw * var(--yazi)); }
+#onayGeri { left: 58%; width: 11.1%; top: 73.3%; height: 6.1%; font-size: calc(1.9cqw * var(--yazi)); }
+#kodAciklama { left: 41.5%; width: 29.5%; text-align: center; font-size: calc(1.4cqw * var(--yazi)); line-height: 1.3; }
+#onayMetni { font-size: calc(1.3cqw * var(--yazi)); line-height: 1.5; }
+#onayEtiket { font-size: calc(1.25cqw * var(--yazi)); }
+#hata { text-align: center; font-size: calc(1.3cqw * var(--yazi)); }
+/* Cevap düğmeleri: büyük, eşit genişlikte, yazı ortada. */
+#test .secenek-satiri { gap: .9cqw; }
+#test .secenek-satiri button { font-size: calc(2cqw * var(--yazi)); min-height: 5cqw; min-width: 7cqw; padding: .1cqw 1.4cqw; }
+#teoriSecenekler { gap: .9cqw; }
+#teoriSecenekler button:not(.dugme) { font-size: calc(1.9cqw * var(--yazi)); min-height: 4.8cqw; min-width: 7cqw; padding: .1cqw 1.4cqw; }
+.nota-dugmeleri button { font-size: calc(1.5cqw * var(--yazi)); min-width: 4cqw; min-height: 3.6cqw; }
+/* Konu masası kağıtları */
+#kartListesi button b { font-size: calc(1.3cqw * var(--yazi)); }
+#kartListesi .konu-ozet { font-size: calc(1.02cqw * var(--yazi)); }
+#kartListesi .konu-durum { font-size: calc(1.05cqw * var(--yazi)); }
+/* Theory dersi */
+.teori-ust { font-size: calc(1.5cqw * var(--yazi)); }
+.teori-ust b { font-size: calc(1.8cqw * var(--yazi)); }
+#teoriSira, #teoriGeriBildirim { font-size: calc(1.5cqw * var(--yazi)); }
+#teoriSayac, #kartlarSayac { font-size: calc(1.4cqw * var(--yazi)); }
+#sokakDurum { font-size: calc(1.4cqw * var(--yazi)); }
+#sonucMetni { font-size: calc(1.7cqw * var(--yazi)); } #sonucPuan { font-size: calc(1.35cqw * var(--yazi)); }
+#kartListesi button b { font-size: calc(1.22cqw * var(--yazi)); }
+.ayar-satiri span { font-size: calc(1.75cqw * var(--yazi)); }
+.ayar-satiri .dugme { font-size: calc(1.6cqw * var(--yazi)); min-height: 0; height: 100%; padding-top: 0; padding-bottom: 0; }

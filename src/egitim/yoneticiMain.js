@@ -1,11 +1,12 @@
 // Yönetici sayfası arayüzü: PIN → veritabanı fonksiyonu → tablolar + CSV indirme.
 import { yoneticiVerisiGetir, tablolar, csvUret } from './yonetici.js';
 import marka from '../../config/marka.json';
+import katilimcilar from '../../config/katilimcilar.json';
 
 const $ = (kimlik) => document.getElementById(kimlik);
 document.title = `${marka.uygulamaAdi} — Yönetici`;
 $('uygulamaAdi').textContent = `${marka.uygulamaAdi} · Yönetici`;
-const BASLIKLAR = { kullanim: 'Katılımcı başına kullanım (dakika, bitirilen konu)', testler: 'Ön/son testler', cevaplar: 'Test cevapları', teori: 'Bitirilen Theory konuları', oturumlar: 'Oturumlar (eski)' };
+const BASLIKLAR = { gelisim: 'Katılımcı gelişimi (A = TheoryEDU, B = video)', testler: 'Ön/son testler', cevaplar: 'Test cevapları' };
 
 function tabloCiz(ad, { sutunlar, satirlar }) {
   const bolum = document.createElement('section');
@@ -42,7 +43,7 @@ $('pinForm').addEventListener('submit', async (olay) => {
     const veri = await yoneticiVerisiGetir($('pin').value);
     $('pin').value = '';
     $('giris').hidden = true;
-    $('sonuclar').replaceChildren(...Object.entries(tablolar(veri)).map(([ad, t]) => tabloCiz(ad, t)));
+    $('sonuclar').replaceChildren(...Object.entries(tablolar(veri, katilimcilar)).map(([ad, t]) => tabloCiz(ad, t)));
   } catch (hata) {
     $('hata').textContent = hata.message;
   }

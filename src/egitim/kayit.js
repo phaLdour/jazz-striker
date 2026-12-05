@@ -39,28 +39,3 @@ export async function testKaydet(kayit, ortam = import.meta.env ?? {}) {
   }
 }
 
-/**
- * Tek satırı Supabase'e ekler (Theory konu sonucu, kullanım süresi gibi). Ayar yoksa false döner, akış durmaz.
- * keepalive: sayfa kapanırken (pagehide) giden istek tarayıcı tarafından tamamlansın diye.
- */
-export async function satirGonder(tablo, satir, ortam = import.meta.env ?? {}, { keepalive = false, getir = fetch } = {}) {
-  const { VITE_SUPABASE_URL: adres, VITE_SUPABASE_ANON_KEY: anahtar } = ortam;
-  if (!adres || !anahtar) return false;
-  try {
-    const yanit = await getir(`${adres}/rest/v1/${tablo}`, {
-      method: 'POST', keepalive,
-      headers: { apikey: anahtar, Authorization: `Bearer ${anahtar}`, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
-      body: JSON.stringify(satir),
-    });
-    return yanit.ok;
-  } catch {
-    return false;
-  }
-}
-
-/** Bölüm adından kullanım kategorisi: Theory (dersler, kartlar) ya da Game (sokak, barlar); diğerleri sayılmaz. */
-export function kullanimKategorisi(bolum) {
-  if (['kartlar', 'kart', 'teoriDers', 'ders'].includes(bolum)) return 'theory';
-  if (['sokak', 'bar'].includes(bolum)) return 'game';
-  return null;
-}

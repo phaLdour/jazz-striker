@@ -14,7 +14,7 @@ export async function yoneticiVerisiGetir(pin, ortam = import.meta.env ?? {}, ge
   });
   if (!yanit.ok) throw new Error(yanit.status === 400 ? 'PIN hatalı' : `Sunucu hatası (${yanit.status})`);
   const veri = await yanit.json();
-  return { oturumlar: veri.oturumlar ?? [], testler: veri.testler ?? [], cevaplar: veri.cevaplar ?? [], teori: veri.teori ?? [], kullanim: veri.kullanim ?? [] };
+  return { testler: veri.testler ?? [], cevaplar: veri.cevaplar ?? [] };
 }
 
 const sirala = (dizi, ...alanlar) => [...dizi].sort((a, b) => {
@@ -55,26 +55,24 @@ export function cevapSatirlari({ testler, cevaplar }) {
   }));
 }
 
-export const oturumSatirlari = ({ oturumlar }) => sirala(oturumlar, 'katilimci_kodu', 'tarih').map((o) => ({
-  katilimci_kodu: o.katilimci_kodu, tarih: o.tarih, mod: o.mod, dogruluk_orani: o.dogruluk_orani,
-  ortalama_tepki_ms: o.ortalama_tepki_ms, sure_sn: o.sure_sn, harcanan_token: o.harcanan_token,
-}));
-
-export const teoriSatirlari = ({ teori = [] }) => sirala(teori, 'katilimci_kodu', 'tarih').map((k) => ({
-  katilimci_kodu: k.katilimci_kodu, konu_id: k.konu_id, ilk_deneme_dogru: k.ilk_deneme_dogru, toplam: k.toplam, tarih: k.tarih,
-}));
-
-/** Katılımcı başına toplam kullanım (dakika, bir ondalık) ve bitirilen konu sayısı. */
-export function kullanimOzeti({ kullanim = [], teori = [] }) {
-  const kodlar = [...new Set([...kullanim, ...teori].map((s) => s.katilimci_kodu))].sort();
-  const dk = (kod, bolum) => Math.round(kullanim.filter((u) => u.katilimci_kodu === kod && u.bolum === bolum)
-    .reduce((t, u) => t + u.sure_sn, 0) / 6) / 10;
-  return kodlar.map((kod) => ({
-    katilimci_kodu: kod,
-    theory_dk: dk(kod, 'theory'),
-    game_dk: dk(kod, 'game'),
-    bitirilen_konu: new Set(teori.filter((k) => k.katilimci_kodu === kod).map((k) => k.konu_id)).size,
-  }));
+/**
+ * Katılımcı başına gelişim: grup (A = TheoryEDU, B = video), ön ve son test yüzdesi ve farkı.
+ * Testi eksik olanın eksik alanı boş kalır; fark yalnız iki test de varsa hesaplanır.
+ */
+export function gelisimSatirlari(veri, gruplar = {}) {
+  const ozet = testOzetleri(veri);
+  const kodlar = [...new Set(ozet.map((o) => o.katilimci_kodu))].sort();
+  return kodlar.map((kod) => {
+    const on = ozet.find((o) => o.katilimci_kodu === kod && o.test_turu === 'on');
+    const son = ozet.find((o) => o.katilimci_kodu === kod && o.test_turu === 'son');
+    return {
+      katilimci_kodu: kod,
+      grup: gruplar[kod] ?? '',
+      on_yuzde: on ? on.yuzde : '',
+      son_yuzde: son ? son.yuzde : '',
+      gelisim: on && son ? son.yuzde - on.yuzde : '',
+    };
+  });
 }
 
 // Excel'de formül gibi çalışmasın diye = + - @ ile başlayan metne ' eklenir (sayılar dokunulmaz).
@@ -91,20 +89,16 @@ export function csvUret(sutunlar, satirlar) {
 }
 
 export const SUTUNLAR = {
+  gelisim: ['katilimci_kodu', 'grup', 'on_yuzde', 'son_yuzde', 'gelisim'],
   testler: ['katilimci_kodu', 'test_turu', 'tarih', 'dogru', 'toplam', 'yuzde', 'ortalama_sure_ms'],
   cevaplar: ['katilimci_kodu', 'test_turu', 'soru_no', 'dogru', 'sure_ms'],
-  oturumlar: ['katilimci_kodu', 'tarih', 'mod', 'dogruluk_orani', 'ortalama_tepki_ms', 'sure_sn', 'harcanan_token'],
-  teori: ['katilimci_kodu', 'konu_id', 'ilk_deneme_dogru', 'toplam', 'tarih'],
-  kullanim: ['katilimci_kodu', 'theory_dk', 'game_dk', 'bitirilen_konu'],
 };
 
-/** Tablolar: sütunlar ve satırlar. */
-export function tablolar(veri) {
+/** Tablolar: katılımcı gelişimi, test özetleri ve tek tek cevaplar. */
+export function tablolar(veri, gruplar = {}) {
   return {
+    gelisim: { sutunlar: SUTUNLAR.gelisim, satirlar: gelisimSatirlari(veri, gruplar) },
     testler: { sutunlar: SUTUNLAR.testler, satirlar: testOzetleri(veri) },
     cevaplar: { sutunlar: SUTUNLAR.cevaplar, satirlar: cevapSatirlari(veri) },
-    oturumlar: { sutunlar: SUTUNLAR.oturumlar, satirlar: oturumSatirlari(veri) },
-    teori: { sutunlar: SUTUNLAR.teori, satirlar: teoriSatirlari(veri) },
-    kullanim: { sutunlar: SUTUNLAR.kullanim, satirlar: kullanimOzeti(veri) },
   };
 }

@@ -11,7 +11,7 @@ import { kotaNedeni } from './ogretmenMotoru.js';
 import { portreCiz } from './portre.js';
 import { tercihOku, tercihYaz } from './tercih.js';
 import { piyanoTuslari, tusSirasi, tusBasildi, piyanoCiz, ilkDersAdimlari, dersSonrakiSira, sesCal, piyanoSecimTuslari, siyahTusMu, piyanoCanlandir, sesAyarla } from './piyano.js';
-import { testKaydet, satirGonder, kullanimKategorisi } from './kayit.js';
+import { testKaydet } from './kayit.js';
 import { kodGecerliMi, onTestCozulduMu, sonTestAcikMi, grupMesaji, ilerlemeMetni } from './giris.js';
 import {
   notaEtiketi, cevir, ayarOku, ayarYaz, VARSAYILAN_AYAR, dilSecimi, acilisBolumu, karsilastirmaSatirlari, emojiHtml,
@@ -39,25 +39,6 @@ let oncekiBolum = null; // Ayarlar'dan Geri ile dönülecek ekran
 // Theory dersi durumu; goster() açılışta teoriZamanlayicilariTemizle() çağırır, tanım bundan önce olmalı (TDZ).
 let teori = null; // { konu, durum, gorunum: 'kart' | 'soru' | 'dogru' | 'yanlis', geriKart, oge }
 let teoriZamanlayicilari = [];
-// Kullanım süresi: Theory/Game ekranında geçen her kesit, ekrandan çıkınca ya da sayfa kapanınca bir satır olarak gider.
-let kullanim = null; // { kategori, baslangic }
-function kullanimiKapat({ keepalive = false } = {}) {
-  if (!kullanim || !kod) { kullanim = null; return; }
-  const sureSn = Math.round((performance.now() - kullanim.baslangic) / 1000);
-  if (sureSn >= 3) satirGonder('egitim_kullanim', { katilimci_kodu: kod, bolum: kullanim.kategori, sure_sn: sureSn }, undefined, { keepalive });
-  kullanim = null;
-}
-function kullanimiGuncelle(bolum) {
-  const kategori = kullanimKategorisi(bolum);
-  if (kullanim?.kategori === kategori) return;
-  kullanimiKapat();
-  if (kategori) kullanim = { kategori, baslangic: performance.now() };
-}
-addEventListener('pagehide', () => kullanimiKapat({ keepalive: true }));
-document.addEventListener('visibilitychange', () => {
-  if (document.visibilityState === 'hidden') kullanimiKapat({ keepalive: true });
-  else kullanimiGuncelle(simdikiBolum);
-});
 let sayac = null; // goster() açılışta sayaciDurdur() çağırır; tanım bundan önce olmalı (TDZ hatası)
 function goster(bolum) {
   if (bolum !== 'ayarlar' && bolum !== simdikiBolum) oncekiBolum = bolum;
@@ -65,7 +46,6 @@ function goster(bolum) {
   for (const kimlik of ['dil', 'sistem', 'giris', 'onay', 'test', 'hazir', 'sokak', 'bar', 'ders', 'kartlar', 'kart', 'teoriDers', 'sonuc', 'ayarlar']) $(kimlik).hidden = kimlik !== bolum;
   // Test sırasında ayar değişirse süre ölçümü ve soru sırası bozulur; düğme yalnız test dışında görünür.
   $('ayarlarDugme').hidden = bolum === 'test';
-  kullanimiGuncelle(bolum);
   document.body.dataset.bolum = bolum; // tema: bölüme özel üst öğeler (logo yalnız giriş ekranında)
   if (bolum !== 'kart' && bolum !== 'teoriDers') sayaciDurdur(); // 15 dakika yalnız çalışma ekranındayken (kart / Theory dersi) akar
   if (bolum !== 'teoriDers') teoriZamanlayicilariTemizle();
@@ -378,7 +358,6 @@ $('kartlarCikis').addEventListener('click', hazirGoster);
 // Paylaşılan bilgisayar: katılımcı işini bitirince çıkar, sıradaki kişi kendi koduyla girer.
 // Her kişinin ilerlemesi kendi koduyla ayrı tutulduğundan çıkışta hiçbir kayıt silinmez.
 $('cikis').addEventListener('click', () => {
-  kullanimiKapat();
   kod = null;
   $('kod').value = '';
   $('hata').textContent = '';
@@ -841,10 +820,6 @@ function teoriEkrani({ sesli = false } = {}) {
     tepki(teoriKarakter(), sonuc.dogru ? 'basari' : 'yanlis', 900);
     if (sonuc.dogru && teori.durum.asama === 'bitti') {
       konuBitir(localStorage, kod, teori.konu.id, teori.durum.ilkDenemeDogru, teori.durum.toplam);
-      satirGonder('egitim_teori_konular', {
-        katilimci_kodu: kod, konu_id: teori.konu.id,
-        ilk_deneme_dogru: teori.durum.ilkDenemeDogru, toplam: teori.durum.toplam,
-      });
     }
     teoriEkrani();
   };

@@ -13,17 +13,12 @@ function animYap(el, ad) {
 }
 
 /**
- * Kısa tepki animasyonu, sonra beklemeye döner. Clefi için ad 'konus': ağız açılıp kapanır.
+ * Kısa tepki animasyonu, sonra beklemeye döner.
  * Aynı öğeye yeni tepki gelirse eskisinin zamanlayıcısı iptal edilir.
  */
 export function tepki(el, ad, ms = 900) {
   if (!el) return;
   clearTimeout(zamanlayicilar.get(el));
-  if (ad === 'konus') {
-    el.classList.add('clefi-konusuyor');
-    zamanlayicilar.set(el, setTimeout(() => el.classList.remove('clefi-konusuyor'), ms));
-    return;
-  }
   animYap(el, ad);
   zamanlayicilar.set(el, setTimeout(() => animYap(el, 'bekleme'), ms));
 }

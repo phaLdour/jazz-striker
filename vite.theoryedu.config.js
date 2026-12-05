@@ -2,13 +2,18 @@ import { defineConfig } from 'vite';
 import { cpSync, existsSync, writeFileSync } from 'node:fs';
 import { resolve, relative } from 'node:path';
 
-// Yalnız TheoryEDU (eğitim + yönetici) yayını: oyunun kendisi bu derlemeye girmez.
+// Yalnız TheoryEDU yayını (tek sayfa, sunucusuz): oyunun kendisi bu derlemeye girmez.
+// Yalnız kodun çalışma anında yol ile istediği dosyalar kopyalanır (main.js bayraklar, dil.js yerel Twemoji).
+// CSS/HTML'nin andığı görseller ve fontlar Vite tarafından zaten hash'li olarak dist/static'e gider; ham/ hiç gitmez.
+const CALISMA_ANI_VARLIKLARI = ['bayrak_tr.svg', 'bayrak_gb.svg', 'emoji'];
 function varliklariKopyala() {
   return {
     name: 'egitim-varliklari',
     closeBundle() {
-      const kaynak = resolve(__dirname, 'assets/egitim');
-      if (existsSync(kaynak)) cpSync(kaynak, resolve(__dirname, 'dist/assets/egitim'), { recursive: true });
+      for (const ad of CALISMA_ANI_VARLIKLARI) {
+        const kaynak = resolve(__dirname, 'assets/egitim', ad);
+        if (existsSync(kaynak)) cpSync(kaynak, resolve(__dirname, 'dist/assets/egitim', ad), { recursive: true });
+      }
     },
   };
 }
@@ -29,6 +34,6 @@ export default defineConfig({
   plugins: [varliklariKopyala(), modulListesi()],
   build: {
     target: 'es2020', sourcemap: false, assetsDir: 'static',
-    rollupOptions: { input: { egitim: resolve(__dirname, 'egitim/index.html'), yonetici: resolve(__dirname, 'egitim/yonetici.html') } },
+    rollupOptions: { input: { egitim: resolve(__dirname, 'egitim/index.html') } },
   },
 });

@@ -1,18 +1,11 @@
-// TheoryEDU giriş akışı: katılımcı kodu → onay → ön test → grup ekranı (grup ayar dosyasından).
-import katilimcilar from '../../config/katilimcilar.json';
+// TheoryEDU akışı: dil → nota sistemi → ana sayfa (Theory, Game, Kendini sına).
+// Kimlik, giriş ya da sunucu yok: ilerleme yalnız bu cihazda (localStorage) tek bir yerel profilde tutulur.
 import { testSirasi } from './sorular.js';
 import { siraliGirisMi, soruMetni, secenekler, cevapDogruMu, girisTuru, puanHesapla, dogruCevapEtiketi } from './testAkisi.js';
 import { NOTA_HARFLERI, NOTA_RENKLERI, frekans } from './teori.js';
-import { kartBasligi, kalanSaniye, kartlarAcikMi, sureMetni, kartSureAnahtari, kotaMetni, clefiAdimi } from './kartlar.js';
-import { kullanilanSureOku, sureyiArtir, kartTokenAnahtari, tokeniArtir } from './kartlar.js';
-import { clefiCevap } from './clefi.js';
-import { sadelestir, motoruHazirla } from './yapayZeka.js';
-import { kotaNedeni } from './ogretmenMotoru.js';
 import { portreCiz } from './portre.js';
 import { tercihOku, tercihYaz } from './tercih.js';
 import { piyanoTuslari, tusSirasi, tusBasildi, piyanoCiz, ilkDersAdimlari, dersSonrakiSira, sesCal, piyanoSecimTuslari, siyahTusMu, piyanoCanlandir, sesAyarla } from './piyano.js';
-import { testKaydet } from './kayit.js';
-import { kodGecerliMi, onTestCozulduMu, sonTestAcikMi, grupMesaji, ilerlemeMetni } from './giris.js';
 import {
   notaEtiketi, cevir, ayarOku, ayarYaz, VARSAYILAN_AYAR, dilSecimi, acilisBolumu, karsilastirmaSatirlari, emojiHtml,
 } from './dil.js';
@@ -31,7 +24,8 @@ import { soruSesi, secenekSesi, sesleriCal, sesleriDurdur, sesVarMi, sesKanali }
 const $ = (kimlik) => document.getElementById(kimlik);
 // Dil ve nota adı sistemi kayıtlı ayardan; yoksa Türkçe solfej. Tüm metinler buradan çevrilir.
 let ayar = ayarOku(localStorage) ?? VARSAYILAN_AYAR;
-let kod = null;
+// Tek yerel profil: Theory ilerlemesi ve açılan barlar bu sabit anahtarla saklanır (kişiye ait kimlik yok).
+const PROFIL = 'yerel';
 
 // Marka adı tek yerden (config/marka.json) gelir; HTML'de elle yazılmaz.
 document.title = `${marka.uygulamaAdi} — ${marka.altBaslik}`;
@@ -43,15 +37,13 @@ let oncekiBolum = null; // Ayarlar'dan Geri ile dönülecek ekran
 // Theory dersi durumu; goster() açılışta teoriZamanlayicilariTemizle() çağırır, tanım bundan önce olmalı (TDZ).
 let teori = null; // { konu, durum, gorunum: 'kart' | 'soru' | 'dogru' | 'yanlis', geriKart, oge }
 let teoriZamanlayicilari = [];
-let sayac = null; // goster() açılışta sayaciDurdur() çağırır; tanım bundan önce olmalı (TDZ hatası)
 function goster(bolum) {
   if (bolum !== 'ayarlar' && bolum !== simdikiBolum) oncekiBolum = bolum;
   simdikiBolum = bolum;
-  for (const kimlik of ['dil', 'sistem', 'giris', 'onay', 'test', 'hazir', 'sokak', 'bar', 'ders', 'kartlar', 'kart', 'teoriDers', 'sonuc', 'ayarlar']) $(kimlik).hidden = kimlik !== bolum;
-  // Test sırasında ayar değişirse süre ölçümü ve soru sırası bozulur; düğme yalnız test dışında görünür.
+  for (const kimlik of ['dil', 'sistem', 'test', 'hazir', 'sokak', 'bar', 'ders', 'kartlar', 'teoriDers', 'sonuc', 'ayarlar']) $(kimlik).hidden = kimlik !== bolum;
+  // "Kendini sına" sırasında ayar değişirse soru metinleri yarıda kalır; düğme yalnız test dışında görünür.
   $('ayarlarDugme').hidden = bolum === 'test';
-  document.body.dataset.bolum = bolum; // tema: bölüme özel üst öğeler (logo yalnız giriş ekranında)
-  if (bolum !== 'kart' && bolum !== 'teoriDers') sayaciDurdur(); // 15 dakika yalnız çalışma ekranındayken (kart / Theory dersi) akar
+  document.body.dataset.bolum = bolum; // tema: bölüme özel üst öğeler (logo yalnız ana sayfada)
   if (bolum !== 'teoriDers') teoriZamanlayicilariTemizle();
 }
 
@@ -70,7 +62,7 @@ function ayariKaydet(yeniAyar) {
   ayar = yeniAyar;
   ayarYaz(localStorage, ayar);
   metinleriYaz();
-  goster('giris');
+  hazirGoster();
 }
 
 function dilSec(dil) {
@@ -139,50 +131,33 @@ $('ayarHareket').addEventListener('click', () => tercihDegistir({ hareket: !terc
 $('ayarYazi').addEventListener('click', () => tercihDegistir({ yazi: tercih.yazi === 'buyuk' ? 'normal' : 'buyuk' }));
 // Geri: ayarlardan önceki ekran; o ekran dil değişince yeniden yazılsın diye hazır/kart listesi tazelenir.
 $('ayarGeri').addEventListener('click', () => {
-  const hedef = oncekiBolum ?? 'giris';
+  const hedef = oncekiBolum ?? 'hazir';
   if (hedef === 'hazir') return hazirGoster();
   if (hedef === 'kartlar') return kartlariGoster();
   if (hedef === 'sokak') return sokagiGoster();
-  if (hedef === 'teoriDers' && teori) { goster('teoriDers'); sayaciBaslat(); return teoriEkrani(); }
+  if (hedef === 'teoriDers' && teori) { goster('teoriDers'); return teoriEkrani(); }
   goster(hedef);
 });
 
 metinleriYaz();
-goster(acilisBolumu(ayarOku(localStorage)));
+// Dil bir kez seçildiyse doğrudan ana sayfa; ilk açılışta dil (Türkçede ardından nota sistemi) ekranı.
+if (acilisBolumu(ayarOku(localStorage)) === 'hazir') hazirGoster();
+else goster('dil');
 
-$('devam').addEventListener('click', () => {
-  const giris = kodGecerliMi($('kod').value, katilimcilar);
-  if (!giris) {
-    $('hata').textContent = cevir(ayar.dil, 'kodHata');
-    return;
-  }
-  kod = giris.kod;
-  $('hata').textContent = '';
-  // Ön testi çözmüş katılımcı (geri dönen) onayı zaten vermiştir: doğrudan ana sayfaya.
-  if (onTestCozulduMu(localStorage, kod)) return hazirGoster();
-  // Paylaşılan bilgisayarda önceki kişinin işareti kalmasın: her yeni kişi onayı kendisi verir.
-  $('kabul').checked = false;
-  $('basla').disabled = true;
-  goster('onay');
-});
+$('sinaGec').addEventListener('click', testiBaslat);
+$('sonucTekrar').addEventListener('click', testiBaslat);
+$('sonucDon').addEventListener('click', hazirGoster);
+$('testCikis').addEventListener('click', hazirGoster); // yarıda bırakılan test hiçbir iz bırakmaz
 
-$('kabul').addEventListener('change', (olay) => { $('basla').disabled = !olay.target.checked; });
-
-$('basla').addEventListener('click', () => {
-  if (onTestCozulduMu(localStorage, kod)) hazirGoster();
-  else testiBaslat('on');
-});
-$('sonTestBasla').addEventListener('click', () => testiBaslat('son'));
-
-function testiBaslat(tur) {
-  const sorular = testSirasi(tur, kod);
+// "Kendini sına": 30 soruluk tarama testi. Her açılışta sıra yeniden karışır; cevaplar yalnız bu ekranın belleğinde kalır.
+function testiBaslat() {
+  const sorular = testSirasi('sina', `${Date.now()}`);
   const kayitlar = [];
   goster('test');
 
   const soruyuGoster = () => {
     const soru = sorular[kayitlar.length];
-    const baslangic = performance.now();
-    $('ilerleme').textContent = ilerlemeMetni(kayitlar.length + 1, sorular.length, ayar);
+    $('ilerleme').textContent = cevir(ayar.dil, 'ilerleme', { n: kayitlar.length + 1, toplam: sorular.length });
     $('ilerlemeDolgu').style.width = `${(98 * kayitlar.length) / sorular.length}%`;
     $('soruMetni').textContent = soruMetni(soru, ayar);
     portreCiz($('portre'), soru.portre); // portre yalnız nota başı çizer, adı yazmaz: ayar gerekmez
@@ -190,10 +165,9 @@ function testiBaslat(tur) {
       const dugme = document.createElement('button');
       dugme.textContent = etiket;
       dugme.addEventListener('click', () => {
-        const sureMs = Math.round(performance.now() - baslangic);
-        kayitlar.push({ soruNo: kayitlar.length + 1, soruId: soru.id, dogru: cevapDogruMu(soru, deger), sureMs });
+        kayitlar.push({ soru, cevap: etiket, dogru: cevapDogruMu(soru, deger) });
         if (kayitlar.length < sorular.length) soruyuGoster();
-        else testiBitir(tur, kayitlar);
+        else testiBitir(kayitlar);
       });
       return dugme;
     }));
@@ -201,31 +175,33 @@ function testiBaslat(tur) {
   soruyuGoster();
 }
 
-function testiBitir(tur, kayitlar) {
-  const kayit = { katilimciKodu: kod, testTuru: tur, tarih: new Date().toISOString(), cevaplar: kayitlar };
-  // Cihaza yazma eşzamanlı başlar; Supabase gönderimi katılımcıyı bekletmez.
-  testKaydet(kayit);
-  if (tur === 'on') return hazirGoster();
-  // Son test puanlanır ve gösterilir; ön test bilerek puansızdı.
+/** Sonuç: puan ve her sorunun doğru/yanlış özeti ekranda gösterilir; hiçbir yere gönderilmez, kaydedilmez. */
+function testiBitir(kayitlar) {
   goster('sonuc');
-  $('sonuc').dataset.tur = 'bitti';
-  $('sonucMetni').textContent = cevir(ayar.dil, 'sonTestBitti');
+  $('sonuc').dataset.tur = 'sina';
+  $('sonucMetni').textContent = cevir(ayar.dil, 'sinaBitti');
   $('sonucPuan').textContent = cevir(ayar.dil, 'puan', puanHesapla(kayitlar));
-  $('sonucDon').hidden = true;
+  $('sonucOzet').replaceChildren(...kayitlar.map(({ soru, cevap, dogru }, i) => {
+    const satir = document.createElement('li');
+    satir.dataset.dogru = dogru ? '1' : '0';
+    const baslik = document.createElement('span');
+    baslik.textContent = `${i + 1}. ${soruMetni(soru, ayar)}`;
+    const sonuc = document.createElement('span');
+    sonuc.className = 'ozet-sonuc';
+    sonuc.textContent = dogru
+      ? `✔ ${cevir(ayar.dil, 'sinaDogru', { cevap })}`
+      : `✘ ${cevir(ayar.dil, 'sinaYanlis', { cevap, dogru: dogruCevapEtiketi(soru, ayar) })}`;
+    satir.append(baslik, sonuc);
+    return satir;
+  }));
+  $('sonucOzet').scrollTop = 0;
+  $('sonucDon').textContent = cevir(ayar.dil, 'anaSayfa');
+  $('sonucTekrar').textContent = cevir(ayar.dil, 'tekrarCoz');
 }
 
-// Puan gösterilmez: ön test geri bildirimi öğrenmeyi etkileyip deneyi bozmasın.
+/** Ana sayfa: büyük TheoryEDU başlığı, Theory ve Game; altında daha küçük "Kendini sına". Herkes her şeyi görür. */
 function hazirGoster() {
   goster('hazir');
-  // Ana sayfa: A grubu (TheoryEDU) Theory ve Game'i görür. B grubu (video) uygulamada yalnız ön/son testi çözer;
-  // konuları uygulama dışında, araştırmacının verdiği videolardan çalışır.
-  const aGrubu = katilimcilar[kod] === 'A';
-  $('grupMetni').textContent = aGrubu ? grupMesaji('A', ayar) : `${grupMesaji('B', ayar)} ${cevir(ayar.dil, 'bGrubuNot')}`;
-  $('kartlaraGec').hidden = !aGrubu;
-  $('maceraGec').hidden = !aGrubu;
-  // son test yalnız ?son=1 bağlantısıyla ve bir kez çözülür.
-  $('sonTestBasla').hidden = !sonTestAcikMi(location.search) || onTestCozulduMu(localStorage, kod, 'son');
-  $('sonTestBasla').textContent = cevir(ayar.dil, 'sonTest');
 }
 
 // İlk ders (görev 14): her adımda tuş renklenip adı yazar, portrede yeri görünür ve ses çalar.
@@ -270,13 +246,13 @@ $('piyano').addEventListener('pointerdown', (olay) => {
 $('dersDinle').addEventListener('click', () => sesCal(dersAdimlari[dersSira].frekans));
 $('dersSonraki').addEventListener('click', () => {
   const sonraki = dersSonrakiSira(dersSira, dersAdimlari.length);
-  // Son notadan (Si) sonra ders biter; grup ekranına dönülür, çalışma oradan başlar.
+  // Son notadan (Si) sonra ders biter; konu listesine dönülür.
   if (sonraki === null) return kartlariGoster();
   dersSira = sonraki;
   dersAdiminiGoster();
 });
 
-// ---- A grubu macerası (madde 2, parça 1): merkez sokak, 1. bar kapısı. Görseller geçici düz şekiller ----
+// ---- Game: macera (madde 2, parça 1): merkez sokak, 1. bar kapısı. Görseller geçici düz şekiller ----
 let oyuncuX = 180;
 let oyuncuYonu = 1;
 let yuruyus = yuruyusBaslat(oyuncuX);
@@ -287,7 +263,7 @@ function sokagiGoster(mesaj = '') {
   $('sokakGir').textContent = cevir(ayar.dil, 'gir');
   $('sokakCikis').textContent = cevir(ayar.dil, 'kapat');
   $('sokakDurum').textContent = mesaj || cevir(ayar.dil, 'yurume');
-  sokakSahnesi({ oyuncuX, yon: oyuncuYonu, yakin: yakinBar(oyuncuX), acilanlar: acilanBarlariOku(localStorage, kod), ad: (no) => cevir(ayar.dil, 'barAdi', { no }), yuruyor: yuruyorMu(yuruyus) });
+  sokakSahnesi({ oyuncuX, yon: oyuncuYonu, yakin: yakinBar(oyuncuX), acilanlar: acilanBarlariOku(localStorage, PROFIL), ad: (no) => cevir(ayar.dil, 'barAdi', { no }), yuruyor: yuruyorMu(yuruyus) });
 }
 
 // Yürüyüş: ◀ ▶ / ok tuşu basılıyken requestAnimationFrame ile sürekli (piksel/sn hızında), kısa dokunuşta bir adım.
@@ -356,13 +332,13 @@ function bariAc() {
   if (no === null) return;
   const bar = cevir(ayar.dil, 'barAdi', { no });
   if (!barOynanabilirMi(no)) return sokagiGoster(cevir(ayar.dil, 'yakinda'));
-  if (acilanBarlariOku(localStorage, kod).includes(no)) return sokagiGoster(cevir(ayar.dil, 'barlarAcik'));
+  if (acilanBarlariOku(localStorage, PROFIL).includes(no)) return sokagiGoster(cevir(ayar.dil, 'barlarAcik'));
   kapiyiGoster(no, bar);
 }
 
 function kapiyiGoster(no, bar) {
   goster('bar');
-  let durum = kapiBaslat(kapiSorulari(no, kod));
+  let durum = kapiBaslat(kapiSorulari(no, PROFIL));
   $('bar').dataset.bar = String(no);
   barSahnesiSifirla();
   $('barBaslik').textContent = cevir(ayar.dil, 'kapiAcik', { bar });
@@ -376,7 +352,7 @@ function kapiyiGoster(no, bar) {
     for (const kimlik of ['barPiyano', 'barKontrol', 'barTemizle', 'barCevapCal']) $(kimlik).hidden = true;
     $('barSira').textContent = '';
     if (durum.acik) {
-      barAc(localStorage, kod, no);
+      barAc(localStorage, PROFIL, no);
       $('barSoru').textContent = '';
       $('barIlerleme').textContent = '';
       $('barPortre').hidden = true; // son kilidin portresi açık kapının üstünde kalmasın
@@ -415,17 +391,7 @@ yonDugmesi($('sokakSag'), 1);
 $('sokakGir').addEventListener('click', bariAc);
 $('sokakCikis').addEventListener('click', hazirGoster);
 $('kartlarCikis').addEventListener('click', hazirGoster);
-// Paylaşılan bilgisayar: katılımcı işini bitirince çıkar, sıradaki kişi kendi koduyla girer.
-// Her kişinin ilerlemesi kendi koduyla ayrı tutulduğundan çıkışta hiçbir kayıt silinmez.
-$('cikis').addEventListener('click', () => {
-  kod = null;
-  $('kod').value = '';
-  $('hata').textContent = '';
-  goster('giris');
-  $('kod').focus();
-});
 $('barSokak').addEventListener('click', () => sokagiGoster());
-$('onayGeri').addEventListener('click', () => goster('giris'));
 document.addEventListener('keydown', (olay) => {
   if ($('sokak').hidden) return;
   if (olay.code === 'ArrowLeft' || olay.code === 'ArrowRight') {
@@ -448,56 +414,10 @@ document.addEventListener('keyup', (olay) => {
 });
 window.addEventListener('blur', () => { basiliOklar.clear(); yurumeyiBirak(); });
 
-// ---- B grubu: klasik nota kartları (oyun yok, günde 15 dakika sayaç; içerik plan.js'ten A ile aynı) ----
-const bugun = () => new Date().toISOString().slice(0, 10);
-const sureBellegi = new Map();
-const kullanilanSure = () => {
-  const anahtar = kartSureAnahtari(kod, bugun());
-  return Math.max(kullanilanSureOku(localStorage, anahtar), sureBellegi.get(anahtar) ?? 0);
-};
-
-function sayaciDurdur() {
-  clearInterval(sayac);
-  sayac = null;
-}
-
-const tokenBellegi = new Map();
-const kullanilanToken = () => {
-  const anahtar = kartTokenAnahtari(kod, bugun());
-  return Math.max(kullanilanSureOku(localStorage, anahtar), tokenBellegi.get(anahtar) ?? 0);
-};
-const kotaDurumu = () => kotaNedeni({ token: kullanilanToken(), saniye: kullanilanSure() });
-
-// Günlük kota ekranı: süre ya da yapay zekâ hakkından hangisi önce dolduysa onun nedeni yazılır.
-function kotaDoldu(neden = kotaDurumu() ?? 'sure') {
-  goster('sonuc');
-  $('sonuc').dataset.tur = 'kota';
-  $('sonucMetni').textContent = kotaMetni(neden, ayar);
-  $('sonucPuan').textContent = cevir(ayar.dil, 'kotaNeden');
-  $('sonucDon').hidden = true;
-}
-
-function sayaciBaslat() {
-  sayaciDurdur();
-  const yaz = () => {
-    const metin = cevir(ayar.dil, 'kalanSure', { sure: sureMetni(kalanSaniye(kullanilanSure())) });
-    $('kartSayac').textContent = metin;
-    $('teoriSayac').textContent = metin;
-  };
-  yaz();
-  sayac = setInterval(() => {
-    if (!kartlarAcikMi(sureyiArtir(localStorage, kartSureAnahtari(kod, bugun()), sureBellegi))) return kotaDoldu();
-    yaz();
-  }, 1000);
-}
-
 $('kartlaraGec').addEventListener('click', kartlariGoster);
-$('sonucDon').addEventListener('click', kartlariGoster);
 
 function kartlariGoster() {
-  if (kotaDurumu()) return kotaDoldu();
   goster('kartlar');
-  $('kartlarSayac').textContent = cevir(ayar.dil, 'kalanSure', { sure: sureMetni(kalanSaniye(kullanilanSure())) });
   kartSayfasiGoster();
 }
 
@@ -505,7 +425,9 @@ function kartlariGoster() {
 // Bitenlerde ✔ ve ilk deneme puanı, kilitlilerde 🔒 (tıklanamaz). Eski günlük kart listesi masada gösterilmez.
 let kartSayfasi = 0;
 function kartSayfasiGoster() {
-  const ilerleme = ilerlemeOku(localStorage, kod);
+  const ilerleme = ilerlemeOku(localStorage, PROFIL);
+  const biten = KONULAR.filter((k) => ilerleme.bitenler[k.id]).length;
+  $('kartlarDurum').textContent = cevir(ayar.dil, 'teoriUi.biten', { n: biten, toplam: KONULAR.length });
   const hepsi = [{ ilkDers: true }, ...KONULAR];
   const sayfaSayisi = Math.ceil(hepsi.length / SAYFA_BASINA_KART);
   kartSayfasi = Math.min(Math.max(kartSayfasi, 0), sayfaSayisi - 1);
@@ -585,7 +507,7 @@ function piyanoTuvali(tuval, secili, degisti) {
 }
 
 /**
- * Piyano ile cevaplanan bütün türler için ortak giriş (kart ve bar kapısı aynı kodu kullanır):
+ * Piyano ile cevaplanan bütün türler için ortak giriş (Theory dersi ve bar kapısı aynı kodu kullanır):
  * eksik-nota tek tuş; akor-kur/final notaları işaretler (final'de akor akor); nota-dizisi/gam sırayla çalınır.
  */
 function piyanoCevabi(soru, { tuval, dugmeler, kontrol, temizle, sira }, cevapla) {
@@ -648,97 +570,9 @@ function piyanoCevabi(soru, { tuval, dugmeler, kontrol, temizle, sira }, cevapla
   };
 }
 
-// Clefi: kurallı cevap anında gelir; model yüklüyse yalnız sadeleştirir ve harcanan token günlük hakka yazılır.
-let clefiSoru = null;
-let clefiTakilma = 0;
-motoruHazirla();
-
-async function clefiyeSor() {
-  const adim = clefiAdimi($('clefiSoru').value, Boolean(clefiSoru), clefiTakilma);
-  if (!adim) return;
-  clefiTakilma = adim.takilma;
-  const cevap = clefiCevap(adim.metin, { soru: clefiSoru, takilma: adim.seviye, ayar });
-  $('clefiSoru').value = '';
-  $('clefiYanit').textContent = cevap.metin;
-  tepki(document.querySelector('#clefi .clefi-poz'), 'konus', 1800);
-  if (cevap.tur === 'konu-disi') return;
-  const { metin: sade, token } = await sadelestir(cevap.metin, ayar.dil);
-  $('clefiYanit').textContent = sade;
-  tokeniArtir(localStorage, kartTokenAnahtari(kod, bugun()), tokenBellegi, token);
-  if (kotaDurumu() === 'token') kotaDoldu('token');
-}
-$('clefiGonder').addEventListener('click', clefiyeSor);
-$('clefiSoru').addEventListener('keydown', (olay) => { if (olay.code === 'Enter') clefiyeSor(); });
-
-function kartiAc(kart) {
-  goster('kart');
-  sayaciBaslat();
-  $('clefiGonder').textContent = cevir(ayar.dil, 'clefiGonder');
-  $('clefiSoru').placeholder = cevir(ayar.dil, 'clefiSor');
-  $('clefiYanit').textContent = cevir(ayar.dil, 'clefiMerhaba');
-  clefiSoru = null;
-  clefiTakilma = 0;
-  $('kartBaslik').textContent = kartBasligi(kart, ayar);
-  let sira = 0;
-  let dogruSayisi = 0;
-
-  const soruyuGoster = () => {
-    const soru = kart.sorular[sira];
-    clefiSoru = soru;
-    clefiTakilma = 0;
-    $('kartIlerleme').textContent = cevir(ayar.dil, 'ilerleme', { n: sira + 1, toplam: kart.sorular.length });
-    $('kartSoru').textContent = soruMetni(soru, ayar);
-    $('kartGeriBildirim').textContent = '';
-    $('kartIleri').hidden = true;
-    $('kartKontrol').hidden = true;
-    $('kartSecenekler').replaceChildren();
-    $('kartPiyanoDugmeleri').replaceChildren();
-    $('kartPiyano').hidden = true;
-    $('kartTemizle').hidden = true;
-    $('kartSira').textContent = '';
-    portreCiz($('kartPortre'), soru.portre, { yanYana: siraliGirisMi(soru) });
-
-    // Anında geri bildirim: doğru/yanlış + yanlışsa doğru cevap; giriş düğmeleri kilitlenir.
-    const cevapla = (cevap) => {
-      const dogru = cevapDogruMu(soru, cevap);
-      if (dogru) dogruSayisi++;
-      $('kartPiyano').dataset.kilit = '1';
-      for (const d of document.querySelectorAll('#kartSecenekler button, #kartPiyanoDugmeleri button, #kartKontrol, #kartTemizle')) d.disabled = true;
-      $('kartGeriBildirim').textContent = dogru
-        ? cevir(ayar.dil, 'dogru')
-        : `${cevir(ayar.dil, 'yanlis')} ${cevir(ayar.dil, 'dogruCevap', { cevap: dogruCevapEtiketi(soru, ayar) })}`;
-      $('kartIleri').hidden = false;
-      $('kartIleri').textContent = cevir(ayar.dil, 'sonraki');
-    };
-
-    if (girisTuru(soru) === 'secim') {
-      $('kartSecenekler').replaceChildren(...secenekler(soru, ayar).map(({ deger, etiket }) => {
-        const dugme = document.createElement('button');
-        dugme.textContent = etiket;
-        dugme.addEventListener('click', () => cevapla(deger));
-        return dugme;
-      }));
-    } else {
-      piyanoCevabi(soru, { tuval: $('kartPiyano'), dugmeler: $('kartPiyanoDugmeleri'), kontrol: $('kartKontrol'), temizle: $('kartTemizle'), sira: $('kartSira') }, cevapla);
-    }
-  };
-
-  $('kartIleri').onclick = () => {
-    sira++;
-    if (sira < kart.sorular.length) return soruyuGoster();
-    goster('sonuc'); // kart ekranından çıkınca sayaç kendiliğinden durur
-    $('sonuc').dataset.tur = 'bitti';
-    $('sonucMetni').textContent = cevir(ayar.dil, 'kartBitti', { dogru: dogruSayisi, toplam: kart.sorular.length });
-    $('sonucPuan').textContent = '';
-    $('sonucDon').textContent = cevir(ayar.dil, 'kartlaraDon');
-    $('sonucDon').hidden = false;
-  };
-  soruyuGoster();
-}
-
 // ---- Sesle öğretim (sesler.js): "Doğru cevabı çal" düğmesi + seçilen cevabın sesi.
-// YALNIZ Theory dersi ('teori') ve bar kapıları ('bar'). ÖN/SON TEST (testiBaslat) bunları BİLEREK hiç çağırmaz:
-// ses cevabı ele verir ve deneyi bozar (tests/sesler.test.js bunu denetler). Ayarlarda ses kapalıysa sesCal çalmaz.
+// YALNIZ Theory dersi ('teori') ve bar kapıları ('bar'). "Kendini sına" testi (testiBaslat) bunları hiç çağırmaz:
+// ses cevabı ele verir (tests/sesler.test.js bunu denetler). Ayarlarda ses kapalıysa sesCal çalmaz.
 function cevapCalDugmesi(kimlik, yerlestir) {
   const dugme = document.createElement('button');
   dugme.id = kimlik;
@@ -781,11 +615,9 @@ function calOyna(cal) {
 }
 
 function konuyuAc(konu) {
-  if (kotaDurumu()) return kotaDoldu();
-  const havuz = tekrarHavuzu(KONULAR, ilerlemeOku(localStorage, kod));
+  const havuz = tekrarHavuzu(KONULAR, ilerlemeOku(localStorage, PROFIL));
   teori = { konu, durum: dersBaslat(konu, { tekrarHavuzu: havuz }), gorunum: 'kart', geriKart: null, oge: null };
   goster('teoriDers');
-  sayaciBaslat();
   teoriEkrani({ sesli: true });
 }
 
@@ -922,7 +754,7 @@ function teoriEkrani({ sesli = false } = {}) {
     teori.gorunum = sonuc.dogru ? 'dogru' : 'yanlis';
     tepki(teoriKarakter(), sonuc.dogru ? 'basari' : 'yanlis', 900);
     if (sonuc.dogru && teori.durum.asama === 'bitti') {
-      konuBitir(localStorage, kod, teori.konu.id, teori.durum.ilkDenemeDogru, teori.durum.toplam);
+      konuBitir(localStorage, PROFIL, teori.konu.id, teori.durum.ilkDenemeDogru, teori.durum.toplam);
     }
     teoriEkrani();
   };

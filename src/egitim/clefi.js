@@ -124,7 +124,6 @@ export function konuIcindeMi(metin) {
 export function clefiCevap(soruMetni, { soru = null, takilma = 1, ayar }) {
   if (!konuIcindeMi(soruMetni)) return { tur: 'konu-disi', metin: cevir(ayar.dil, 'konuDisi', { emoji: '🎵' }) };
   const kucuk = soruMetni.toLocaleLowerCase('tr');
-  if (/kota|quota|süre|time|ilerleme|progress/.test(kucuk)) return { tur: 'bilgi', metin: cevir(ayar.dil, 'clefiKota') };
   if (/ayar|settings|dil|language/.test(kucuk)) return { tur: 'bilgi', metin: cevir(ayar.dil, 'clefiAyar') };
   const akor = AKOR_SEMBOLU.exec(soruMetni)?.[1];
   if (akor && !soru) return { tur: 'bilgi', metin: cevir(ayar.dil, 'aciklama.akor', akorDegiskenleri(akor, ayar)) };

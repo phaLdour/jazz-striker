@@ -2,7 +2,7 @@
 // Üst kısım SAF: sorudan hangi notaların hangi sırayla çalınacağını çıkarır (frekans değil, nota adı).
 // Alt kısım (sesleriCal) çalma tarafıdır; piyano.js'teki sesCal'ı kullanır.
 //
-// ÖN TEST / SON TEST: bu sesler orada YOKTUR (ses cevabı ele verir, deneyi bozar).
+// "KENDİNİ SINA" TESTİ: bu sesler orada YOKTUR (ses cevabı ele verir).
 // baglam === 'test' ya da test sorusu (`bolum` alanı olan soru) → her zaman boş ses döner.
 import { AKORLAR, GAMLAR, akorNotalari, notayiAyir } from './teori.js';
 import { sesCal } from './piyano.js';
@@ -221,7 +221,7 @@ const THEORY_TURLERI = ['secim', 'dinle', 'nota', 'akor', 'dizi'];
 
 /**
  * Sorunun DOĞRU cevabının sesi. Theory kontrolü (secim/dinle/nota/akor/dizi) ya da bar sorusu olabilir.
- * baglam: 'teori' | 'bar' — 'test' (ön/son test) ya da test sorusu için HER ZAMAN boş döner.
+ * baglam: 'teori' | 'bar' — 'test' (Kendini sına) ya da test sorusu için HER ZAMAN boş döner.
  * @returns {Ses}
  */
 export function soruSesi(soru, baglam = 'teori') {

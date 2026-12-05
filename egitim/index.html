@@ -4,14 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title></title>
+  <meta name="description" content="TheoryEDU: oyunla müzik teorisi. Nota, porte, ritim, aralık ve akorları kısa derslerle öğren, bulmaca oyunuyla pekiştir, kendini sına. Giriş yok, veri toplanmaz." />
+  <link rel="icon" type="image/png" href="../assets/egitim/favicon.png" />
   <link rel="stylesheet" href="./tema.css" />
 </head>
 <body>
   <!-- 16:9 sahne: her bölüm Gemini ekran tasarımının üstüne yerleşir; yazılar ve portre/piyano kodla çizilir. -->
-  <div id="sahne">
+  <main id="sahne">
     <h1 id="uygulamaAdi"></h1>
     <p id="altBaslik"></p>
-    <button id="cikis" class="dugme kucuk" data-metin="cikis"></button>
     <button id="ayarlarDugme" class="dugme kucuk" data-metin="ayarlar"></button>
 
     <section id="dil" hidden>
@@ -28,20 +29,6 @@
       <button id="sistemSolfej" class="tabela" data-metin="sistemSolfej"></button>
     </section>
 
-    <section id="giris" hidden>
-      <p id="kodAciklama" data-metin="kodAciklama"></p>
-      <input id="kod" maxlength="3" autocomplete="off" aria-label="Katılımcı kodu" />
-      <p id="hata" role="alert"></p>
-      <button id="devam" class="tabela" data-metin="devam"></button>
-    </section>
-
-    <section id="onay" hidden>
-      <p id="onayMetni" data-metin="onayMetni"></p>
-      <label id="onayEtiket"><input type="checkbox" id="kabul" /> <span data-metin="onayKabul"></span></label>
-      <button id="basla" class="tabela" disabled data-metin="basla"></button>
-      <button id="onayGeri" class="tabela" data-metin="geri"></button>
-    </section>
-
     <section id="test" hidden>
       <div class="ilerleme-cubugu"><div id="ilerlemeDolgu"></div></div>
       <p id="ilerleme"></p>
@@ -51,6 +38,7 @@
         <p id="soruMetni"></p>
       </div>
       <div id="secenekler" class="secenek-satiri"></div>
+      <button id="testCikis" class="dugme kucuk" data-metin="anaSayfa"></button>
     </section>
 
     <section id="hazir" hidden>
@@ -59,9 +47,8 @@
         <button id="kartlaraGec" class="dugme ana-secenek ana-theory" data-metin="anaTheory"></button>
         <button id="maceraGec" class="dugme ana-secenek ana-game" data-metin="anaGame"></button>
         <button id="derseGec" class="dugme" hidden></button>
-        <button id="sonTestBasla" class="dugme" hidden></button>
+        <button id="sinaGec" class="dugme ana-sina" data-metin="kendiniSina"></button>
       </div>
-      <p id="grupMetni"></p>
     </section>
 
     <section id="ders" hidden>
@@ -111,33 +98,12 @@
     </section>
 
     <section id="kartlar" hidden>
-      <p id="kartlarSayac"></p>
+      <p id="kartlarDurum"></p>
       <div id="kartListesi"></div>
       <h2 class="on-kart" data-metin="anaTheory"></h2>
       <button id="kartOnceki" class="dugme kucuk" aria-label="◀">◀</button>
       <button id="kartSonraki" class="dugme kucuk" aria-label="▶">▶</button>
       <button id="kartlarCikis" class="dugme kucuk" data-metin="anaSayfa"></button>
-    </section>
-
-    <section id="kart" hidden>
-      <p class="kart-ust"><span id="kartBaslik"></span> · <span id="kartSayac"></span></p>
-      <div class="parsomen kart-panel">
-        <p id="kartIlerleme"></p>
-        <canvas id="kartPortre" width="360" height="260" aria-label="Sol anahtarı portresi"></canvas>
-        <p id="kartSoru"></p>
-        <div id="kartSecenekler" class="secenek-satiri"></div>
-        <canvas id="kartPiyano" width="350" height="160" aria-label="7 tuşlu piyano" hidden></canvas>
-        <div id="kartPiyanoDugmeleri" class="nota-dugmeleri"></div>
-        <p id="kartSira" role="status"></p>
-        <p id="kartGeriBildirim" role="status"></p>
-        <div class="kontrol-satiri"><button id="kartTemizle" class="dugme kucuk" hidden></button> <button id="kartKontrol" class="dugme kucuk" hidden></button> <button id="kartIleri" class="dugme kucuk" hidden></button></div>
-      </div>
-      <div id="clefi">
-        <div class="clefi-poz clefi-0" aria-hidden="true"></div>
-        <p id="clefiYanit" role="status"></p>
-        <input id="clefiSoru" autocomplete="off" aria-label="Clefi" />
-        <button id="clefiGonder" class="dugme kucuk"></button>
-      </div>
     </section>
 
     <!-- Theory dersi: önce kartlar (şekil + 1–2 satır + ses), sonra kontrol soruları; yanlışta ilgili kart geri gelir. -->
@@ -160,7 +126,6 @@
         <button id="teoriTekrar" class="dugme kucuk" hidden></button>
         <button id="teoriIleri" class="dugme kucuk" hidden></button>
       </div>
-      <p id="teoriSayac"></p>
       <button id="teoriListe" class="dugme kucuk" data-metin="teoriUi.konuListesi"></button>
     </section>
 
@@ -177,11 +142,12 @@
     <section id="sonuc" hidden>
       <div class="karakter anim-basari sonuc-karakter" aria-hidden="true"></div>
       <div class="sonuc-plaka"><p id="sonucMetni"></p><p id="sonucPuan"></p></div>
-      <button id="sonucDon" class="tabela" hidden></button>
+      <ol id="sonucOzet" tabindex="0"></ol>
+      <div class="sonuc-dugmeler"><button id="sonucTekrar" class="dugme kucuk"></button> <button id="sonucDon" class="dugme kucuk"></button></div>
     </section>
 
     <footer>Örnek çalışma</footer>
-  </div>
+  </main>
   <script type="module" src="../src/egitim/main.js"></script>
 </body>
 </html>

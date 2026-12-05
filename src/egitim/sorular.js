@@ -60,7 +60,7 @@ const UCLULER = aralikCiftleri().filter(([a, b]) => aralikSorusu(a, b).dogru ===
 const BESLILER = aralikCiftleri().filter(([a, b]) => aralikSorusu(a, b).dogru === 'besli');
 export const TUM_ARALIKLAR = { uclu: UCLULER, besli: BESLILER };
 
-// ---- 30 soruluk ön/son test ----
+// ---- 30 soruluk "Kendini sına" testi ----
 
 // Bölüm (a): 13 notanın hepsi + sol anahtarı çizgi notalarından 7 tane daha (20 soru).
 const TEST_NOTALARI = [...TUM_NOTALAR, 'E4', 'G4', 'B4', 'D5', 'F5', 'F4', 'A4'];
@@ -69,7 +69,7 @@ const TEST_ARALIKLARI = [['E4', 'G4'], ['D4', 'A4']];
 const TEST_AKOR_ADLARI = ['G', 'Dm', 'F', 'Em'];
 const TEST_MAJOR_MINOR = ['C', 'Am', 'F', 'Em'];
 
-/** Test soruları sabit bir kümedir; ön ve son test aynı zorlukta olsun diye yalnız sırası değişir. */
+/** Test soruları sabit bir kümedir; her çözümde aynı zorlukta olsun diye yalnız sırası (tohuma göre) değişir. */
 export function testSorulari() {
   const notalar = TEST_NOTALARI.map((nota, i) => ({ ...notaSorulari([nota])[0], id: `t-nota-${i + 1}`, bolum: 'a' }));
   const bolumB = [

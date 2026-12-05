@@ -59,7 +59,7 @@ canvas { image-rendering: auto; }
 img.emoji { height: 1.2em; width: 1.2em; vertical-align: -0.2em; margin-right: .3em; }
 
 /* Sprite: tek satırlık şerit; kare sayısı ve boyu sınıftan gelir, adım adım oynar. */
-.karakter, .clefi-poz { position: absolute; background-repeat: no-repeat; background-size: calc(var(--kare) * 100%) 100%;
+.karakter { position: absolute; background-repeat: no-repeat; background-size: calc(var(--kare) * 100%) 100%;
   aspect-ratio: var(--w) / var(--h); image-rendering: auto; }
 .karakter { animation: kare var(--sure) steps(var(--kare), jump-none) infinite; transform: scaleX(var(--yon, 1)); transform-origin: 50% 100%; }
 @keyframes kare { from { background-position: 0 0; } to { background-position: 100% 0; } }
@@ -74,10 +74,6 @@ img.emoji { height: 1.2em; width: 1.2em; vertical-align: -0.2em; margin-right: .
 .kapi-1 { background-position: 50% 0; } .kapi-2 { background-position: 100% 0; }
 .yuva { display: inline-block; width: 2.6cqw; aspect-ratio: 112 / 117; background: url("../assets/egitim/kilit_yuvasi.png") 0 0 / 300% 100% no-repeat; }
 .yuva-1 { background-position: 50% 0; filter: drop-shadow(0 0 .5cqw var(--altin)); } .yuva-2 { background-position: 100% 0; }
-.clefi-poz { background-image: url("../assets/egitim/clefi_pozlar.png"); --kare: 4; --w: 134; --h: 260; }
-.clefi-0 { background-position: 0 0; } .clefi-1 { background-position: 33.333% 0; } .clefi-2 { background-position: 66.667% 0; } .clefi-3 { background-position: 100% 0; }
-.clefi-konusuyor { animation: clefi-konus .5s steps(1) infinite; }
-@keyframes clefi-konus { 0% { background-position: 0 0; } 50% { background-position: 33.333% 0; } }
 
 /* ---- genel üst öğeler ---- */
 #uygulamaAdi { position: absolute; left: 4%; top: 7%; width: 38%; margin: 0; z-index: 2; font-size: calc(3.6cqw * var(--yazi)); color: var(--altin);
@@ -110,25 +106,6 @@ footer { position: absolute; bottom: .4%; left: 1%; font-size: calc(.9cqw * var(
   border-radius: .3cqw; box-shadow: inset 0 -.6cqw 0 0 var(--renk); }
 #sistemHarf { left: 28%; width: 20%; top: 63%; height: 13%; } #sistemSolfej { left: 52%; width: 20%; top: 63%; height: 13%; }
 
-/* ---- kod girişi ---- */
-#giris { background-image: url("../assets/egitim/ekran_kod.jpg"); }
-#kodAciklama { position: absolute; left: 41%; width: 30%; top: 26.5%; margin: 0; font-size: calc(1.15cqw * var(--yazi)); color: var(--murekkep); }
-#kod { position: absolute; left: 44%; width: 25%; top: 34%; height: 12%; background: none; border: 0; outline: none; text-align: center;
-  font-family: var(--font-baslik); font-size: calc(3.6cqw * var(--yazi)); letter-spacing: 2.4cqw; padding-left: 2.4cqw; color: var(--murekkep); text-transform: uppercase; }
-#hata { position: absolute; left: 40%; width: 32%; top: 49%; margin: 0; font-size: calc(1.1cqw * var(--yazi)); color: var(--bordo); font-weight: 700; }
-#devam { left: 45%; width: 22%; top: 62.5%; height: 13%; }
-
-/* ---- onay ---- */
-#onay { background-image: url("../assets/egitim/ekran_onay.jpg"); }
-#onayMetni { position: absolute; left: 41%; width: 30%; top: 16%; height: 38%; margin: 0; overflow: auto; text-align: left;
-  font-size: calc(1.05cqw * var(--yazi)); line-height: 1.55; color: var(--murekkep); }
-#onayEtiket { position: absolute; left: 41.7%; width: 30%; top: 56.5%; height: 5%; display: flex; align-items: center; gap: 1cqw;
-  text-align: left; font-size: calc(1cqw * var(--yazi)); color: var(--murekkep); cursor: pointer; }
-#kabul { width: 2.2cqw; height: 2.2cqw; margin: 0; opacity: .01; position: relative; z-index: 2; cursor: pointer; }
-#onayEtiket::before { content: ""; position: absolute; left: 0; width: 2.4cqw; height: 2.4cqw; }
-#onayEtiket:has(#kabul:checked)::before { content: "✔"; color: var(--bordo); font-size: calc(2cqw * var(--yazi)); line-height: 2.4cqw; text-align: center; }
-#basla { left: 41%; width: 14%; top: 73.5%; height: 10%; } #onayGeri { left: 57%; width: 14%; top: 73.5%; height: 10%; }
-
 /* ---- test ---- */
 #test { background-image: url("../assets/egitim/bg_giris.jpg"); }
 .ilerleme-cubugu { position: absolute; left: 2%; top: 1%; width: 60%; height: 5%; background: url("../assets/egitim/ui_ilerleme.png") 0 0 / 100% 100%;
@@ -143,8 +120,9 @@ footer { position: absolute; bottom: .4%; left: 1%; font-size: calc(.9cqw * var(
 #soruMetni { font-size: calc(1.6cqw * var(--yazi)); font-weight: 700; }
 #test .secenek-satiri { position: absolute; left: 18%; right: 12%; top: 78%; }
 #test .secenek-satiri button { font-size: calc(1.5cqw * var(--yazi)); min-height: 4.4cqw; padding: .2cqw 1cqw; }
+#testCikis { position: absolute; left: 1%; bottom: 1.5%; }
 
-/* ---- ana sayfa (kod ve ön testten sonra): büyük TheoryEDU, altında Theory (büyük) ve Game ---- */
+/* ---- ana sayfa: büyük TheoryEDU, altında Theory (büyük), Game ve daha küçük "Kendini sına" ---- */
 #hazir { background-image: url("../assets/egitim/bg_bar4.jpg"); }
 body[data-bolum="hazir"] #uygulamaAdi { left: 0; right: 0; width: auto; top: 6%; font-size: calc(7.4cqw * var(--yazi)); letter-spacing: .2cqw;
   -webkit-text-stroke: .7cqw var(--murekkep); filter: drop-shadow(0 0 1.6cqw rgba(255,233,160,.55)) drop-shadow(0 .5cqw .3cqw #000); }
@@ -154,8 +132,7 @@ body[data-bolum="hazir"] #altBaslik { left: 0; right: 0; width: auto; top: 22.5%
 #hazirDugmeler .ana-theory { min-height: 9.5cqw; font-size: calc(3.4cqw * var(--yazi)); }
 #hazirDugmeler .ana-game { width: 78%; min-height: 7cqw; font-size: calc(2.5cqw * var(--yazi)); }
 #hazirDugmeler .dugme:not(.ana-secenek) { width: 78%; min-height: 5.5cqw; font-size: calc(1.8cqw * var(--yazi)); }
-#grupMetni { position: absolute; left: 30%; width: 40%; bottom: 4%; margin: 0; padding: .6cqw 1cqw; font-size: calc(1.25cqw * var(--yazi));
-  background: rgba(22,19,15,.8); border: .2cqw solid var(--altin); border-radius: .5cqw; }
+#hazirDugmeler .ana-sina { width: 52%; min-height: 4.6cqw; font-size: calc(1.6cqw * var(--yazi)); }
 .hazir-karakter { left: 12%; bottom: 10%; height: 38%; }
 
 /* ---- ilk ders (piyano) ---- */
@@ -197,9 +174,10 @@ body[data-bolum="hazir"] #altBaslik { left: 0; right: 0; width: auto; top: 22.5%
 #barGeriBildirim { position: absolute; left: 47%; width: 52%; bottom: 7.5%; margin: 0; font-size: calc(1.3cqw * var(--yazi)); text-shadow: 0 0 .4cqw #000, 0 0 .4cqw #000; }
 #barSokak { position: absolute; left: 1%; bottom: 1%; }
 
-/* ---- B grubu kart listesi (masa) ---- */
+/* ---- Theory konu listesi (masa) ---- */
 #kartlar { background-image: url("../assets/egitim/ekran_kartlar.jpg"); }
-#kartlarSayac { position: absolute; left: 26%; width: 42%; top: 6.6%; margin: 0; font-size: calc(1.5cqw * var(--yazi)); line-height: 3.6cqw; }
+#kartlarDurum { position: absolute; left: 25.5%; width: 43%; top: 9.6%; height: 10.4%; margin: 0; display: grid; place-items: center;
+  font-family: var(--font-baslik); font-size: calc(1.6cqw * var(--yazi)); color: var(--altin); text-shadow: 0 .15cqw 0 var(--murekkep); }
 #kartListesi button { position: absolute; background: none; border: 0; color: var(--murekkep); font-size: calc(1cqw * var(--yazi)); line-height: 1.25; padding: .6cqw; }
 #kartListesi button:nth-child(1) { left: 28%; top: 20%; width: 12%; height: 13.5%; }
 #kartListesi button:nth-child(2) { left: 43.5%; top: 20%; width: 12.5%; height: 13.5%; }
@@ -213,31 +191,23 @@ body[data-bolum="hazir"] #altBaslik { left: 0; right: 0; width: auto; top: 22.5%
 #kartOnceki { position: absolute; left: 30%; top: 70%; } #kartSonraki { position: absolute; right: 30%; top: 70%; }
 #kartlarCikis { position: absolute; left: 1%; bottom: 1.5%; }
 
-/* ---- kart çalışma ---- */
-#kart { background-image: url("../assets/egitim/bg_giris.jpg"); }
-.kart-ust { position: absolute; left: 0; right: 0; top: .5%; margin: 0; font-size: calc(1.3cqw * var(--yazi)); text-shadow: 0 0 .4cqw #000; }
-.kart-panel { left: 20%; width: 60%; top: 4.5%; height: 70%; gap: .3cqw; }
-.kart-panel canvas#kartPortre { height: 38%; }
-.kart-panel canvas#kartPiyano { height: 30%; }
-#kartSoru { font-size: calc(1.35cqw * var(--yazi)); font-weight: 700; }
-#kartIlerleme, #kartSira, #kartGeriBildirim { font-size: calc(1.1cqw * var(--yazi)); }
-#clefi { position: absolute; left: 8%; width: 84%; top: 76%; height: 23%; border: 1.4cqw solid transparent;
-  border-image: url("../assets/egitim/ui_sohbet_kutusu.png") 30% 6% fill / 1.4cqw stretch; display: grid;
-  grid-template-columns: 7cqw 1fr auto; grid-template-rows: 1fr auto; gap: .3cqw .8cqw; align-items: center; padding: 0 .4cqw; }
-#clefi .clefi-poz { position: static; grid-row: 1 / 3; height: 9.5cqw; justify-self: center; margin-left: -1cqw; filter: drop-shadow(0 0 .4cqw #000); }
-#clefiYanit { grid-column: 2 / 4; margin: 0; text-align: left; font-size: calc(1.15cqw * var(--yazi)); max-height: 4.4cqw; overflow: auto; }
-#clefiSoru { grid-column: 2; font: inherit; font-size: calc(1.1cqw * var(--yazi)); padding: .3cqw .6cqw; background: rgba(10,8,5,.7); color: var(--krem);
-  border: .15cqw solid var(--altin); border-radius: .3cqw; }
-
-/* ---- sonuç / bugünlük yeter ---- */
-#sonuc { background-image: url("../assets/egitim/ekran_yeter.jpg"); }
-.sonuc-plaka { position: absolute; left: 53.5%; width: 37%; top: 11%; height: 15%; display: flex; flex-direction: column; justify-content: center; color: var(--murekkep); }
-.sonuc-plaka p { margin: 0; } #sonucMetni { font-size: calc(1.35cqw * var(--yazi)); font-weight: 700; } #sonucPuan { font-size: calc(1.05cqw * var(--yazi)); }
-#sonucDon { left: 58%; width: 32%; top: 74%; height: 15%; }
+/* ---- sonuç: "Kendini sına" puanı + soru soru özet (kaydırılır) ---- */
+#sonuc { background-image: url("../assets/egitim/bg_bar4.jpg"); }
+.sonuc-karakter { left: 4%; bottom: 10%; height: 38%; }
+.sonuc-plaka { position: absolute; left: 24%; width: 52%; top: 2%; height: 19%; display: flex; flex-direction: column; justify-content: center; gap: .3cqw;
+  color: var(--murekkep); border: 2.6cqw solid transparent; border-image: url("../assets/egitim/ui_parsomen.png") 16% fill / 2.6cqw stretch; }
+.sonuc-plaka p { margin: 0; } #sonucMetni { font-size: calc(1.35cqw * var(--yazi)); font-weight: 700; } #sonucPuan { font-family: var(--font-baslik); color: var(--bordo); }
+#sonucOzet { position: absolute; left: 20%; width: 60%; top: 22.5%; height: 62%; margin: 0; padding: .6cqw 1cqw; list-style: none; overflow-y: auto; text-align: left;
+  background: rgba(22,19,15,.88); border: .2cqw solid var(--altin); border-radius: .5cqw; font-size: calc(1.15cqw * var(--yazi)); }
+#sonucOzet:focus-visible { outline: .25cqw solid var(--lamba); }
+#sonucOzet li { display: flex; justify-content: space-between; gap: 1.2cqw; padding: .35cqw .2cqw; border-bottom: .1cqw solid rgba(201,162,39,.3); }
+#sonucOzet .ozet-sonuc { flex-shrink: 0; font-weight: 700; color: var(--basari); }
+#sonucOzet li[data-dogru="0"] .ozet-sonuc { color: var(--gul); }
+.sonuc-dugmeler { position: absolute; left: 0; right: 0; bottom: 2%; display: flex; gap: 1.5cqw; justify-content: center; }
 
 /* Ayarlar: yazı boyu çarpanı ve hareket tercihi */
 #sahne[data-yazi="buyuk"] { --yazi: 1.18; }
-body[data-hareket="az"] .karakter, body[data-hareket="az"] .clefi-konusuyor { animation: none; }
+body[data-hareket="az"] .karakter { animation: none; }
 body[data-hareket="az"] #oyuncu { transition: none; }
 
 /* ---- ayarlar ---- */
@@ -249,18 +219,6 @@ body[data-hareket="az"] #oyuncu { transition: none; }
 .ayar-satiri[data-satir="4"] { top: 57.5%; } .ayar-satiri[data-satir="5"] { top: 67.7%; }
 #ayarGeri { left: 40.5%; width: 19%; top: 84.5%; height: 11%; }
 
-/* ---- sonuç: test/kart bitti (büyük sahne) ---- */
-.sonuc-karakter { display: none; }
-#sonuc[data-tur="bitti"] { background-image: url("../assets/egitim/bg_bar4.jpg"); }
-#sonuc[data-tur="bitti"] .sonuc-karakter { display: block; left: 12%; bottom: 10%; height: 38%; }
-#sonuc[data-tur="bitti"] .sonuc-plaka { left: 30%; width: 40%; top: 10%; height: 30%; border: 3.2cqw solid transparent;
-  border-image: url("../assets/egitim/ui_parsomen.png") 16% fill / 3.2cqw stretch; }
-#sonuc[data-tur="bitti"] #sonucDon { left: 38%; width: 24%; top: 44%; height: 10%; border: 1.1cqw solid transparent;
-  border-image: url("../assets/egitim/ui_dugme.png") 24 26 fill / 1.1cqw stretch; }
-/* Bugünlük yeter: neden cümlesi alttaki boş tabelaya yazılır. */
-#sonuc[data-tur="kota"] #sonucPuan { position: absolute; left: 15%; width: 81%; top: 427%; height: 87%; display: grid; place-items: center;
-  color: var(--krem); font-size: calc(1.25cqw * var(--yazi)); text-shadow: 0 .15cqw 0 var(--murekkep); padding: 0 1cqw; }
-#sonuc[data-tur="kota"] .sonuc-plaka { top: 12%; }
 
 /* ---- Theory masası: konu kartları (başlık + özet + durum) ---- */
 /* Konu kartları masa görselindeki 6 kağıdın tam üstüne oturur (kağıt kenarları ölçülerek). */
@@ -303,8 +261,6 @@ body[data-hareket="az"] #oyuncu { transition: none; }
 #teoriDers[data-asama="soru"] #teoriSekil, #teoriDers[data-asama="dogru"] #teoriSekil { max-width: 44cqw; }
 #teoriDers[data-asama="soru"]:has(#teoriPiyano:not([hidden])) #teoriSekil { max-width: 30cqw; }
 .teori-dugmeler { position: absolute; left: 17%; width: 70%; top: 88%; display: flex; gap: 1cqw; justify-content: center; }
-#teoriSayac { position: absolute; right: 1%; top: 7.5%; margin: 0; padding: .2cqw .8cqw; font-size: calc(1.25cqw * var(--yazi));
-  background: rgba(22,19,15,.8); border: .2cqw solid var(--altin); border-radius: .4cqw; }
 #teoriListe { position: absolute; left: 1%; bottom: 1.5%; }
 #teoriDers[data-asama="bitti"] #teoriListe { display: none; }
 
@@ -316,13 +272,6 @@ body[data-hareket="az"] #oyuncu { transition: none; }
 .dugme.kucuk { font-size: calc(1.55cqw * var(--yazi)); min-height: 4.2cqw; padding: .1cqw 1.5cqw; min-width: 9cqw; }
 #ayarlarDugme { min-width: 0; font-size: calc(1.35cqw * var(--yazi)); min-height: 3.6cqw; }
 /* Ekrana çizili plakalar: düğme, plakanın iç (koyu ahşap) alanına ölçülerek oturur. */
-#devam { left: 45.9%; width: 20.2%; top: 59.6%; height: 10.2%; font-size: calc(2.3cqw * var(--yazi)); }
-#basla { left: 42.7%; width: 11.2%; top: 73.3%; height: 6.1%; font-size: calc(1.9cqw * var(--yazi)); }
-#onayGeri { left: 58%; width: 11.1%; top: 73.3%; height: 6.1%; font-size: calc(1.9cqw * var(--yazi)); }
-#kodAciklama { left: 41.5%; width: 29.5%; text-align: center; font-size: calc(1.4cqw * var(--yazi)); line-height: 1.3; }
-#onayMetni { font-size: calc(1.3cqw * var(--yazi)); line-height: 1.5; }
-#onayEtiket { font-size: calc(1.25cqw * var(--yazi)); }
-#hata { text-align: center; font-size: calc(1.3cqw * var(--yazi)); }
 /* Cevap düğmeleri: büyük, eşit genişlikte, yazı ortada. */
 #test .secenek-satiri { gap: .9cqw; }
 #test .secenek-satiri button { font-size: calc(2cqw * var(--yazi)); min-height: 5cqw; min-width: 7cqw; padding: .1cqw 1.4cqw; }
@@ -337,28 +286,14 @@ body[data-hareket="az"] #oyuncu { transition: none; }
 .teori-ust { font-size: calc(1.5cqw * var(--yazi)); }
 .teori-ust b { font-size: calc(1.8cqw * var(--yazi)); }
 #teoriSira, #teoriGeriBildirim { font-size: calc(1.5cqw * var(--yazi)); }
-#teoriSayac, #kartlarSayac { font-size: calc(1.4cqw * var(--yazi)); }
 #sokakDurum { font-size: calc(1.4cqw * var(--yazi)); }
-#sonucMetni { font-size: calc(1.7cqw * var(--yazi)); } #sonucPuan { font-size: calc(1.35cqw * var(--yazi)); }
+#sonucMetni { font-size: calc(1.5cqw * var(--yazi)); } #sonucPuan { font-size: calc(1.9cqw * var(--yazi)); }
 #kartListesi button b { font-size: calc(1.22cqw * var(--yazi)); }
 .ayar-satiri span { font-size: calc(1.75cqw * var(--yazi)); }
 .ayar-satiri .dugme { font-size: calc(1.6cqw * var(--yazi)); min-height: 0; height: 100%; padding-top: 0; padding-bottom: 0; }
-#cikis { position: absolute; left: 1%; bottom: 1.5%; }
-#cikis { display: none; z-index: 5; }
-body[data-bolum="hazir"] #cikis, body[data-bolum="sonuc"] #cikis { display: inline-flex; }
-
-/* ==== Kod ve onay ekranı ==== */
-/* Kod kutusu: ekran_kod.jpg'deki tek dikdörtgenin iç alanı (piksel ölçümü: x 617-939, y 267-343 / 1376x768). */
-#kod { left: 44.84%; width: 23.4%; top: 34.77%; height: 9.9%; padding: 0; box-sizing: border-box;
-  font-family: "Limelight", var(--font-baslik); font-size: calc(4.2cqw * var(--yazi)); line-height: 1;
-  letter-spacing: 1.2cqw; text-indent: 1.2cqw; /* harf aralığının sondaki payını baştan dengeler: 3 karakter tam ortada */
-  color: var(--murekkep); caret-color: var(--bordo); text-shadow: 0 .12cqw 0 rgba(255, 240, 200, .55); }
-/* Onay parşömeni: çizgiler y = 206, 250, 294, 338, 381, 425 px (aralık 43.8px; sahnede 16:9 gerilince 3.208cqw), x 580-940. */
-#onayMetni { left: 42.15%; width: 26.2%; top: 22.65%; height: calc(3.208cqw * 6); overflow: hidden;
-  font-size: calc(1.72cqw * var(--yazi)); line-height: 3.208cqw; }
 
 /* ==== Ses düğmeleri ==== */
-/* "Doğru cevabı çal" (Theory + bar; ön/son testte yok). Yazı kutuda ortalı; seçeneklerin üstünde/yanında. */
+/* "Doğru cevabı çal" (Theory + bar; "Kendini sına" testinde yok). Yazı kutuda ortalı; seçeneklerin üstünde/yanında. */
 .dugme.ses-cevap { display: inline-flex; align-items: center; justify-content: center; text-align: center; white-space: nowrap; flex: 0 0 auto; }
 .dugme.ses-cevap[hidden] { display: none; }
 .dugme.ses-cevap::before { content: "\266A"; margin-right: .5cqw; font-family: system-ui, sans-serif; }

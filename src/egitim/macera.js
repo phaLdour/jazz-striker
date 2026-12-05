@@ -1,4 +1,4 @@
-// A grubu bulmaca-macera (madde 2, parça 1–2): merkez sokak, bar kapıları ve kapı bulmacası.
+// Game: bulmaca-macera (madde 2, parça 1–2): merkez sokak, bar kapıları ve kapı bulmacası.
 // Mantık saf fonksiyonlardır (sınanır); çizim geçici düz geometrik şekillerdir.
 import { ODALAR } from './plan.js';
 import { notaSorulari, aralikSorulariUret, akorSorulari, finalKapisi } from './sorular.js';

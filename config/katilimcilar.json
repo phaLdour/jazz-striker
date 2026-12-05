@@ -1,8 +1,0 @@
-{
-  "_not": "Grupları sen belirle: A = oyun, B = kontrol. Burada yalnızca katılımcı kodu var, kişisel veri yok. K99 deneme kodudur.",
-  "K01": "A", "K02": "B", "K03": "A", "K04": "B", "K05": "A", "K06": "B", "K07": "A", "K08": "B", "K09": "A", "K10": "B",
-  "K11": "A", "K12": "B", "K13": "A", "K14": "B", "K15": "A", "K16": "B", "K17": "A", "K18": "B", "K19": "A", "K20": "B",
-  "K21": "A", "K22": "B", "K23": "A", "K24": "B", "K25": "A", "K26": "B", "K27": "A", "K28": "B", "K29": "A", "K30": "B",
-  "K31": "A", "K32": "B", "K33": "A", "K34": "B", "K35": "A", "K36": "B", "K37": "A", "K38": "B", "K39": "A", "K40": "B",
-  "K99": "A"
-}

@@ -1,4 +1,4 @@
-// Theory konularının tamamlanma kaydı (katılımcı kodu başına, cihazda). localStorage kapalı/bozuk olsa da uygulama çökmez:
+// Theory konularının tamamlanma kaydı (profil anahtarı başına, yalnız cihazda; uygulama tek 'yerel' profil kullanır). localStorage kapalı/bozuk olsa da uygulama çökmez:
 // okunamayan kayıt boş sayılır, yazılamayan kayıt yalnız bu oturumun belleğinde kalır.
 
 /** @typedef {{ ilkDenemeDogru: number, toplam: number, tarih: string }} KonuKaydi */

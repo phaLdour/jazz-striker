@@ -1,5 +1,5 @@
 // Arayüz metinleri (TR/EN), ayarlar ve Twemoji. Teori bilgisi burada YOK; yalnız cümle kalıpları.
-import { notaAdi, AKORLAR, NOTA_RENKLERI } from './teori.js';
+import { notaAdi, NOTA_RENKLERI, GAMLAR } from './teori.js';
 // Theory bölümünün konu metinleri (içerik dosyaları hiçbir şey içe aktarmaz: döngü yok).
 import { TEORI_METINLERI } from './teori/index.js';
 
@@ -231,7 +231,7 @@ export const acilisBolumu = (kayitliAyar) => (kayitliAyar ? 'giris' : 'dil');
 /** Karşılaştırma ekranı: üstte harf (C–E–G), altta solfej (Do–Mi–Sol); aynı sütun aynı renk. */
 export const karsilastirmaSatirlari = () => ['harf', 'solfej'].map((sistem) => ({
   sistem,
-  notalar: AKORLAR.C.notalar.map((harf) => ({ etiket: notaAdi(harf, sistem), renk: NOTA_RENKLERI[harf] })),
+  notalar: GAMLAR.C.map((harf) => ({ etiket: notaAdi(harf, sistem), renk: NOTA_RENKLERI[harf] })),
 }));
 
 /**

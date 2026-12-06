@@ -19,7 +19,7 @@ export function motoruHazirla(ilerleme) {
   if (yukleniyor) return yukleniyor;
   yukleniyor = import('@mlc-ai/web-llm')
     .then(({ CreateMLCEngine }) => CreateMLCEngine(MODEL_KIMLIGI, {
-      initProgressCallback: (rapor) => { try { ilerleme?.(rapor.progress); } catch { /* arayüz hatası yüklemeyi durdurmasın */ } },
+      initProgressCallback: (rapor) => { try { ilerleme?.(rapor.progress, rapor.text); } catch { /* arayüz hatası yüklemeyi durdurmasın */ } },
     }))
     .then((hazir) => { motor = hazir; return true; })
     .catch(() => { motor = null; yukleniyor = null; return false; });

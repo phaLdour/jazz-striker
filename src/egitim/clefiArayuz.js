@@ -168,17 +168,31 @@ export async function clefiAyarTiklandi() {
   evet.onclick = async () => {
     if (!model) return clefiyiAc();
     evet.disabled = true;
+    let geldi = false; // kullanıcı beklemeden çağırdıysa indirme arka planda sürer
+    let hareket = false;
     const dolgu = document.getElementById('clefiYukleDolgu');
-    const yaz = (oran) => {
-      const yuzde = Math.round(Math.max(0, Math.min(1, oran)) * 100);
+    const metin = document.getElementById('clefiYukleMetin');
+    const yaz = (oran, rapor = '') => {
+      const yuzde = Math.round(Math.max(0, Math.min(1, oran || 0)) * 100);
+      const mb = /(\d+)\s*MB/i.exec(rapor)?.[1];
+      if (yuzde > 0 || (mb && mb !== '0')) hareket = true;
       dolgu.style.width = `${yuzde}%`;
-      document.getElementById('clefiYukleMetin').textContent = t('clefi.yukleniyor', { yuzde });
+      const ilerleme = mb ? t('clefi.yukleniyorMb', { yuzde, mb }) : t('clefi.yukleniyor', { yuzde });
+      if (!geldi) metin.textContent = ilerleme;
+      const not = document.getElementById('clefiAyarNot');
+      if (geldi && not) not.textContent = t('clefi.arkaPlan', { yuzde });
     };
     document.getElementById('clefiYukle').hidden = false;
     yaz(0);
+    // Model büyük: ilk parça inene kadar yüzde 0'da kalabilir. Kullanıcı beklemek zorunda değil.
+    hayir.textContent = t('clefi.beklemeden');
+    hayir.onclick = () => { geldi = true; clefiyiAc(); };
+    setTimeout(() => { if (!hareket && !geldi) metin.textContent = t('clefi.yavas'); }, 30000);
     const hazir = await modeliYukle(yaz);
+    const not = document.getElementById('clefiAyarNot');
+    if (geldi) { if (not) not.textContent = t(hazir ? 'clefi.hazir' : 'clefi.hata'); return; }
     if (!hazir) {
-      document.getElementById('clefiYukleMetin').textContent = t('clefi.hata');
+      metin.textContent = t('clefi.hata');
       setTimeout(clefiyiAc, 1800);
       return;
     }

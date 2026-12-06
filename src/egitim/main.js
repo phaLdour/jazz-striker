@@ -20,6 +20,7 @@ import { dersBaslat, ileri as dersIleri, cevapla as dersCevapla, simdikiKart, si
 import { ilerlemeOku, konuBitir, acikMi, tekrarHavuzu } from './teori/ilerleme.js';
 import { sekilCiz } from './teori/sekil.js';
 import { soruSesi, secenekSesi, sesleriCal, sesleriDurdur, sesVarMi, sesKanali } from './sesler.js';
+import { clefiKur, clefiAyarTiklandi, clefiGorunurluk } from './clefiArayuz.js';
 
 const $ = (kimlik) => document.getElementById(kimlik);
 // Dil ve nota adı sistemi kayıtlı ayardan; yoksa Türkçe solfej. Tüm metinler buradan çevrilir.
@@ -45,6 +46,7 @@ function goster(bolum) {
   $('ayarlarDugme').hidden = bolum === 'test';
   document.body.dataset.bolum = bolum; // tema: bölüme özel üst öğeler (logo yalnız ana sayfada)
   if (bolum !== 'teoriDers') teoriZamanlayicilariTemizle();
+  clefiGorunurluk(bolum); // Clefi açıksa yalnız Theory dersinde ve bar kapısında görünür; Kendini sına'da asla
 }
 
 /** Statik metinler data-metin anahtarından, seçili dilde yazılır; dil değişince yeniden çağrılır. */
@@ -109,6 +111,8 @@ function ayarlariYaz() {
   $('ayarSes').textContent = cevir(ayar.dil, tercih.ses ? 'acik' : 'kapali');
   $('ayarHareket').textContent = cevir(ayar.dil, tercih.hareket ? 'acik' : 'kapali');
   $('ayarYazi').textContent = cevir(ayar.dil, tercih.yazi === 'buyuk' ? 'yaziBuyuk' : 'yaziNormal');
+  $('ayarClefi').textContent = cevir(ayar.dil, tercih.clefi ? 'clefi.acik' : 'clefi.cagir');
+  $('clefiKose').dataset.acik = tercih.clefi ? '1' : '0';
 }
 function ayarDegistir(yeni) {
   ayar = yeni;
@@ -129,6 +133,23 @@ $('ayarSistem').addEventListener('click', () => ayarDegistir({ ...ayar, sistem: 
 $('ayarSes').addEventListener('click', () => tercihDegistir({ ses: !tercih.ses }));
 $('ayarHareket').addEventListener('click', () => tercihDegistir({ hareket: !tercih.hareket }));
 $('ayarYazi').addEventListener('click', () => tercihDegistir({ yazi: tercih.yazi === 'buyuk' ? 'normal' : 'buyuk' }));
+$('ayarClefi').addEventListener('click', async () => { $('clefiAyarNot').textContent = await clefiAyarTiklandi(); ayarlariYaz(); });
+
+// Clefi: isteğe bağlı yardımcı. Şu anki soruyu buradan okur (Theory kontrol sorusu ya da bar kilidi); test ekranında hiç yok.
+let aktifBarSoru = null;
+function clefiSorusu() {
+  if (simdikiBolum === 'teoriDers' && teori && (teori.gorunum === 'soru' || teori.gorunum === 'yanlis')) {
+    const oge = teori.gorunum === 'soru' ? simdikiSoru(teori.durum) : teori.oge;
+    return oge ? { tur: 'teori', oge, anahtar: `${teori.konu.id}:${oge.no}` } : null;
+  }
+  if (simdikiBolum === 'bar' && aktifBarSoru) return { tur: 'bar', soru: aktifBarSoru, anahtar: aktifBarSoru };
+  return null;
+}
+clefiKur({
+  sahne: $('sahne'), ayarAl: () => ayar, tercihAl: () => tercih, tercihDegistir, soruAl: clefiSorusu,
+  // Geliş müziği: Do majör arpej (C5–E5–G5–C6), ses kapalıysa sesCal zaten çalmaz.
+  cal: () => ['C5', 'E5', 'G5', 'C6'].forEach((n, i) => sesCal(frekans(n), 0.5, 0.7, i * 0.12)),
+});
 // Geri: ayarlardan önceki ekran; o ekran dil değişince yeniden yazılsın diye hazır/kart listesi tazelenir.
 $('ayarGeri').addEventListener('click', () => {
   const hedef = oncekiBolum ?? 'hazir';
@@ -352,6 +373,7 @@ function kapiyiGoster(no, bar) {
     for (const kimlik of ['barPiyano', 'barKontrol', 'barTemizle', 'barCevapCal']) $(kimlik).hidden = true;
     $('barSira').textContent = '';
     if (durum.acik) {
+      aktifBarSoru = null;
       barAc(localStorage, PROFIL, no);
       $('barSoru').textContent = '';
       $('barIlerleme').textContent = '';
@@ -359,6 +381,7 @@ function kapiyiGoster(no, bar) {
       return void ($('barGeriBildirim').textContent = cevir(ayar.dil, 'barAcildi', { bar }));
     }
     const soru = durum.kuyruk[0];
+    aktifBarSoru = soru;
     $('barIlerleme').textContent = cevir(ayar.dil, 'kilit', { n: durum.cozulen + 1, toplam: durum.toplam });
     $('barSoru').textContent = soruMetni(soru, ayar);
     cevapCalKur($('barCevapCal'), soru, 'bar');

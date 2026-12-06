@@ -7,17 +7,26 @@ export const MODEL_KIMLIGI = 'Qwen2.5-0.5B-Instruct-q4f16_1-MLC';
 let motor = null;
 let yukleniyor = null;
 
-export const webgpuVarMi = (ortam = globalThis.navigator) => Boolean(ortam && 'gpu' in ortam);
+export { webgpuVarMi } from './webgpu.js';
+import { webgpuVarMi } from './webgpu.js';
 
-/** Modeli arka planda bir kez yükler; hata olursa sessizce kurallı moda kalır. */
-export function motoruHazirla() {
-  if (yukleniyor || !webgpuVarMi()) return yukleniyor;
+/**
+ * Modeli bir kez yükler (ilk seferde indirir, sonra tarayıcı önbelleğinden). ilerleme(0–1) indirme durumunu bildirir.
+ * Hata olursa kurallı modda kalınır; dönen söz true (model hazır) ya da false verir, hiç hata fırlatmaz.
+ */
+export function motoruHazirla(ilerleme) {
+  if (!webgpuVarMi()) return Promise.resolve(false);
+  if (yukleniyor) return yukleniyor;
   yukleniyor = import('@mlc-ai/web-llm')
-    .then(({ CreateMLCEngine }) => CreateMLCEngine(MODEL_KIMLIGI))
-    .then((hazir) => { motor = hazir; })
-    .catch(() => { motor = null; });
+    .then(({ CreateMLCEngine }) => CreateMLCEngine(MODEL_KIMLIGI, {
+      initProgressCallback: (rapor) => { try { ilerleme?.(rapor.progress); } catch { /* arayüz hatası yüklemeyi durdurmasın */ } },
+    }))
+    .then((hazir) => { motor = hazir; return true; })
+    .catch(() => { motor = null; yukleniyor = null; return false; });
   return yukleniyor;
 }
+
+export const motorHazirMi = () => motor !== null;
 
 // Nota adları, akor sembolleri ve sayılar: sadeleştirilmiş metinde birebir kalmalı.
 // Tek harf (C…B) yalnız ardından küçük harfli sözcük gelmiyorsa korunur; İngilizce "A chord" makalesi sayılmaz.

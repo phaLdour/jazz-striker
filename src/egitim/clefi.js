@@ -130,3 +130,14 @@ export function clefiCevap(soruMetni, { soru = null, takilma = 1, ayar }) {
   if (soru) return { tur: 'ipucu', metin: ipucu(soru, takilma, ayar) };
   return { tur: 'bilgi', metin: cevir(ayar.dil, 'clefiGenel') };
 }
+
+/**
+ * Theory sorusu için ipucu (cevabı hemen söylemez): 1. ve 2. takılmada ilgili anlatım kartının satırları,
+ * 3. takılmadan sonra sorunun düzeltme cümlesi (çözüm). Bilgi içerik dosyasından gelir; uydurulmaz.
+ */
+export function teoriIpucu(oge, takilma, dil) {
+  const kart = oge?.kartlar?.[oge.kontrol?.geri];
+  const satirlar = Array.isArray(kart?.metin) ? kart.metin : [];
+  if (takilma >= 3 || !satirlar.length) return cevir(dil, 'clefi.cozum', { metin: cevir(dil, oge.kontrol.neden) });
+  return cevir(dil, 'clefi.hatirla', { metin: cevir(dil, satirlar[Math.min(takilma, satirlar.length) - 1]) });
+}

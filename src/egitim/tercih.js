@@ -1,6 +1,7 @@
 // Görünüm tercihleri (ses, animasyon, yazı boyutu). Dil ve nota sistemi dil.js'teki ayarda kalır.
 const ANAHTAR = 'theoryedu-tercih';
-export const VARSAYILAN_TERCIH = Object.freeze({ ses: true, hareket: true, yazi: 'normal' });
+// clefi: isteğe bağlı yardımcı asistan; varsayılan kapalı, kullanıcı Ayarlar'dan çağırır.
+export const VARSAYILAN_TERCIH = Object.freeze({ ses: true, hareket: true, yazi: 'normal', clefi: false });
 
 /** Kayıtlı tercihi okur; bozuk ya da eksik alan varsayılana döner. */
 export function tercihOku(depo) {
@@ -11,6 +12,7 @@ export function tercihOku(depo) {
       ses: typeof t.ses === 'boolean' ? t.ses : VARSAYILAN_TERCIH.ses,
       hareket: typeof t.hareket === 'boolean' ? t.hareket : VARSAYILAN_TERCIH.hareket,
       yazi: ['normal', 'buyuk'].includes(t.yazi) ? t.yazi : VARSAYILAN_TERCIH.yazi,
+      clefi: typeof t.clefi === 'boolean' ? t.clefi : VARSAYILAN_TERCIH.clefi,
     };
   } catch { return { ...VARSAYILAN_TERCIH }; }
 }

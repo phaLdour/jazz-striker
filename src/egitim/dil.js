@@ -46,7 +46,7 @@ export const METINLER = {
     clefiAyar: 'Dil ve nota adlarını sağ üstteki Ayarlar düğmesinden değiştirebilirsin.',
     'ayar.clefi': 'Yardımcı asistan', 'clefi.cagir': 'Clefi\'yi çağır', 'clefi.acik': 'Clefi: Açık', 'clefi.kapatildi': 'Clefi dinlenmeye gitti. İstediğinde yine çağırabilirsin.',
     'clefi.onayBaslik': 'Clefi\'yi çağıralım mı?', 'clefi.onayMetin': 'Clefi, takıldığın sorularda ipucu veren yardımcın. Daha sade anlatmak için cihazında çalışan küçük bir yapay zekâ modeli kullanır: ilk seferde yaklaşık 400 MB indirilir, sonra tarayıcında saklanır. Hiçbir bilgin bir yere gönderilmez. Wi-Fi önerilir.',
-    'clefi.onayKuralli': 'Bu cihaz yapay zekâ modelini çalıştıramıyor. Clefi yine de kurallı ipuçlarıyla yardım eder; hiçbir şey indirilmez.',
+    'clefi.onayKuralli': 'Clefi, takıldığın sorularda ders içeriğinden gelen ipuçlarıyla yardım eder ve müzik teorisi sorularını cevaplar. Hiçbir şey indirilmez, hiçbir bilgin gönderilmez.',
     'clefi.indir': 'İndir ve çağır', 'clefi.cagirKisa': 'Çağır', 'clefi.vazgec': 'Vazgeç', 'clefi.yukleniyor': 'Clefi yolda… %{yuzde}', 'clefi.yukleniyorMb': 'Clefi yolda… %{yuzde} · {mb} MB indi', 'clefi.beklemeden': 'Beklemeden çağır', 'clefi.yavas': 'Bağlantı yavaş görünüyor. Clefi\'yi beklemeden çağırabilirsin; model arka planda inmeye devam eder.', 'clefi.arkaPlan': 'Clefi\'nin yapay zekâsı arka planda iniyor… %{yuzde}', 'clefi.hazir': 'Clefi\'nin yapay zekâsı hazır.',
     'clefi.hata': 'Model indirilemedi. Clefi kurallı ipuçlarıyla yardım edecek.',
     'clefi.gelisBaslik': 'Artık Clefi\'n var!', 'clefi.gelisMetin': 'Ben senin yardımcı asistanınım. Takıldığında köşedeki bana dokun, sana ipucu vereyim.', 'clefi.tamam': 'Hadi başlayalım',

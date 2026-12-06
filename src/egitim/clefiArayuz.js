@@ -97,7 +97,7 @@ function metinleriYaz() {
 async function konus(metin, pozNo = 3) {
   const sira = ++yazmaSirasi;
   poz(balonKarakter, 2);
-  balonMetin.textContent = yz?.motorHazirMi?.() ? t('clefi.dusunuyor') : metin;
+  balonMetin.textContent = yz?.motorHazirMi?.() && ayarlar.ayarAl().dil === 'en' ? t('clefi.dusunuyor') : metin;
   const son = await sadeYaz(metin);
   if (sira !== yazmaSirasi) return; // bu arada yeni bir soru geldi
   balonMetin.textContent = son;
@@ -152,7 +152,8 @@ export async function clefiAyarTiklandi() {
     balonuKapat();
     return t('clefi.kapatildi');
   }
-  const model = await webgpuHazirMi();
+  // Model yalnız İngilizce arayüzde kullanılır (sadeleştirme); Türkçede Clefi kurallı çalışır, hiçbir şey indirilmez.
+  const model = ayarlar.ayarAl().dil === 'en' && await webgpuHazirMi();
   document.getElementById('clefiOnayBaslik').textContent = t('clefi.onayBaslik');
   document.getElementById('clefiOnayMetin').textContent = t(model ? 'clefi.onayMetin' : 'clefi.onayKuralli');
   document.getElementById('clefiYukle').hidden = true;
@@ -214,5 +215,5 @@ export function clefiGorunurluk(bolum) {
 export function clefiKur(secenekler) {
   ayarlar = secenekler;
   kur();
-  if (ayarlar.tercihAl().clefi) webgpuHazirMi().then((var_) => var_ && modeliYukle());
+  if (ayarlar.tercihAl().clefi && ayarlar.ayarAl().dil === 'en') webgpuHazirMi().then((var_) => var_ && modeliYukle());
 }

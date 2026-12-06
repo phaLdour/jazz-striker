@@ -33,12 +33,15 @@ export const motorHazirMi = () => motor !== null;
 // JS'te \b yalnız ASCII harf tanır ("Mişli" içinde "Mi" sözcük sayılırdı); sınır bu yüzden \p{L} ile çizilir.
 const KORUNAN = /(?<![\p{L}\d])(?:Do|Re|Mi|Fa|Sol|La|Si|Am|Dm|Em|\d+|[A-G](?!\s+\p{Ll}))(?![\p{L}\d])/gu;
 
-/** Model bir nota adını, akoru ya da sayıyı düşürür veya değiştirirse sade metin reddedilir. */
+/**
+ * Model bir nota adını, akoru ya da sayıyı düşürür, değiştirir ya da KENDİNDEN EKLERSE sade metin reddedilir.
+ * (Örn. "Kök nota: Do." metnine "Do, Re, Mi, Fa" eklemek yanlış bilgi üretir.)
+ */
 export function sadeMetinGuvenliMi(orijinal, sade) {
   if (!sade || sade.length > orijinal.length * 2) return false;
-  const korunanlar = orijinal.match(KORUNAN) ?? [];
+  const korunanlar = new Set(orijinal.match(KORUNAN) ?? []);
   const sadedekiler = new Set(sade.match(KORUNAN) ?? []);
-  return korunanlar.every((parca) => sadedekiler.has(parca));
+  return [...korunanlar].every((parca) => sadedekiler.has(parca)) && [...sadedekiler].every((parca) => korunanlar.has(parca));
 }
 
 /**
@@ -46,6 +49,8 @@ export function sadeMetinGuvenliMi(orijinal, sade) {
  * @param {{ sohbet?: (istem: object) => Promise<any> }} [enjekte] testte motor yerine geçer
  */
 export async function sadelestir(metin, dil, enjekte = {}) {
+  // Küçük model Türkçede bozuk cümle kurabiliyor; Türkçede her zaman kurallı metin kullanılır.
+  if (dil !== 'en') return { metin, token: 0 };
   const sohbet = enjekte.sohbet ?? (motor && ((istem) => motor.chat.completions.create(istem)));
   if (!sohbet) return { metin, token: 0 };
   try {

@@ -111,9 +111,25 @@ const KONU_KELIMELERI = new Set([
   'ayar', 'ayarlar', 'settings', 'dil', 'language', 'kota', 'quota', 'süre', 'ilerleme', 'progress',
 ]);
 const AKOR_SEMBOLU = /(?:^|[^\p{L}])(Am|Dm|Em|C|F|G)(?![\p{L}])/u;
+// Küçük harfle yazılan akorlar ("am akoru", "c akoru") ve adıyla yazılanlar ("la minör", "C major").
+// Küçük harfli sembol yalnız ardından akor/chord gelirse sayılır: "I am stuck" akor sorusu değildir.
+const KUCUK_AKOR = /(?:^|[^\p{L}])(am|dm|em|[cfg])\s+(?:akor|chord)/iu;
+const AKOR_ADI = [
+  [/\bla\s+min[öo]r|\ba\s+minor/iu, 'Am'], [/\bre\s+min[öo]r|\bd\s+minor/iu, 'Dm'], [/\bmi\s+min[öo]r|\be\s+minor/iu, 'Em'],
+  [/\bdo\s+maj[öo]r|\bc\s+major/iu, 'C'], [/\bfa\s+maj[öo]r|\bf\s+major/iu, 'F'], [/\bsol\s+maj[öo]r|\bg\s+major/iu, 'G'],
+];
+
+/** Metinde sorulan akoru bulur (Am, am, "la minör", "C major"…); yoksa null. */
+export function akorBulMetin(metin) {
+  const buyuk = AKOR_SEMBOLU.exec(metin)?.[1];
+  if (buyuk) return buyuk;
+  const kucuk = KUCUK_AKOR.exec(metin);
+  if (kucuk) return kucuk[1].length === 2 ? kucuk[1][0].toUpperCase() + 'm' : kucuk[1].toUpperCase();
+  return AKOR_ADI.find(([kalip]) => kalip.test(metin))?.[1] ?? null;
+}
 
 export function konuIcindeMi(metin) {
-  if (AKOR_SEMBOLU.test(metin)) return true;
+  if (akorBulMetin(metin)) return true;
   return metin.toLocaleLowerCase('tr').split(/[^\p{L}]+/u).some((kelime) => KONU_KELIMELERI.has(kelime));
 }
 
@@ -125,8 +141,10 @@ export function clefiCevap(soruMetni, { soru = null, takilma = 1, ayar }) {
   if (!konuIcindeMi(soruMetni)) return { tur: 'konu-disi', metin: cevir(ayar.dil, 'konuDisi', { emoji: '🎵' }) };
   const kucuk = soruMetni.toLocaleLowerCase('tr');
   if (/ayar|settings|dil|language/.test(kucuk)) return { tur: 'bilgi', metin: cevir(ayar.dil, 'clefiAyar') };
-  const akor = AKOR_SEMBOLU.exec(soruMetni)?.[1];
-  if (akor && !soru) return { tur: 'bilgi', metin: cevir(ayar.dil, 'aciklama.akor', akorDegiskenleri(akor, ayar)) };
+  const akor = akorBulMetin(soruMetni);
+  // Sorulan akor açık bulmacanın cevabıysa notalarını söylemek cevabı verir: o zaman ipucu.
+  const cevabiVerir = soru && (soru.akor === akor || soru.dogru === akor);
+  if (akor && !cevabiVerir) return { tur: 'bilgi', metin: cevir(ayar.dil, 'aciklama.akor', akorDegiskenleri(akor, ayar)) };
   if (soru) return { tur: 'ipucu', metin: ipucu(soru, takilma, ayar) };
   return { tur: 'bilgi', metin: cevir(ayar.dil, 'clefiGenel') };
 }
